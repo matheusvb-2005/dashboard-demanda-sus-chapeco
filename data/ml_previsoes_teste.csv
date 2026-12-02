@@ -1,0 +1,2305 @@
+alvo,h,competencia,real,modelo,previsto
+leitos_ocupados_dia,1,202401,207.23,Persistência,207.35
+leitos_ocupados_dia,1,202402,215.0,Persistência,207.23
+leitos_ocupados_dia,1,202403,203.39,Persistência,215.0
+leitos_ocupados_dia,1,202404,169.47,Persistência,203.39
+leitos_ocupados_dia,1,202405,210.26,Persistência,169.47
+leitos_ocupados_dia,1,202406,236.17,Persistência,210.26
+leitos_ocupados_dia,1,202407,301.68,Persistência,236.17
+leitos_ocupados_dia,1,202408,304.19,Persistência,301.68
+leitos_ocupados_dia,1,202409,256.67,Persistência,304.19
+leitos_ocupados_dia,1,202410,303.29,Persistência,256.67
+leitos_ocupados_dia,1,202411,234.07,Persistência,303.29
+leitos_ocupados_dia,1,202412,247.45,Persistência,234.07
+leitos_ocupados_dia,1,202501,249.81,Persistência,247.45
+leitos_ocupados_dia,1,202502,214.61,Persistência,249.81
+leitos_ocupados_dia,1,202503,203.71,Persistência,214.61
+leitos_ocupados_dia,1,202504,211.37,Persistência,203.71
+leitos_ocupados_dia,1,202505,228.1,Persistência,211.37
+leitos_ocupados_dia,1,202506,271.03,Persistência,228.1
+leitos_ocupados_dia,1,202507,270.58,Persistência,271.03
+leitos_ocupados_dia,1,202508,283.9,Persistência,270.58
+leitos_ocupados_dia,1,202509,212.57,Persistência,283.9
+leitos_ocupados_dia,1,202510,245.52,Persistência,212.57
+leitos_ocupados_dia,1,202511,222.8,Persistência,245.52
+leitos_ocupados_dia,1,202512,216.45,Persistência,222.8
+leitos_ocupados_dia,1,202401,207.23,Sazonal ingênuo,242.65
+leitos_ocupados_dia,1,202402,215.0,Sazonal ingênuo,295.25
+leitos_ocupados_dia,1,202403,203.39,Sazonal ingênuo,236.39
+leitos_ocupados_dia,1,202404,169.47,Sazonal ingênuo,213.13
+leitos_ocupados_dia,1,202405,210.26,Sazonal ingênuo,227.55
+leitos_ocupados_dia,1,202406,236.17,Sazonal ingênuo,248.93
+leitos_ocupados_dia,1,202407,301.68,Sazonal ingênuo,244.55
+leitos_ocupados_dia,1,202408,304.19,Sazonal ingênuo,180.9
+leitos_ocupados_dia,1,202409,256.67,Sazonal ingênuo,223.8
+leitos_ocupados_dia,1,202410,303.29,Sazonal ingênuo,197.68
+leitos_ocupados_dia,1,202411,234.07,Sazonal ingênuo,176.47
+leitos_ocupados_dia,1,202412,247.45,Sazonal ingênuo,207.35
+leitos_ocupados_dia,1,202501,249.81,Sazonal ingênuo,207.23
+leitos_ocupados_dia,1,202502,214.61,Sazonal ingênuo,215.0
+leitos_ocupados_dia,1,202503,203.71,Sazonal ingênuo,203.39
+leitos_ocupados_dia,1,202504,211.37,Sazonal ingênuo,169.47
+leitos_ocupados_dia,1,202505,228.1,Sazonal ingênuo,210.26
+leitos_ocupados_dia,1,202506,271.03,Sazonal ingênuo,236.17
+leitos_ocupados_dia,1,202507,270.58,Sazonal ingênuo,301.68
+leitos_ocupados_dia,1,202508,283.9,Sazonal ingênuo,304.19
+leitos_ocupados_dia,1,202509,212.57,Sazonal ingênuo,256.67
+leitos_ocupados_dia,1,202510,245.52,Sazonal ingênuo,303.29
+leitos_ocupados_dia,1,202511,222.8,Sazonal ingênuo,234.07
+leitos_ocupados_dia,1,202512,216.45,Sazonal ingênuo,247.45
+leitos_ocupados_dia,1,202401,207.23,Média móvel 12m,224.554
+leitos_ocupados_dia,1,202402,215.0,Média móvel 12m,221.602
+leitos_ocupados_dia,1,202403,203.39,Média móvel 12m,214.915
+leitos_ocupados_dia,1,202404,169.47,Média móvel 12m,212.165
+leitos_ocupados_dia,1,202405,210.26,Média móvel 12m,208.527
+leitos_ocupados_dia,1,202406,236.17,Média móvel 12m,207.086
+leitos_ocupados_dia,1,202407,301.68,Média móvel 12m,206.022
+leitos_ocupados_dia,1,202408,304.19,Média móvel 12m,210.783
+leitos_ocupados_dia,1,202409,256.67,Média móvel 12m,221.057
+leitos_ocupados_dia,1,202410,303.29,Média móvel 12m,223.797
+leitos_ocupados_dia,1,202411,234.07,Média móvel 12m,232.598
+leitos_ocupados_dia,1,202412,247.45,Média móvel 12m,237.398
+leitos_ocupados_dia,1,202501,249.81,Média móvel 12m,240.739
+leitos_ocupados_dia,1,202502,214.61,Média móvel 12m,244.288
+leitos_ocupados_dia,1,202503,203.71,Média móvel 12m,244.255
+leitos_ocupados_dia,1,202504,211.37,Média móvel 12m,244.282
+leitos_ocupados_dia,1,202505,228.1,Média móvel 12m,247.773
+leitos_ocupados_dia,1,202506,271.03,Média móvel 12m,249.26
+leitos_ocupados_dia,1,202507,270.58,Média móvel 12m,252.165
+leitos_ocupados_dia,1,202508,283.9,Média móvel 12m,249.573
+leitos_ocupados_dia,1,202509,212.57,Média móvel 12m,247.882
+leitos_ocupados_dia,1,202510,245.52,Média móvel 12m,244.208
+leitos_ocupados_dia,1,202511,222.8,Média móvel 12m,239.393
+leitos_ocupados_dia,1,202512,216.45,Média móvel 12m,238.454
+leitos_ocupados_dia,1,202401,207.23,Ridge (α=1) | F1 inércia + tendência,209.483
+leitos_ocupados_dia,1,202402,215.0,Ridge (α=1) | F1 inércia + tendência,209.836
+leitos_ocupados_dia,1,202403,203.39,Ridge (α=1) | F1 inércia + tendência,215.783
+leitos_ocupados_dia,1,202404,169.47,Ridge (α=1) | F1 inércia + tendência,210.279
+leitos_ocupados_dia,1,202405,210.26,Ridge (α=1) | F1 inércia + tendência,191.219
+leitos_ocupados_dia,1,202406,236.17,Ridge (α=1) | F1 inércia + tendência,210.085
+leitos_ocupados_dia,1,202407,301.68,Ridge (α=1) | F1 inércia + tendência,226.194
+leitos_ocupados_dia,1,202408,304.19,Ridge (α=1) | F1 inércia + tendência,269.178
+leitos_ocupados_dia,1,202409,256.67,Ridge (α=1) | F1 inércia + tendência,281.239
+leitos_ocupados_dia,1,202410,303.29,Ridge (α=1) | F1 inércia + tendência,255.068
+leitos_ocupados_dia,1,202411,234.07,Ridge (α=1) | F1 inércia + tendência,278.413
+leitos_ocupados_dia,1,202412,247.45,Ridge (α=1) | F1 inércia + tendência,237.82
+leitos_ocupados_dia,1,202501,249.81,Ridge (α=1) | F1 inércia + tendência,241.32
+leitos_ocupados_dia,1,202502,214.61,Ridge (α=1) | F1 inércia + tendência,238.073
+leitos_ocupados_dia,1,202503,203.71,Ridge (α=1) | F1 inércia + tendência,221.983
+leitos_ocupados_dia,1,202504,211.37,Ridge (α=1) | F1 inércia + tendência,213.528
+leitos_ocupados_dia,1,202505,228.1,Ridge (α=1) | F1 inércia + tendência,216.95
+leitos_ocupados_dia,1,202506,271.03,Ridge (α=1) | F1 inércia + tendência,229.032
+leitos_ocupados_dia,1,202507,270.58,Ridge (α=1) | F1 inércia + tendência,257.277
+leitos_ocupados_dia,1,202508,283.9,Ridge (α=1) | F1 inércia + tendência,263.121
+leitos_ocupados_dia,1,202509,212.57,Ridge (α=1) | F1 inércia + tendência,271.222
+leitos_ocupados_dia,1,202510,245.52,Ridge (α=1) | F1 inércia + tendência,234.322
+leitos_ocupados_dia,1,202511,222.8,Ridge (α=1) | F1 inércia + tendência,242.34
+leitos_ocupados_dia,1,202512,216.45,Ridge (α=1) | F1 inércia + tendência,226.529
+leitos_ocupados_dia,1,202401,207.23,Ridge (α=1) | F2 sazonal (mês binário),214.827
+leitos_ocupados_dia,1,202402,215.0,Ridge (α=1) | F2 sazonal (mês binário),227.061
+leitos_ocupados_dia,1,202403,203.39,Ridge (α=1) | F2 sazonal (mês binário),187.083
+leitos_ocupados_dia,1,202404,169.47,Ridge (α=1) | F2 sazonal (mês binário),199.639
+leitos_ocupados_dia,1,202405,210.26,Ridge (α=1) | F2 sazonal (mês binário),184.972
+leitos_ocupados_dia,1,202406,236.17,Ridge (α=1) | F2 sazonal (mês binário),218.722
+leitos_ocupados_dia,1,202407,301.68,Ridge (α=1) | F2 sazonal (mês binário),220.36
+leitos_ocupados_dia,1,202408,304.19,Ridge (α=1) | F2 sazonal (mês binário),253.117
+leitos_ocupados_dia,1,202409,256.67,Ridge (α=1) | F2 sazonal (mês binário),289.865
+leitos_ocupados_dia,1,202410,303.29,Ridge (α=1) | F2 sazonal (mês binário),236.585
+leitos_ocupados_dia,1,202411,234.07,Ridge (α=1) | F2 sazonal (mês binário),269.791
+leitos_ocupados_dia,1,202412,247.45,Ridge (α=1) | F2 sazonal (mês binário),218.145
+leitos_ocupados_dia,1,202501,249.81,Ridge (α=1) | F2 sazonal (mês binário),242.381
+leitos_ocupados_dia,1,202502,214.61,Ridge (α=1) | F2 sazonal (mês binário),261.709
+leitos_ocupados_dia,1,202503,203.71,Ridge (α=1) | F2 sazonal (mês binário),196.78
+leitos_ocupados_dia,1,202504,211.37,Ridge (α=1) | F2 sazonal (mês binário),205.656
+leitos_ocupados_dia,1,202505,228.1,Ridge (α=1) | F2 sazonal (mês binário),218.838
+leitos_ocupados_dia,1,202506,271.03,Ridge (α=1) | F2 sazonal (mês binário),240.154
+leitos_ocupados_dia,1,202507,270.58,Ridge (α=1) | F2 sazonal (mês binário),252.835
+leitos_ocupados_dia,1,202508,283.9,Ridge (α=1) | F2 sazonal (mês binário),238.46
+leitos_ocupados_dia,1,202509,212.57,Ridge (α=1) | F2 sazonal (mês binário),273.991
+leitos_ocupados_dia,1,202510,245.52,Ridge (α=1) | F2 sazonal (mês binário),216.255
+leitos_ocupados_dia,1,202511,222.8,Ridge (α=1) | F2 sazonal (mês binário),228.088
+leitos_ocupados_dia,1,202512,216.45,Ridge (α=1) | F2 sazonal (mês binário),213.512
+leitos_ocupados_dia,1,202401,207.23,Ridge (α=1) | F3 nível + sazonal,218.246
+leitos_ocupados_dia,1,202402,215.0,Ridge (α=1) | F3 nível + sazonal,229.565
+leitos_ocupados_dia,1,202403,203.39,Ridge (α=1) | F3 nível + sazonal,188.939
+leitos_ocupados_dia,1,202404,169.47,Ridge (α=1) | F3 nível + sazonal,203.56
+leitos_ocupados_dia,1,202405,210.26,Ridge (α=1) | F3 nível + sazonal,186.482
+leitos_ocupados_dia,1,202406,236.17,Ridge (α=1) | F3 nível + sazonal,223.083
+leitos_ocupados_dia,1,202407,301.68,Ridge (α=1) | F3 nível + sazonal,225.353
+leitos_ocupados_dia,1,202408,304.19,Ridge (α=1) | F3 nível + sazonal,263.028
+leitos_ocupados_dia,1,202409,256.67,Ridge (α=1) | F3 nível + sazonal,298.454
+leitos_ocupados_dia,1,202410,303.29,Ridge (α=1) | F3 nível + sazonal,241.64
+leitos_ocupados_dia,1,202411,234.07,Ridge (α=1) | F3 nível + sazonal,277.312
+leitos_ocupados_dia,1,202412,247.45,Ridge (α=1) | F3 nível + sazonal,222.154
+leitos_ocupados_dia,1,202501,249.81,Ridge (α=1) | F3 nível + sazonal,246.913
+leitos_ocupados_dia,1,202502,214.61,Ridge (α=1) | F3 nível + sazonal,265.886
+leitos_ocupados_dia,1,202503,203.71,Ridge (α=1) | F3 nível + sazonal,198.273
+leitos_ocupados_dia,1,202504,211.37,Ridge (α=1) | F3 nível + sazonal,208.254
+leitos_ocupados_dia,1,202505,228.1,Ridge (α=1) | F3 nível + sazonal,221.642
+leitos_ocupados_dia,1,202506,271.03,Ridge (α=1) | F3 nível + sazonal,243.216
+leitos_ocupados_dia,1,202507,270.58,Ridge (α=1) | F3 nível + sazonal,256.715
+leitos_ocupados_dia,1,202508,283.9,Ridge (α=1) | F3 nível + sazonal,241.906
+leitos_ocupados_dia,1,202509,212.57,Ridge (α=1) | F3 nível + sazonal,278.749
+leitos_ocupados_dia,1,202510,245.52,Ridge (α=1) | F3 nível + sazonal,217.015
+leitos_ocupados_dia,1,202511,222.8,Ridge (α=1) | F3 nível + sazonal,231.291
+leitos_ocupados_dia,1,202512,216.45,Ridge (α=1) | F3 nível + sazonal,216.018
+leitos_ocupados_dia,1,202401,207.23,Ridge (α=10) | F1 inércia + tendência,210.174
+leitos_ocupados_dia,1,202402,215.0,Ridge (α=10) | F1 inércia + tendência,209.772
+leitos_ocupados_dia,1,202403,203.39,Ridge (α=10) | F1 inércia + tendência,215.839
+leitos_ocupados_dia,1,202404,169.47,Ridge (α=10) | F1 inércia + tendência,211.155
+leitos_ocupados_dia,1,202405,210.26,Ridge (α=10) | F1 inércia + tendência,193.766
+leitos_ocupados_dia,1,202406,236.17,Ridge (α=10) | F1 inércia + tendência,209.989
+leitos_ocupados_dia,1,202407,301.68,Ridge (α=10) | F1 inércia + tendência,224.724
+leitos_ocupados_dia,1,202408,304.19,Ridge (α=10) | F1 inércia + tendência,264.893
+leitos_ocupados_dia,1,202409,256.67,Ridge (α=10) | F1 inércia + tendência,276.972
+leitos_ocupados_dia,1,202410,303.29,Ridge (α=10) | F1 inércia + tendência,255.343
+leitos_ocupados_dia,1,202411,234.07,Ridge (α=10) | F1 inércia + tendência,276.059
+leitos_ocupados_dia,1,202412,247.45,Ridge (α=10) | F1 inércia + tendência,238.838
+leitos_ocupados_dia,1,202501,249.81,Ridge (α=10) | F1 inércia + tendência,241.689
+leitos_ocupados_dia,1,202502,214.61,Ridge (α=10) | F1 inércia + tendência,238.236
+leitos_ocupados_dia,1,202503,203.71,Ridge (α=10) | F1 inércia + tendência,223.694
+leitos_ocupados_dia,1,202504,211.37,Ridge (α=10) | F1 inércia + tendência,216.291
+leitos_ocupados_dia,1,202505,228.1,Ridge (α=10) | F1 inércia + tendência,218.543
+leitos_ocupados_dia,1,202506,271.03,Ridge (α=10) | F1 inércia + tendência,229.315
+leitos_ocupados_dia,1,202507,270.58,Ridge (α=10) | F1 inércia + tendência,254.798
+leitos_ocupados_dia,1,202508,283.9,Ridge (α=10) | F1 inércia + tendência,260.895
+leitos_ocupados_dia,1,202509,212.57,Ridge (α=10) | F1 inércia + tendência,269.343
+leitos_ocupados_dia,1,202510,245.52,Ridge (α=10) | F1 inércia + tendência,235.123
+leitos_ocupados_dia,1,202511,222.8,Ridge (α=10) | F1 inércia + tendência,242.162
+leitos_ocupados_dia,1,202512,216.45,Ridge (α=10) | F1 inércia + tendência,226.949
+leitos_ocupados_dia,1,202401,207.23,Ridge (α=10) | F2 sazonal (mês binário),215.345
+leitos_ocupados_dia,1,202402,215.0,Ridge (α=10) | F2 sazonal (mês binário),227.204
+leitos_ocupados_dia,1,202403,203.39,Ridge (α=10) | F2 sazonal (mês binário),191.242
+leitos_ocupados_dia,1,202404,169.47,Ridge (α=10) | F2 sazonal (mês binário),200.998
+leitos_ocupados_dia,1,202405,210.26,Ridge (α=10) | F2 sazonal (mês binário),187.626
+leitos_ocupados_dia,1,202406,236.17,Ridge (α=10) | F2 sazonal (mês binário),218.499
+leitos_ocupados_dia,1,202407,301.68,Ridge (α=10) | F2 sazonal (mês binário),220.438
+leitos_ocupados_dia,1,202408,304.19,Ridge (α=10) | F2 sazonal (mês binário),249.192
+leitos_ocupados_dia,1,202409,256.67,Ridge (α=10) | F2 sazonal (mês binário),282.447
+leitos_ocupados_dia,1,202410,303.29,Ridge (α=10) | F2 sazonal (mês binário),235.896
+leitos_ocupados_dia,1,202411,234.07,Ridge (α=10) | F2 sazonal (mês binário),265.692
+leitos_ocupados_dia,1,202412,247.45,Ridge (α=10) | F2 sazonal (mês binário),218.875
+leitos_ocupados_dia,1,202501,249.81,Ridge (α=10) | F2 sazonal (mês binário),240.79
+leitos_ocupados_dia,1,202502,214.61,Ridge (α=10) | F2 sazonal (mês binário),259.242
+leitos_ocupados_dia,1,202503,203.71,Ridge (α=10) | F2 sazonal (mês binário),200.699
+leitos_ocupados_dia,1,202504,211.37,Ridge (α=10) | F2 sazonal (mês binário),207.565
+leitos_ocupados_dia,1,202505,228.1,Ridge (α=10) | F2 sazonal (mês binário),219.357
+leitos_ocupados_dia,1,202506,271.03,Ridge (α=10) | F2 sazonal (mês binário),239.312
+leitos_ocupados_dia,1,202507,270.58,Ridge (α=10) | F2 sazonal (mês binário),251.471
+leitos_ocupados_dia,1,202508,283.9,Ridge (α=10) | F2 sazonal (mês binário),238.276
+leitos_ocupados_dia,1,202509,212.57,Ridge (α=10) | F2 sazonal (mês binário),270.613
+leitos_ocupados_dia,1,202510,245.52,Ridge (α=10) | F2 sazonal (mês binário),218.209
+leitos_ocupados_dia,1,202511,222.8,Ridge (α=10) | F2 sazonal (mês binário),228.544
+leitos_ocupados_dia,1,202512,216.45,Ridge (α=10) | F2 sazonal (mês binário),214.607
+leitos_ocupados_dia,1,202401,207.23,Ridge (α=10) | F3 nível + sazonal,218.663
+leitos_ocupados_dia,1,202402,215.0,Ridge (α=10) | F3 nível + sazonal,229.6
+leitos_ocupados_dia,1,202403,203.39,Ridge (α=10) | F3 nível + sazonal,193.314
+leitos_ocupados_dia,1,202404,169.47,Ridge (α=10) | F3 nível + sazonal,204.73
+leitos_ocupados_dia,1,202405,210.26,Ridge (α=10) | F3 nível + sazonal,189.255
+leitos_ocupados_dia,1,202406,236.17,Ridge (α=10) | F3 nível + sazonal,222.486
+leitos_ocupados_dia,1,202407,301.68,Ridge (α=10) | F3 nível + sazonal,225.046
+leitos_ocupados_dia,1,202408,304.19,Ridge (α=10) | F3 nível + sazonal,258.317
+leitos_ocupados_dia,1,202409,256.67,Ridge (α=10) | F3 nível + sazonal,290.425
+leitos_ocupados_dia,1,202410,303.29,Ridge (α=10) | F3 nível + sazonal,240.836
+leitos_ocupados_dia,1,202411,234.07,Ridge (α=10) | F3 nível + sazonal,272.836
+leitos_ocupados_dia,1,202412,247.45,Ridge (α=10) | F3 nível + sazonal,222.83
+leitos_ocupados_dia,1,202501,249.81,Ridge (α=10) | F3 nível + sazonal,245.175
+leitos_ocupados_dia,1,202502,214.61,Ridge (α=10) | F3 nível + sazonal,263.372
+leitos_ocupados_dia,1,202503,203.71,Ridge (α=10) | F3 nível + sazonal,202.552
+leitos_ocupados_dia,1,202504,211.37,Ridge (α=10) | F3 nível + sazonal,210.365
+leitos_ocupados_dia,1,202505,228.1,Ridge (α=10) | F3 nível + sazonal,222.239
+leitos_ocupados_dia,1,202506,271.03,Ridge (α=10) | F3 nível + sazonal,242.412
+leitos_ocupados_dia,1,202507,270.58,Ridge (α=10) | F3 nível + sazonal,255.141
+leitos_ocupados_dia,1,202508,283.9,Ridge (α=10) | F3 nível + sazonal,241.539
+leitos_ocupados_dia,1,202509,212.57,Ridge (α=10) | F3 nível + sazonal,275.138
+leitos_ocupados_dia,1,202510,245.52,Ridge (α=10) | F3 nível + sazonal,219.157
+leitos_ocupados_dia,1,202511,222.8,Ridge (α=10) | F3 nível + sazonal,231.724
+leitos_ocupados_dia,1,202512,216.45,Ridge (α=10) | F3 nível + sazonal,217.095
+leitos_ocupados_dia,1,202401,207.23,Random Forest | F1 inércia + tendência,218.519
+leitos_ocupados_dia,1,202402,215.0,Random Forest | F1 inércia + tendência,215.705
+leitos_ocupados_dia,1,202403,203.39,Random Forest | F1 inércia + tendência,219.918
+leitos_ocupados_dia,1,202404,169.47,Random Forest | F1 inércia + tendência,209.143
+leitos_ocupados_dia,1,202405,210.26,Random Forest | F1 inércia + tendência,210.328
+leitos_ocupados_dia,1,202406,236.17,Random Forest | F1 inércia + tendência,217.407
+leitos_ocupados_dia,1,202407,301.68,Random Forest | F1 inércia + tendência,225.502
+leitos_ocupados_dia,1,202408,304.19,Random Forest | F1 inércia + tendência,271.359
+leitos_ocupados_dia,1,202409,256.67,Random Forest | F1 inércia + tendência,280.401
+leitos_ocupados_dia,1,202410,303.29,Random Forest | F1 inércia + tendência,238.599
+leitos_ocupados_dia,1,202411,234.07,Random Forest | F1 inércia + tendência,300.257
+leitos_ocupados_dia,1,202412,247.45,Random Forest | F1 inércia + tendência,234.135
+leitos_ocupados_dia,1,202501,249.81,Random Forest | F1 inércia + tendência,239.861
+leitos_ocupados_dia,1,202502,214.61,Random Forest | F1 inércia + tendência,243.783
+leitos_ocupados_dia,1,202503,203.71,Random Forest | F1 inércia + tendência,215.708
+leitos_ocupados_dia,1,202504,211.37,Random Forest | F1 inércia + tendência,206.467
+leitos_ocupados_dia,1,202505,228.1,Random Forest | F1 inércia + tendência,204.049
+leitos_ocupados_dia,1,202506,271.03,Random Forest | F1 inércia + tendência,235.368
+leitos_ocupados_dia,1,202507,270.58,Random Forest | F1 inércia + tendência,264.855
+leitos_ocupados_dia,1,202508,283.9,Random Forest | F1 inércia + tendência,263.034
+leitos_ocupados_dia,1,202509,212.57,Random Forest | F1 inércia + tendência,270.022
+leitos_ocupados_dia,1,202510,245.52,Random Forest | F1 inércia + tendência,235.137
+leitos_ocupados_dia,1,202511,222.8,Random Forest | F1 inércia + tendência,237.445
+leitos_ocupados_dia,1,202512,216.45,Random Forest | F1 inércia + tendência,222.494
+leitos_ocupados_dia,1,202401,207.23,Random Forest | F2 sazonal (mês binário),222.728
+leitos_ocupados_dia,1,202402,215.0,Random Forest | F2 sazonal (mês binário),227.239
+leitos_ocupados_dia,1,202403,203.39,Random Forest | F2 sazonal (mês binário),220.183
+leitos_ocupados_dia,1,202404,169.47,Random Forest | F2 sazonal (mês binário),206.4
+leitos_ocupados_dia,1,202405,210.26,Random Forest | F2 sazonal (mês binário),215.402
+leitos_ocupados_dia,1,202406,236.17,Random Forest | F2 sazonal (mês binário),223.408
+leitos_ocupados_dia,1,202407,301.68,Random Forest | F2 sazonal (mês binário),234.017
+leitos_ocupados_dia,1,202408,304.19,Random Forest | F2 sazonal (mês binário),278.068
+leitos_ocupados_dia,1,202409,256.67,Random Forest | F2 sazonal (mês binário),266.721
+leitos_ocupados_dia,1,202410,303.29,Random Forest | F2 sazonal (mês binário),227.151
+leitos_ocupados_dia,1,202411,234.07,Random Forest | F2 sazonal (mês binário),280.968
+leitos_ocupados_dia,1,202412,247.45,Random Forest | F2 sazonal (mês binário),219.012
+leitos_ocupados_dia,1,202501,249.81,Random Forest | F2 sazonal (mês binário),219.406
+leitos_ocupados_dia,1,202502,214.61,Random Forest | F2 sazonal (mês binário),229.582
+leitos_ocupados_dia,1,202503,203.71,Random Forest | F2 sazonal (mês binário),210.419
+leitos_ocupados_dia,1,202504,211.37,Random Forest | F2 sazonal (mês binário),209.579
+leitos_ocupados_dia,1,202505,228.1,Random Forest | F2 sazonal (mês binário),203.196
+leitos_ocupados_dia,1,202506,271.03,Random Forest | F2 sazonal (mês binário),234.923
+leitos_ocupados_dia,1,202507,270.58,Random Forest | F2 sazonal (mês binário),267.852
+leitos_ocupados_dia,1,202508,283.9,Random Forest | F2 sazonal (mês binário),257.001
+leitos_ocupados_dia,1,202509,212.57,Random Forest | F2 sazonal (mês binário),265.144
+leitos_ocupados_dia,1,202510,245.52,Random Forest | F2 sazonal (mês binário),232.24
+leitos_ocupados_dia,1,202511,222.8,Random Forest | F2 sazonal (mês binário),230.275
+leitos_ocupados_dia,1,202512,216.45,Random Forest | F2 sazonal (mês binário),221.193
+leitos_ocupados_dia,1,202401,207.23,Random Forest | F3 nível + sazonal,221.279
+leitos_ocupados_dia,1,202402,215.0,Random Forest | F3 nível + sazonal,226.8
+leitos_ocupados_dia,1,202403,203.39,Random Forest | F3 nível + sazonal,219.709
+leitos_ocupados_dia,1,202404,169.47,Random Forest | F3 nível + sazonal,206.273
+leitos_ocupados_dia,1,202405,210.26,Random Forest | F3 nível + sazonal,215.386
+leitos_ocupados_dia,1,202406,236.17,Random Forest | F3 nível + sazonal,223.769
+leitos_ocupados_dia,1,202407,301.68,Random Forest | F3 nível + sazonal,233.162
+leitos_ocupados_dia,1,202408,304.19,Random Forest | F3 nível + sazonal,287.601
+leitos_ocupados_dia,1,202409,256.67,Random Forest | F3 nível + sazonal,270.403
+leitos_ocupados_dia,1,202410,303.29,Random Forest | F3 nível + sazonal,230.97
+leitos_ocupados_dia,1,202411,234.07,Random Forest | F3 nível + sazonal,297.149
+leitos_ocupados_dia,1,202412,247.45,Random Forest | F3 nível + sazonal,221.998
+leitos_ocupados_dia,1,202501,249.81,Random Forest | F3 nível + sazonal,220.888
+leitos_ocupados_dia,1,202502,214.61,Random Forest | F3 nível + sazonal,230.445
+leitos_ocupados_dia,1,202503,203.71,Random Forest | F3 nível + sazonal,210.294
+leitos_ocupados_dia,1,202504,211.37,Random Forest | F3 nível + sazonal,209.707
+leitos_ocupados_dia,1,202505,228.1,Random Forest | F3 nível + sazonal,203.501
+leitos_ocupados_dia,1,202506,271.03,Random Forest | F3 nível + sazonal,236.498
+leitos_ocupados_dia,1,202507,270.58,Random Forest | F3 nível + sazonal,284.217
+leitos_ocupados_dia,1,202508,283.9,Random Forest | F3 nível + sazonal,269.06
+leitos_ocupados_dia,1,202509,212.57,Random Forest | F3 nível + sazonal,273.558
+leitos_ocupados_dia,1,202510,245.52,Random Forest | F3 nível + sazonal,232.135
+leitos_ocupados_dia,1,202511,222.8,Random Forest | F3 nível + sazonal,230.678
+leitos_ocupados_dia,1,202512,216.45,Random Forest | F3 nível + sazonal,221.034
+leitos_ocupados_dia,1,202401,207.23,XGBoost | F1 inércia + tendência,212.723
+leitos_ocupados_dia,1,202402,215.0,XGBoost | F1 inércia + tendência,215.455
+leitos_ocupados_dia,1,202403,203.39,XGBoost | F1 inércia + tendência,205.051
+leitos_ocupados_dia,1,202404,169.47,XGBoost | F1 inércia + tendência,205.73
+leitos_ocupados_dia,1,202405,210.26,XGBoost | F1 inércia + tendência,214.056
+leitos_ocupados_dia,1,202406,236.17,XGBoost | F1 inércia + tendência,227.33
+leitos_ocupados_dia,1,202407,301.68,XGBoost | F1 inércia + tendência,219.586
+leitos_ocupados_dia,1,202408,304.19,XGBoost | F1 inércia + tendência,279.853
+leitos_ocupados_dia,1,202409,256.67,XGBoost | F1 inércia + tendência,298.539
+leitos_ocupados_dia,1,202410,303.29,XGBoost | F1 inércia + tendência,264.344
+leitos_ocupados_dia,1,202411,234.07,XGBoost | F1 inércia + tendência,338.64
+leitos_ocupados_dia,1,202412,247.45,XGBoost | F1 inércia + tendência,248.604
+leitos_ocupados_dia,1,202501,249.81,XGBoost | F1 inércia + tendência,247.907
+leitos_ocupados_dia,1,202502,214.61,XGBoost | F1 inércia + tendência,260.269
+leitos_ocupados_dia,1,202503,203.71,XGBoost | F1 inércia + tendência,218.354
+leitos_ocupados_dia,1,202504,211.37,XGBoost | F1 inércia + tendência,214.542
+leitos_ocupados_dia,1,202505,228.1,XGBoost | F1 inércia + tendência,210.469
+leitos_ocupados_dia,1,202506,271.03,XGBoost | F1 inércia + tendência,250.138
+leitos_ocupados_dia,1,202507,270.58,XGBoost | F1 inércia + tendência,251.318
+leitos_ocupados_dia,1,202508,283.9,XGBoost | F1 inércia + tendência,263.299
+leitos_ocupados_dia,1,202509,212.57,XGBoost | F1 inércia + tendência,275.522
+leitos_ocupados_dia,1,202510,245.52,XGBoost | F1 inércia + tendência,219.294
+leitos_ocupados_dia,1,202511,222.8,XGBoost | F1 inércia + tendência,239.287
+leitos_ocupados_dia,1,202512,216.45,XGBoost | F1 inércia + tendência,231.284
+leitos_ocupados_dia,1,202401,207.23,XGBoost | F2 sazonal (mês binário),225.974
+leitos_ocupados_dia,1,202402,215.0,XGBoost | F2 sazonal (mês binário),234.908
+leitos_ocupados_dia,1,202403,203.39,XGBoost | F2 sazonal (mês binário),213.749
+leitos_ocupados_dia,1,202404,169.47,XGBoost | F2 sazonal (mês binário),199.452
+leitos_ocupados_dia,1,202405,210.26,XGBoost | F2 sazonal (mês binário),209.859
+leitos_ocupados_dia,1,202406,236.17,XGBoost | F2 sazonal (mês binário),238.964
+leitos_ocupados_dia,1,202407,301.68,XGBoost | F2 sazonal (mês binário),227.434
+leitos_ocupados_dia,1,202408,304.19,XGBoost | F2 sazonal (mês binário),281.901
+leitos_ocupados_dia,1,202409,256.67,XGBoost | F2 sazonal (mês binário),277.959
+leitos_ocupados_dia,1,202410,303.29,XGBoost | F2 sazonal (mês binário),227.92
+leitos_ocupados_dia,1,202411,234.07,XGBoost | F2 sazonal (mês binário),302.007
+leitos_ocupados_dia,1,202412,247.45,XGBoost | F2 sazonal (mês binário),220.682
+leitos_ocupados_dia,1,202501,249.81,XGBoost | F2 sazonal (mês binário),225.74
+leitos_ocupados_dia,1,202502,214.61,XGBoost | F2 sazonal (mês binário),257.976
+leitos_ocupados_dia,1,202503,203.71,XGBoost | F2 sazonal (mês binário),199.591
+leitos_ocupados_dia,1,202504,211.37,XGBoost | F2 sazonal (mês binário),210.607
+leitos_ocupados_dia,1,202505,228.1,XGBoost | F2 sazonal (mês binário),209.663
+leitos_ocupados_dia,1,202506,271.03,XGBoost | F2 sazonal (mês binário),252.816
+leitos_ocupados_dia,1,202507,270.58,XGBoost | F2 sazonal (mês binário),238.074
+leitos_ocupados_dia,1,202508,283.9,XGBoost | F2 sazonal (mês binário),249.564
+leitos_ocupados_dia,1,202509,212.57,XGBoost | F2 sazonal (mês binário),267.864
+leitos_ocupados_dia,1,202510,245.52,XGBoost | F2 sazonal (mês binário),223.541
+leitos_ocupados_dia,1,202511,222.8,XGBoost | F2 sazonal (mês binário),222.484
+leitos_ocupados_dia,1,202512,216.45,XGBoost | F2 sazonal (mês binário),237.061
+leitos_ocupados_dia,1,202401,207.23,XGBoost | F3 nível + sazonal,227.222
+leitos_ocupados_dia,1,202402,215.0,XGBoost | F3 nível + sazonal,235.317
+leitos_ocupados_dia,1,202403,203.39,XGBoost | F3 nível + sazonal,212.462
+leitos_ocupados_dia,1,202404,169.47,XGBoost | F3 nível + sazonal,200.574
+leitos_ocupados_dia,1,202405,210.26,XGBoost | F3 nível + sazonal,211.334
+leitos_ocupados_dia,1,202406,236.17,XGBoost | F3 nível + sazonal,240.597
+leitos_ocupados_dia,1,202407,301.68,XGBoost | F3 nível + sazonal,225.254
+leitos_ocupados_dia,1,202408,304.19,XGBoost | F3 nível + sazonal,285.937
+leitos_ocupados_dia,1,202409,256.67,XGBoost | F3 nível + sazonal,288.724
+leitos_ocupados_dia,1,202410,303.29,XGBoost | F3 nível + sazonal,234.994
+leitos_ocupados_dia,1,202411,234.07,XGBoost | F3 nível + sazonal,303.5
+leitos_ocupados_dia,1,202412,247.45,XGBoost | F3 nível + sazonal,224.903
+leitos_ocupados_dia,1,202501,249.81,XGBoost | F3 nível + sazonal,230.237
+leitos_ocupados_dia,1,202502,214.61,XGBoost | F3 nível + sazonal,263.536
+leitos_ocupados_dia,1,202503,203.71,XGBoost | F3 nível + sazonal,204.435
+leitos_ocupados_dia,1,202504,211.37,XGBoost | F3 nível + sazonal,207.389
+leitos_ocupados_dia,1,202505,228.1,XGBoost | F3 nível + sazonal,210.476
+leitos_ocupados_dia,1,202506,271.03,XGBoost | F3 nível + sazonal,257.234
+leitos_ocupados_dia,1,202507,270.58,XGBoost | F3 nível + sazonal,250.154
+leitos_ocupados_dia,1,202508,283.9,XGBoost | F3 nível + sazonal,254.908
+leitos_ocupados_dia,1,202509,212.57,XGBoost | F3 nível + sazonal,277.597
+leitos_ocupados_dia,1,202510,245.52,XGBoost | F3 nível + sazonal,223.451
+leitos_ocupados_dia,1,202511,222.8,XGBoost | F3 nível + sazonal,223.226
+leitos_ocupados_dia,1,202512,216.45,XGBoost | F3 nível + sazonal,233.646
+leitos_ocupados_dia,1,202401,207.23,SARIMAX,205.643
+leitos_ocupados_dia,1,202402,215.0,SARIMAX,220.528
+leitos_ocupados_dia,1,202403,203.39,SARIMAX,194.252
+leitos_ocupados_dia,1,202404,169.47,SARIMAX,199.638
+leitos_ocupados_dia,1,202405,210.26,SARIMAX,184.801
+leitos_ocupados_dia,1,202406,236.17,SARIMAX,212.66
+leitos_ocupados_dia,1,202407,301.68,SARIMAX,223.135
+leitos_ocupados_dia,1,202408,304.19,SARIMAX,258.508
+leitos_ocupados_dia,1,202409,256.67,SARIMAX,293.215
+leitos_ocupados_dia,1,202410,303.29,SARIMAX,258.179
+leitos_ocupados_dia,1,202411,234.07,SARIMAX,286.431
+leitos_ocupados_dia,1,202412,247.45,SARIMAX,244.842
+leitos_ocupados_dia,1,202501,249.81,SARIMAX,255.084
+leitos_ocupados_dia,1,202502,214.61,SARIMAX,266.983
+leitos_ocupados_dia,1,202503,203.71,SARIMAX,215.458
+leitos_ocupados_dia,1,202504,211.37,SARIMAX,209.893
+leitos_ocupados_dia,1,202505,228.1,SARIMAX,220.078
+leitos_ocupados_dia,1,202506,271.03,SARIMAX,236.437
+leitos_ocupados_dia,1,202507,270.58,SARIMAX,260.713
+leitos_ocupados_dia,1,202508,283.9,SARIMAX,255.586
+leitos_ocupados_dia,1,202509,212.57,SARIMAX,279.943
+leitos_ocupados_dia,1,202510,245.52,SARIMAX,234.49
+leitos_ocupados_dia,1,202511,222.8,SARIMAX,239.725
+leitos_ocupados_dia,1,202512,216.45,SARIMAX,225.172
+leitos_ocupados_dia,3,202401,207.23,Persistência,197.68
+leitos_ocupados_dia,3,202402,215.0,Persistência,176.47
+leitos_ocupados_dia,3,202403,203.39,Persistência,207.35
+leitos_ocupados_dia,3,202404,169.47,Persistência,207.23
+leitos_ocupados_dia,3,202405,210.26,Persistência,215.0
+leitos_ocupados_dia,3,202406,236.17,Persistência,203.39
+leitos_ocupados_dia,3,202407,301.68,Persistência,169.47
+leitos_ocupados_dia,3,202408,304.19,Persistência,210.26
+leitos_ocupados_dia,3,202409,256.67,Persistência,236.17
+leitos_ocupados_dia,3,202410,303.29,Persistência,301.68
+leitos_ocupados_dia,3,202411,234.07,Persistência,304.19
+leitos_ocupados_dia,3,202412,247.45,Persistência,256.67
+leitos_ocupados_dia,3,202501,249.81,Persistência,303.29
+leitos_ocupados_dia,3,202502,214.61,Persistência,234.07
+leitos_ocupados_dia,3,202503,203.71,Persistência,247.45
+leitos_ocupados_dia,3,202504,211.37,Persistência,249.81
+leitos_ocupados_dia,3,202505,228.1,Persistência,214.61
+leitos_ocupados_dia,3,202506,271.03,Persistência,203.71
+leitos_ocupados_dia,3,202507,270.58,Persistência,211.37
+leitos_ocupados_dia,3,202508,283.9,Persistência,228.1
+leitos_ocupados_dia,3,202509,212.57,Persistência,271.03
+leitos_ocupados_dia,3,202510,245.52,Persistência,270.58
+leitos_ocupados_dia,3,202511,222.8,Persistência,283.9
+leitos_ocupados_dia,3,202512,216.45,Persistência,212.57
+leitos_ocupados_dia,3,202401,207.23,Sazonal ingênuo,242.65
+leitos_ocupados_dia,3,202402,215.0,Sazonal ingênuo,295.25
+leitos_ocupados_dia,3,202403,203.39,Sazonal ingênuo,236.39
+leitos_ocupados_dia,3,202404,169.47,Sazonal ingênuo,213.13
+leitos_ocupados_dia,3,202405,210.26,Sazonal ingênuo,227.55
+leitos_ocupados_dia,3,202406,236.17,Sazonal ingênuo,248.93
+leitos_ocupados_dia,3,202407,301.68,Sazonal ingênuo,244.55
+leitos_ocupados_dia,3,202408,304.19,Sazonal ingênuo,180.9
+leitos_ocupados_dia,3,202409,256.67,Sazonal ingênuo,223.8
+leitos_ocupados_dia,3,202410,303.29,Sazonal ingênuo,197.68
+leitos_ocupados_dia,3,202411,234.07,Sazonal ingênuo,176.47
+leitos_ocupados_dia,3,202412,247.45,Sazonal ingênuo,207.35
+leitos_ocupados_dia,3,202501,249.81,Sazonal ingênuo,207.23
+leitos_ocupados_dia,3,202502,214.61,Sazonal ingênuo,215.0
+leitos_ocupados_dia,3,202503,203.71,Sazonal ingênuo,203.39
+leitos_ocupados_dia,3,202504,211.37,Sazonal ingênuo,169.47
+leitos_ocupados_dia,3,202505,228.1,Sazonal ingênuo,210.26
+leitos_ocupados_dia,3,202506,271.03,Sazonal ingênuo,236.17
+leitos_ocupados_dia,3,202507,270.58,Sazonal ingênuo,301.68
+leitos_ocupados_dia,3,202508,283.9,Sazonal ingênuo,304.19
+leitos_ocupados_dia,3,202509,212.57,Sazonal ingênuo,256.67
+leitos_ocupados_dia,3,202510,245.52,Sazonal ingênuo,303.29
+leitos_ocupados_dia,3,202511,222.8,Sazonal ingênuo,234.07
+leitos_ocupados_dia,3,202512,216.45,Sazonal ingênuo,247.45
+leitos_ocupados_dia,3,202401,207.23,Média móvel 12m,229.442
+leitos_ocupados_dia,3,202402,215.0,Média móvel 12m,226.587
+leitos_ocupados_dia,3,202403,203.39,Média móvel 12m,224.554
+leitos_ocupados_dia,3,202404,169.47,Média móvel 12m,221.602
+leitos_ocupados_dia,3,202405,210.26,Média móvel 12m,214.915
+leitos_ocupados_dia,3,202406,236.17,Média móvel 12m,212.165
+leitos_ocupados_dia,3,202407,301.68,Média móvel 12m,208.527
+leitos_ocupados_dia,3,202408,304.19,Média móvel 12m,207.086
+leitos_ocupados_dia,3,202409,256.67,Média móvel 12m,206.022
+leitos_ocupados_dia,3,202410,303.29,Média móvel 12m,210.783
+leitos_ocupados_dia,3,202411,234.07,Média móvel 12m,221.057
+leitos_ocupados_dia,3,202412,247.45,Média móvel 12m,223.797
+leitos_ocupados_dia,3,202501,249.81,Média móvel 12m,232.598
+leitos_ocupados_dia,3,202502,214.61,Média móvel 12m,237.398
+leitos_ocupados_dia,3,202503,203.71,Média móvel 12m,240.739
+leitos_ocupados_dia,3,202504,211.37,Média móvel 12m,244.288
+leitos_ocupados_dia,3,202505,228.1,Média móvel 12m,244.255
+leitos_ocupados_dia,3,202506,271.03,Média móvel 12m,244.282
+leitos_ocupados_dia,3,202507,270.58,Média móvel 12m,247.773
+leitos_ocupados_dia,3,202508,283.9,Média móvel 12m,249.26
+leitos_ocupados_dia,3,202509,212.57,Média móvel 12m,252.165
+leitos_ocupados_dia,3,202510,245.52,Média móvel 12m,249.573
+leitos_ocupados_dia,3,202511,222.8,Média móvel 12m,247.882
+leitos_ocupados_dia,3,202512,216.45,Média móvel 12m,244.208
+leitos_ocupados_dia,3,202401,207.23,Ridge (α=1) | F1 inércia + tendência,216.919
+leitos_ocupados_dia,3,202402,215.0,Ridge (α=1) | F1 inércia + tendência,207.632
+leitos_ocupados_dia,3,202403,203.39,Ridge (α=1) | F1 inércia + tendência,205.764
+leitos_ocupados_dia,3,202404,169.47,Ridge (α=1) | F1 inércia + tendência,208.936
+leitos_ocupados_dia,3,202405,210.26,Ridge (α=1) | F1 inércia + tendência,220.507
+leitos_ocupados_dia,3,202406,236.17,Ridge (α=1) | F1 inércia + tendência,222.371
+leitos_ocupados_dia,3,202407,301.68,Ridge (α=1) | F1 inércia + tendência,214.036
+leitos_ocupados_dia,3,202408,304.19,Ridge (α=1) | F1 inércia + tendência,215.464
+leitos_ocupados_dia,3,202409,256.67,Ridge (α=1) | F1 inércia + tendência,226.335
+leitos_ocupados_dia,3,202410,303.29,Ridge (α=1) | F1 inércia + tendência,255.685
+leitos_ocupados_dia,3,202411,234.07,Ridge (α=1) | F1 inércia + tendência,274.49
+leitos_ocupados_dia,3,202412,247.45,Ridge (α=1) | F1 inércia + tendência,273.421
+leitos_ocupados_dia,3,202501,249.81,Ridge (α=1) | F1 inércia + tendência,270.816
+leitos_ocupados_dia,3,202502,214.61,Ridge (α=1) | F1 inércia + tendência,246.163
+leitos_ocupados_dia,3,202503,203.71,Ridge (α=1) | F1 inércia + tendência,241.824
+leitos_ocupados_dia,3,202504,211.37,Ridge (α=1) | F1 inércia + tendência,233.731
+leitos_ocupados_dia,3,202505,228.1,Ridge (α=1) | F1 inércia + tendência,231.964
+leitos_ocupados_dia,3,202506,271.03,Ridge (α=1) | F1 inércia + tendência,228.445
+leitos_ocupados_dia,3,202507,270.58,Ridge (α=1) | F1 inércia + tendência,227.925
+leitos_ocupados_dia,3,202508,283.9,Ridge (α=1) | F1 inércia + tendência,233.219
+leitos_ocupados_dia,3,202509,212.57,Ridge (α=1) | F1 inércia + tendência,244.59
+leitos_ocupados_dia,3,202510,245.52,Ridge (α=1) | F1 inércia + tendência,255.768
+leitos_ocupados_dia,3,202511,222.8,Ridge (α=1) | F1 inércia + tendência,258.08
+leitos_ocupados_dia,3,202512,216.45,Ridge (α=1) | F1 inércia + tendência,242.012
+leitos_ocupados_dia,3,202401,207.23,Ridge (α=1) | F2 sazonal (mês binário),209.515
+leitos_ocupados_dia,3,202402,215.0,Ridge (α=1) | F2 sazonal (mês binário),218.188
+leitos_ocupados_dia,3,202403,203.39,Ridge (α=1) | F2 sazonal (mês binário),199.249
+leitos_ocupados_dia,3,202404,169.47,Ridge (α=1) | F2 sazonal (mês binário),200.299
+leitos_ocupados_dia,3,202405,210.26,Ridge (α=1) | F2 sazonal (mês binário),195.342
+leitos_ocupados_dia,3,202406,236.17,Ridge (α=1) | F2 sazonal (mês binário),215.393
+leitos_ocupados_dia,3,202407,301.68,Ridge (α=1) | F2 sazonal (mês binário),200.458
+leitos_ocupados_dia,3,202408,304.19,Ridge (α=1) | F2 sazonal (mês binário),212.559
+leitos_ocupados_dia,3,202409,256.67,Ridge (α=1) | F2 sazonal (mês binário),233.676
+leitos_ocupados_dia,3,202410,303.29,Ridge (α=1) | F2 sazonal (mês binário),245.55
+leitos_ocupados_dia,3,202411,234.07,Ridge (α=1) | F2 sazonal (mês binário),255.013
+leitos_ocupados_dia,3,202412,247.45,Ridge (α=1) | F2 sazonal (mês binário),214.165
+leitos_ocupados_dia,3,202501,249.81,Ridge (α=1) | F2 sazonal (mês binário),252.345
+leitos_ocupados_dia,3,202502,214.61,Ridge (α=1) | F2 sazonal (mês binário),256.165
+leitos_ocupados_dia,3,202503,203.71,Ridge (α=1) | F2 sazonal (mês binário),223.861
+leitos_ocupados_dia,3,202504,211.37,Ridge (α=1) | F2 sazonal (mês binário),224.476
+leitos_ocupados_dia,3,202505,228.1,Ridge (α=1) | F2 sazonal (mês binário),206.18
+leitos_ocupados_dia,3,202506,271.03,Ridge (α=1) | F2 sazonal (mês binário),228.028
+leitos_ocupados_dia,3,202507,270.58,Ridge (α=1) | F2 sazonal (mês binário),224.576
+leitos_ocupados_dia,3,202508,283.9,Ridge (α=1) | F2 sazonal (mês binário),213.655
+leitos_ocupados_dia,3,202509,212.57,Ridge (α=1) | F2 sazonal (mês binário),251.164
+leitos_ocupados_dia,3,202510,245.52,Ridge (α=1) | F2 sazonal (mês binário),233.956
+leitos_ocupados_dia,3,202511,222.8,Ridge (α=1) | F2 sazonal (mês binário),241.185
+leitos_ocupados_dia,3,202512,216.45,Ridge (α=1) | F2 sazonal (mês binário),202.018
+leitos_ocupados_dia,3,202401,207.23,Ridge (α=1) | F3 nível + sazonal,214.512
+leitos_ocupados_dia,3,202402,215.0,Ridge (α=1) | F3 nível + sazonal,221.526
+leitos_ocupados_dia,3,202403,203.39,Ridge (α=1) | F3 nível + sazonal,204.314
+leitos_ocupados_dia,3,202404,169.47,Ridge (α=1) | F3 nível + sazonal,205.842
+leitos_ocupados_dia,3,202405,210.26,Ridge (α=1) | F3 nível + sazonal,200.23
+leitos_ocupados_dia,3,202406,236.17,Ridge (α=1) | F3 nível + sazonal,221.257
+leitos_ocupados_dia,3,202407,301.68,Ridge (α=1) | F3 nível + sazonal,204.946
+leitos_ocupados_dia,3,202408,304.19,Ridge (α=1) | F3 nível + sazonal,220.965
+leitos_ocupados_dia,3,202409,256.67,Ridge (α=1) | F3 nível + sazonal,241.756
+leitos_ocupados_dia,3,202410,303.29,Ridge (α=1) | F3 nível + sazonal,257.057
+leitos_ocupados_dia,3,202411,234.07,Ridge (α=1) | F3 nível + sazonal,266.905
+leitos_ocupados_dia,3,202412,247.45,Ridge (α=1) | F3 nível + sazonal,220.862
+leitos_ocupados_dia,3,202501,249.81,Ridge (α=1) | F3 nível + sazonal,260.687
+leitos_ocupados_dia,3,202502,214.61,Ridge (α=1) | F3 nível + sazonal,262.788
+leitos_ocupados_dia,3,202503,203.71,Ridge (α=1) | F3 nível + sazonal,229.437
+leitos_ocupados_dia,3,202504,211.37,Ridge (α=1) | F3 nível + sazonal,230.786
+leitos_ocupados_dia,3,202505,228.1,Ridge (α=1) | F3 nível + sazonal,210.301
+leitos_ocupados_dia,3,202506,271.03,Ridge (α=1) | F3 nível + sazonal,232.358
+leitos_ocupados_dia,3,202507,270.58,Ridge (α=1) | F3 nível + sazonal,227.544
+leitos_ocupados_dia,3,202508,283.9,Ridge (α=1) | F3 nível + sazonal,216.548
+leitos_ocupados_dia,3,202509,212.57,Ridge (α=1) | F3 nível + sazonal,255.784
+leitos_ocupados_dia,3,202510,245.52,Ridge (α=1) | F3 nível + sazonal,237.391
+leitos_ocupados_dia,3,202511,222.8,Ridge (α=1) | F3 nível + sazonal,246.484
+leitos_ocupados_dia,3,202512,216.45,Ridge (α=1) | F3 nível + sazonal,204.88
+leitos_ocupados_dia,3,202401,207.23,Ridge (α=10) | F1 inércia + tendência,218.069
+leitos_ocupados_dia,3,202402,215.0,Ridge (α=10) | F1 inércia + tendência,207.402
+leitos_ocupados_dia,3,202403,203.39,Ridge (α=10) | F1 inércia + tendência,208.988
+leitos_ocupados_dia,3,202404,169.47,Ridge (α=10) | F1 inércia + tendência,211.565
+leitos_ocupados_dia,3,202405,210.26,Ridge (α=10) | F1 inércia + tendência,219.96
+leitos_ocupados_dia,3,202406,236.17,Ridge (α=10) | F1 inércia + tendência,219.82
+leitos_ocupados_dia,3,202407,301.68,Ridge (α=10) | F1 inércia + tendência,211.11
+leitos_ocupados_dia,3,202408,304.19,Ridge (α=10) | F1 inércia + tendência,216.586
+leitos_ocupados_dia,3,202409,256.67,Ridge (α=10) | F1 inércia + tendência,225.538
+leitos_ocupados_dia,3,202410,303.29,Ridge (α=10) | F1 inércia + tendência,252.571
+leitos_ocupados_dia,3,202411,234.07,Ridge (α=10) | F1 inércia + tendência,268.041
+leitos_ocupados_dia,3,202412,247.45,Ridge (α=10) | F1 inércia + tendência,263.17
+leitos_ocupados_dia,3,202501,249.81,Ridge (α=10) | F1 inércia + tendência,265.135
+leitos_ocupados_dia,3,202502,214.61,Ridge (α=10) | F1 inércia + tendência,242.268
+leitos_ocupados_dia,3,202503,203.71,Ridge (α=10) | F1 inércia + tendência,240.729
+leitos_ocupados_dia,3,202504,211.37,Ridge (α=10) | F1 inércia + tendência,236.482
+leitos_ocupados_dia,3,202505,228.1,Ridge (α=10) | F1 inércia + tendência,232.298
+leitos_ocupados_dia,3,202506,271.03,Ridge (α=10) | F1 inércia + tendência,228.806
+leitos_ocupados_dia,3,202507,270.58,Ridge (α=10) | F1 inércia + tendência,227.723
+leitos_ocupados_dia,3,202508,283.9,Ridge (α=10) | F1 inércia + tendência,233.113
+leitos_ocupados_dia,3,202509,212.57,Ridge (α=10) | F1 inércia + tendência,245.741
+leitos_ocupados_dia,3,202510,245.52,Ridge (α=10) | F1 inércia + tendência,252.826
+leitos_ocupados_dia,3,202511,222.8,Ridge (α=10) | F1 inércia + tendência,256.281
+leitos_ocupados_dia,3,202512,216.45,Ridge (α=10) | F1 inércia + tendência,239.085
+leitos_ocupados_dia,3,202401,207.23,Ridge (α=10) | F2 sazonal (mês binário),211.494
+leitos_ocupados_dia,3,202402,215.0,Ridge (α=10) | F2 sazonal (mês binário),220.535
+leitos_ocupados_dia,3,202403,203.39,Ridge (α=10) | F2 sazonal (mês binário),202.587
+leitos_ocupados_dia,3,202404,169.47,Ridge (α=10) | F2 sazonal (mês binário),202.652
+leitos_ocupados_dia,3,202405,210.26,Ridge (α=10) | F2 sazonal (mês binário),199.118
+leitos_ocupados_dia,3,202406,236.17,Ridge (α=10) | F2 sazonal (mês binário),217.145
+leitos_ocupados_dia,3,202407,301.68,Ridge (α=10) | F2 sazonal (mês binário),203.302
+leitos_ocupados_dia,3,202408,304.19,Ridge (α=10) | F2 sazonal (mês binário),212.674
+leitos_ocupados_dia,3,202409,256.67,Ridge (α=10) | F2 sazonal (mês binário),233.157
+leitos_ocupados_dia,3,202410,303.29,Ridge (α=10) | F2 sazonal (mês binário),243.905
+leitos_ocupados_dia,3,202411,234.07,Ridge (α=10) | F2 sazonal (mês binário),251.31
+leitos_ocupados_dia,3,202412,247.45,Ridge (α=10) | F2 sazonal (mês binário),215.512
+leitos_ocupados_dia,3,202501,249.81,Ridge (α=10) | F2 sazonal (mês binário),249.905
+leitos_ocupados_dia,3,202502,214.61,Ridge (α=10) | F2 sazonal (mês binário),252.753
+leitos_ocupados_dia,3,202503,203.71,Ridge (α=10) | F2 sazonal (mês binário),223.572
+leitos_ocupados_dia,3,202504,211.37,Ridge (α=10) | F2 sazonal (mês binário),223.486
+leitos_ocupados_dia,3,202505,228.1,Ridge (α=10) | F2 sazonal (mês binário),207.962
+leitos_ocupados_dia,3,202506,271.03,Ridge (α=10) | F2 sazonal (mês binário),227.528
+leitos_ocupados_dia,3,202507,270.58,Ridge (α=10) | F2 sazonal (mês binário),225.314
+leitos_ocupados_dia,3,202508,283.9,Ridge (α=10) | F2 sazonal (mês binário),215.71
+leitos_ocupados_dia,3,202509,212.57,Ridge (α=10) | F2 sazonal (mês binário),249.349
+leitos_ocupados_dia,3,202510,245.52,Ridge (α=10) | F2 sazonal (mês binário),234.863
+leitos_ocupados_dia,3,202511,222.8,Ridge (α=10) | F2 sazonal (mês binário),240.086
+leitos_ocupados_dia,3,202512,216.45,Ridge (α=10) | F2 sazonal (mês binário),204.731
+leitos_ocupados_dia,3,202401,207.23,Ridge (α=10) | F3 nível + sazonal,216.348
+leitos_ocupados_dia,3,202402,215.0,Ridge (α=10) | F3 nível + sazonal,223.963
+leitos_ocupados_dia,3,202403,203.39,Ridge (α=10) | F3 nível + sazonal,207.398
+leitos_ocupados_dia,3,202404,169.47,Ridge (α=10) | F3 nível + sazonal,207.945
+leitos_ocupados_dia,3,202405,210.26,Ridge (α=10) | F3 nível + sazonal,203.917
+leitos_ocupados_dia,3,202406,236.17,Ridge (α=10) | F3 nível + sazonal,222.569
+leitos_ocupados_dia,3,202407,301.68,Ridge (α=10) | F3 nível + sazonal,207.642
+leitos_ocupados_dia,3,202408,304.19,Ridge (α=10) | F3 nível + sazonal,220.343
+leitos_ocupados_dia,3,202409,256.67,Ridge (α=10) | F3 nível + sazonal,240.506
+leitos_ocupados_dia,3,202410,303.29,Ridge (α=10) | F3 nível + sazonal,254.073
+leitos_ocupados_dia,3,202411,234.07,Ridge (α=10) | F3 nível + sazonal,261.787
+leitos_ocupados_dia,3,202412,247.45,Ridge (α=10) | F3 nível + sazonal,221.744
+leitos_ocupados_dia,3,202501,249.81,Ridge (α=10) | F3 nível + sazonal,257.448
+leitos_ocupados_dia,3,202502,214.61,Ridge (α=10) | F3 nível + sazonal,258.783
+leitos_ocupados_dia,3,202503,203.71,Ridge (α=10) | F3 nível + sazonal,228.746
+leitos_ocupados_dia,3,202504,211.37,Ridge (α=10) | F3 nível + sazonal,229.265
+leitos_ocupados_dia,3,202505,228.1,Ridge (α=10) | F3 nível + sazonal,211.934
+leitos_ocupados_dia,3,202506,271.03,Ridge (α=10) | F3 nível + sazonal,231.61
+leitos_ocupados_dia,3,202507,270.58,Ridge (α=10) | F3 nível + sazonal,228.195
+leitos_ocupados_dia,3,202508,283.9,Ridge (α=10) | F3 nível + sazonal,218.518
+leitos_ocupados_dia,3,202509,212.57,Ridge (α=10) | F3 nível + sazonal,253.677
+leitos_ocupados_dia,3,202510,245.52,Ridge (α=10) | F3 nível + sazonal,238.123
+leitos_ocupados_dia,3,202511,222.8,Ridge (α=10) | F3 nível + sazonal,244.97
+leitos_ocupados_dia,3,202512,216.45,Ridge (α=10) | F3 nível + sazonal,207.604
+leitos_ocupados_dia,3,202401,207.23,Random Forest | F1 inércia + tendência,234.275
+leitos_ocupados_dia,3,202402,215.0,Random Forest | F1 inércia + tendência,230.171
+leitos_ocupados_dia,3,202403,203.39,Random Forest | F1 inércia + tendência,225.659
+leitos_ocupados_dia,3,202404,169.47,Random Forest | F1 inércia + tendência,211.396
+leitos_ocupados_dia,3,202405,210.26,Random Forest | F1 inércia + tendência,219.18
+leitos_ocupados_dia,3,202406,236.17,Random Forest | F1 inércia + tendência,215.884
+leitos_ocupados_dia,3,202407,301.68,Random Forest | F1 inércia + tendência,219.664
+leitos_ocupados_dia,3,202408,304.19,Random Forest | F1 inércia + tendência,199.138
+leitos_ocupados_dia,3,202409,256.67,Random Forest | F1 inércia + tendência,225.916
+leitos_ocupados_dia,3,202410,303.29,Random Forest | F1 inércia + tendência,244.076
+leitos_ocupados_dia,3,202411,234.07,Random Forest | F1 inércia + tendência,273.421
+leitos_ocupados_dia,3,202412,247.45,Random Forest | F1 inércia + tendência,253.03
+leitos_ocupados_dia,3,202501,249.81,Random Forest | F1 inércia + tendência,249.272
+leitos_ocupados_dia,3,202502,214.61,Random Forest | F1 inércia + tendência,245.442
+leitos_ocupados_dia,3,202503,203.71,Random Forest | F1 inércia + tendência,247.905
+leitos_ocupados_dia,3,202504,211.37,Random Forest | F1 inércia + tendência,253.436
+leitos_ocupados_dia,3,202505,228.1,Random Forest | F1 inércia + tendência,232.198
+leitos_ocupados_dia,3,202506,271.03,Random Forest | F1 inércia + tendência,229.425
+leitos_ocupados_dia,3,202507,270.58,Random Forest | F1 inércia + tendência,227.172
+leitos_ocupados_dia,3,202508,283.9,Random Forest | F1 inércia + tendência,222.546
+leitos_ocupados_dia,3,202509,212.57,Random Forest | F1 inércia + tendência,259.803
+leitos_ocupados_dia,3,202510,245.52,Random Forest | F1 inércia + tendência,264.405
+leitos_ocupados_dia,3,202511,222.8,Random Forest | F1 inércia + tendência,269.706
+leitos_ocupados_dia,3,202512,216.45,Random Forest | F1 inércia + tendência,245.291
+leitos_ocupados_dia,3,202401,207.23,Random Forest | F2 sazonal (mês binário),223.177
+leitos_ocupados_dia,3,202402,215.0,Random Forest | F2 sazonal (mês binário),240.702
+leitos_ocupados_dia,3,202403,203.39,Random Forest | F2 sazonal (mês binário),222.141
+leitos_ocupados_dia,3,202404,169.47,Random Forest | F2 sazonal (mês binário),210.408
+leitos_ocupados_dia,3,202405,210.26,Random Forest | F2 sazonal (mês binário),221.669
+leitos_ocupados_dia,3,202406,236.17,Random Forest | F2 sazonal (mês binário),220.868
+leitos_ocupados_dia,3,202407,301.68,Random Forest | F2 sazonal (mês binário),222.888
+leitos_ocupados_dia,3,202408,304.19,Random Forest | F2 sazonal (mês binário),217.349
+leitos_ocupados_dia,3,202409,256.67,Random Forest | F2 sazonal (mês binário),230.452
+leitos_ocupados_dia,3,202410,303.29,Random Forest | F2 sazonal (mês binário),245.261
+leitos_ocupados_dia,3,202411,234.07,Random Forest | F2 sazonal (mês binário),248.881
+leitos_ocupados_dia,3,202412,247.45,Random Forest | F2 sazonal (mês binário),216.872
+leitos_ocupados_dia,3,202501,249.81,Random Forest | F2 sazonal (mês binário),258.451
+leitos_ocupados_dia,3,202502,214.61,Random Forest | F2 sazonal (mês binário),239.089
+leitos_ocupados_dia,3,202503,203.71,Random Forest | F2 sazonal (mês binário),219.558
+leitos_ocupados_dia,3,202504,211.37,Random Forest | F2 sazonal (mês binário),227.222
+leitos_ocupados_dia,3,202505,228.1,Random Forest | F2 sazonal (mês binário),201.75
+leitos_ocupados_dia,3,202506,271.03,Random Forest | F2 sazonal (mês binário),221.636
+leitos_ocupados_dia,3,202507,270.58,Random Forest | F2 sazonal (mês binário),234.676
+leitos_ocupados_dia,3,202508,283.9,Random Forest | F2 sazonal (mês binário),225.315
+leitos_ocupados_dia,3,202509,212.57,Random Forest | F2 sazonal (mês binário),263.678
+leitos_ocupados_dia,3,202510,245.52,Random Forest | F2 sazonal (mês binário),263.253
+leitos_ocupados_dia,3,202511,222.8,Random Forest | F2 sazonal (mês binário),265.275
+leitos_ocupados_dia,3,202512,216.45,Random Forest | F2 sazonal (mês binário),231.645
+leitos_ocupados_dia,3,202401,207.23,Random Forest | F3 nível + sazonal,221.347
+leitos_ocupados_dia,3,202402,215.0,Random Forest | F3 nível + sazonal,241.055
+leitos_ocupados_dia,3,202403,203.39,Random Forest | F3 nível + sazonal,220.611
+leitos_ocupados_dia,3,202404,169.47,Random Forest | F3 nível + sazonal,209.896
+leitos_ocupados_dia,3,202405,210.26,Random Forest | F3 nível + sazonal,221.443
+leitos_ocupados_dia,3,202406,236.17,Random Forest | F3 nível + sazonal,221.56
+leitos_ocupados_dia,3,202407,301.68,Random Forest | F3 nível + sazonal,223.687
+leitos_ocupados_dia,3,202408,304.19,Random Forest | F3 nível + sazonal,218.123
+leitos_ocupados_dia,3,202409,256.67,Random Forest | F3 nível + sazonal,233.494
+leitos_ocupados_dia,3,202410,303.29,Random Forest | F3 nível + sazonal,273.529
+leitos_ocupados_dia,3,202411,234.07,Random Forest | F3 nível + sazonal,274.538
+leitos_ocupados_dia,3,202412,247.45,Random Forest | F3 nível + sazonal,226.058
+leitos_ocupados_dia,3,202501,249.81,Random Forest | F3 nível + sazonal,270.594
+leitos_ocupados_dia,3,202502,214.61,Random Forest | F3 nível + sazonal,240.795
+leitos_ocupados_dia,3,202503,203.71,Random Forest | F3 nível + sazonal,228.484
+leitos_ocupados_dia,3,202504,211.37,Random Forest | F3 nível + sazonal,238.444
+leitos_ocupados_dia,3,202505,228.1,Random Forest | F3 nível + sazonal,202.012
+leitos_ocupados_dia,3,202506,271.03,Random Forest | F3 nível + sazonal,222.259
+leitos_ocupados_dia,3,202507,270.58,Random Forest | F3 nível + sazonal,234.177
+leitos_ocupados_dia,3,202508,283.9,Random Forest | F3 nível + sazonal,225.618
+leitos_ocupados_dia,3,202509,212.57,Random Forest | F3 nível + sazonal,287.322
+leitos_ocupados_dia,3,202510,245.52,Random Forest | F3 nível + sazonal,283.844
+leitos_ocupados_dia,3,202511,222.8,Random Forest | F3 nível + sazonal,288.862
+leitos_ocupados_dia,3,202512,216.45,Random Forest | F3 nível + sazonal,230.372
+leitos_ocupados_dia,3,202401,207.23,XGBoost | F1 inércia + tendência,211.359
+leitos_ocupados_dia,3,202402,215.0,XGBoost | F1 inércia + tendência,199.567
+leitos_ocupados_dia,3,202403,203.39,XGBoost | F1 inércia + tendência,209.06
+leitos_ocupados_dia,3,202404,169.47,XGBoost | F1 inércia + tendência,199.791
+leitos_ocupados_dia,3,202405,210.26,XGBoost | F1 inércia + tendência,217.253
+leitos_ocupados_dia,3,202406,236.17,XGBoost | F1 inércia + tendência,218.344
+leitos_ocupados_dia,3,202407,301.68,XGBoost | F1 inércia + tendência,212.411
+leitos_ocupados_dia,3,202408,304.19,XGBoost | F1 inércia + tendência,194.966
+leitos_ocupados_dia,3,202409,256.67,XGBoost | F1 inércia + tendência,222.878
+leitos_ocupados_dia,3,202410,303.29,XGBoost | F1 inércia + tendência,261.554
+leitos_ocupados_dia,3,202411,234.07,XGBoost | F1 inércia + tendência,285.883
+leitos_ocupados_dia,3,202412,247.45,XGBoost | F1 inércia + tendência,220.256
+leitos_ocupados_dia,3,202501,249.81,XGBoost | F1 inércia + tendência,242.201
+leitos_ocupados_dia,3,202502,214.61,XGBoost | F1 inércia + tendência,261.857
+leitos_ocupados_dia,3,202503,203.71,XGBoost | F1 inércia + tendência,247.284
+leitos_ocupados_dia,3,202504,211.37,XGBoost | F1 inércia + tendência,278.333
+leitos_ocupados_dia,3,202505,228.1,XGBoost | F1 inércia + tendência,237.0
+leitos_ocupados_dia,3,202506,271.03,XGBoost | F1 inércia + tendência,227.354
+leitos_ocupados_dia,3,202507,270.58,XGBoost | F1 inércia + tendência,233.675
+leitos_ocupados_dia,3,202508,283.9,XGBoost | F1 inércia + tendência,230.145
+leitos_ocupados_dia,3,202509,212.57,XGBoost | F1 inércia + tendência,266.663
+leitos_ocupados_dia,3,202510,245.52,XGBoost | F1 inércia + tendência,278.923
+leitos_ocupados_dia,3,202511,222.8,XGBoost | F1 inércia + tendência,279.964
+leitos_ocupados_dia,3,202512,216.45,XGBoost | F1 inércia + tendência,243.149
+leitos_ocupados_dia,3,202401,207.23,XGBoost | F2 sazonal (mês binário),219.125
+leitos_ocupados_dia,3,202402,215.0,XGBoost | F2 sazonal (mês binário),232.907
+leitos_ocupados_dia,3,202403,203.39,XGBoost | F2 sazonal (mês binário),220.311
+leitos_ocupados_dia,3,202404,169.47,XGBoost | F2 sazonal (mês binário),204.047
+leitos_ocupados_dia,3,202405,210.26,XGBoost | F2 sazonal (mês binário),216.846
+leitos_ocupados_dia,3,202406,236.17,XGBoost | F2 sazonal (mês binário),230.136
+leitos_ocupados_dia,3,202407,301.68,XGBoost | F2 sazonal (mês binário),221.375
+leitos_ocupados_dia,3,202408,304.19,XGBoost | F2 sazonal (mês binário),220.838
+leitos_ocupados_dia,3,202409,256.67,XGBoost | F2 sazonal (mês binário),241.603
+leitos_ocupados_dia,3,202410,303.29,XGBoost | F2 sazonal (mês binário),222.339
+leitos_ocupados_dia,3,202411,234.07,XGBoost | F2 sazonal (mês binário),259.797
+leitos_ocupados_dia,3,202412,247.45,XGBoost | F2 sazonal (mês binário),198.001
+leitos_ocupados_dia,3,202501,249.81,XGBoost | F2 sazonal (mês binário),260.143
+leitos_ocupados_dia,3,202502,214.61,XGBoost | F2 sazonal (mês binário),255.649
+leitos_ocupados_dia,3,202503,203.71,XGBoost | F2 sazonal (mês binário),227.913
+leitos_ocupados_dia,3,202504,211.37,XGBoost | F2 sazonal (mês binário),249.782
+leitos_ocupados_dia,3,202505,228.1,XGBoost | F2 sazonal (mês binário),210.486
+leitos_ocupados_dia,3,202506,271.03,XGBoost | F2 sazonal (mês binário),226.161
+leitos_ocupados_dia,3,202507,270.58,XGBoost | F2 sazonal (mês binário),230.743
+leitos_ocupados_dia,3,202508,283.9,XGBoost | F2 sazonal (mês binário),223.016
+leitos_ocupados_dia,3,202509,212.57,XGBoost | F2 sazonal (mês binário),266.712
+leitos_ocupados_dia,3,202510,245.52,XGBoost | F2 sazonal (mês binário),272.659
+leitos_ocupados_dia,3,202511,222.8,XGBoost | F2 sazonal (mês binário),272.739
+leitos_ocupados_dia,3,202512,216.45,XGBoost | F2 sazonal (mês binário),234.375
+leitos_ocupados_dia,3,202401,207.23,XGBoost | F3 nível + sazonal,217.615
+leitos_ocupados_dia,3,202402,215.0,XGBoost | F3 nível + sazonal,230.738
+leitos_ocupados_dia,3,202403,203.39,XGBoost | F3 nível + sazonal,217.626
+leitos_ocupados_dia,3,202404,169.47,XGBoost | F3 nível + sazonal,210.951
+leitos_ocupados_dia,3,202405,210.26,XGBoost | F3 nível + sazonal,211.736
+leitos_ocupados_dia,3,202406,236.17,XGBoost | F3 nível + sazonal,235.281
+leitos_ocupados_dia,3,202407,301.68,XGBoost | F3 nível + sazonal,220.374
+leitos_ocupados_dia,3,202408,304.19,XGBoost | F3 nível + sazonal,220.622
+leitos_ocupados_dia,3,202409,256.67,XGBoost | F3 nível + sazonal,244.629
+leitos_ocupados_dia,3,202410,303.29,XGBoost | F3 nível + sazonal,259.939
+leitos_ocupados_dia,3,202411,234.07,XGBoost | F3 nível + sazonal,285.541
+leitos_ocupados_dia,3,202412,247.45,XGBoost | F3 nível + sazonal,208.406
+leitos_ocupados_dia,3,202501,249.81,XGBoost | F3 nível + sazonal,266.007
+leitos_ocupados_dia,3,202502,214.61,XGBoost | F3 nível + sazonal,258.339
+leitos_ocupados_dia,3,202503,203.71,XGBoost | F3 nível + sazonal,240.774
+leitos_ocupados_dia,3,202504,211.37,XGBoost | F3 nível + sazonal,275.525
+leitos_ocupados_dia,3,202505,228.1,XGBoost | F3 nível + sazonal,216.798
+leitos_ocupados_dia,3,202506,271.03,XGBoost | F3 nível + sazonal,229.159
+leitos_ocupados_dia,3,202507,270.58,XGBoost | F3 nível + sazonal,229.818
+leitos_ocupados_dia,3,202508,283.9,XGBoost | F3 nível + sazonal,222.58
+leitos_ocupados_dia,3,202509,212.57,XGBoost | F3 nível + sazonal,284.426
+leitos_ocupados_dia,3,202510,245.52,XGBoost | F3 nível + sazonal,290.791
+leitos_ocupados_dia,3,202511,222.8,XGBoost | F3 nível + sazonal,296.656
+leitos_ocupados_dia,3,202512,216.45,XGBoost | F3 nível + sazonal,239.546
+leitos_ocupados_dia,3,202401,207.23,SARIMAX,206.456
+leitos_ocupados_dia,3,202402,215.0,SARIMAX,206.261
+leitos_ocupados_dia,3,202403,203.39,SARIMAX,196.75
+leitos_ocupados_dia,3,202404,169.47,SARIMAX,196.979
+leitos_ocupados_dia,3,202405,210.26,SARIMAX,198.195
+leitos_ocupados_dia,3,202406,236.17,SARIMAX,212.729
+leitos_ocupados_dia,3,202407,301.68,SARIMAX,196.199
+leitos_ocupados_dia,3,202408,304.19,SARIMAX,199.683
+leitos_ocupados_dia,3,202409,256.67,SARIMAX,226.153
+leitos_ocupados_dia,3,202410,303.29,SARIMAX,256.877
+leitos_ocupados_dia,3,202411,234.07,SARIMAX,277.988
+leitos_ocupados_dia,3,202412,247.45,SARIMAX,253.278
+leitos_ocupados_dia,3,202501,249.81,SARIMAX,280.04
+leitos_ocupados_dia,3,202502,214.61,SARIMAX,268.816
+leitos_ocupados_dia,3,202503,203.71,SARIMAX,249.428
+leitos_ocupados_dia,3,202504,211.37,SARIMAX,243.444
+leitos_ocupados_dia,3,202505,228.1,SARIMAX,225.146
+leitos_ocupados_dia,3,202506,271.03,SARIMAX,230.898
+leitos_ocupados_dia,3,202507,270.58,SARIMAX,235.986
+leitos_ocupados_dia,3,202508,283.9,SARIMAX,232.175
+leitos_ocupados_dia,3,202509,212.57,SARIMAX,258.033
+leitos_ocupados_dia,3,202510,245.52,SARIMAX,260.4
+leitos_ocupados_dia,3,202511,222.8,SARIMAX,267.253
+leitos_ocupados_dia,3,202512,216.45,SARIMAX,229.697
+leitos_ocupados_dia,6,202401,207.23,Persistência,244.55
+leitos_ocupados_dia,6,202402,215.0,Persistência,180.9
+leitos_ocupados_dia,6,202403,203.39,Persistência,223.8
+leitos_ocupados_dia,6,202404,169.47,Persistência,197.68
+leitos_ocupados_dia,6,202405,210.26,Persistência,176.47
+leitos_ocupados_dia,6,202406,236.17,Persistência,207.35
+leitos_ocupados_dia,6,202407,301.68,Persistência,207.23
+leitos_ocupados_dia,6,202408,304.19,Persistência,215.0
+leitos_ocupados_dia,6,202409,256.67,Persistência,203.39
+leitos_ocupados_dia,6,202410,303.29,Persistência,169.47
+leitos_ocupados_dia,6,202411,234.07,Persistência,210.26
+leitos_ocupados_dia,6,202412,247.45,Persistência,236.17
+leitos_ocupados_dia,6,202501,249.81,Persistência,301.68
+leitos_ocupados_dia,6,202502,214.61,Persistência,304.19
+leitos_ocupados_dia,6,202503,203.71,Persistência,256.67
+leitos_ocupados_dia,6,202504,211.37,Persistência,303.29
+leitos_ocupados_dia,6,202505,228.1,Persistência,234.07
+leitos_ocupados_dia,6,202506,271.03,Persistência,247.45
+leitos_ocupados_dia,6,202507,270.58,Persistência,249.81
+leitos_ocupados_dia,6,202508,283.9,Persistência,214.61
+leitos_ocupados_dia,6,202509,212.57,Persistência,203.71
+leitos_ocupados_dia,6,202510,245.52,Persistência,211.37
+leitos_ocupados_dia,6,202511,222.8,Persistência,228.1
+leitos_ocupados_dia,6,202512,216.45,Persistência,271.03
+leitos_ocupados_dia,6,202401,207.23,Sazonal ingênuo,242.65
+leitos_ocupados_dia,6,202402,215.0,Sazonal ingênuo,295.25
+leitos_ocupados_dia,6,202403,203.39,Sazonal ingênuo,236.39
+leitos_ocupados_dia,6,202404,169.47,Sazonal ingênuo,213.13
+leitos_ocupados_dia,6,202405,210.26,Sazonal ingênuo,227.55
+leitos_ocupados_dia,6,202406,236.17,Sazonal ingênuo,248.93
+leitos_ocupados_dia,6,202407,301.68,Sazonal ingênuo,244.55
+leitos_ocupados_dia,6,202408,304.19,Sazonal ingênuo,180.9
+leitos_ocupados_dia,6,202409,256.67,Sazonal ingênuo,223.8
+leitos_ocupados_dia,6,202410,303.29,Sazonal ingênuo,197.68
+leitos_ocupados_dia,6,202411,234.07,Sazonal ingênuo,176.47
+leitos_ocupados_dia,6,202412,247.45,Sazonal ingênuo,207.35
+leitos_ocupados_dia,6,202501,249.81,Sazonal ingênuo,207.23
+leitos_ocupados_dia,6,202502,214.61,Sazonal ingênuo,215.0
+leitos_ocupados_dia,6,202503,203.71,Sazonal ingênuo,203.39
+leitos_ocupados_dia,6,202504,211.37,Sazonal ingênuo,169.47
+leitos_ocupados_dia,6,202505,228.1,Sazonal ingênuo,210.26
+leitos_ocupados_dia,6,202506,271.03,Sazonal ingênuo,236.17
+leitos_ocupados_dia,6,202507,270.58,Sazonal ingênuo,301.68
+leitos_ocupados_dia,6,202508,283.9,Sazonal ingênuo,304.19
+leitos_ocupados_dia,6,202509,212.57,Sazonal ingênuo,256.67
+leitos_ocupados_dia,6,202510,245.52,Sazonal ingênuo,303.29
+leitos_ocupados_dia,6,202511,222.8,Sazonal ingênuo,234.07
+leitos_ocupados_dia,6,202512,216.45,Sazonal ingênuo,247.45
+leitos_ocupados_dia,6,202401,207.23,Média móvel 12m,234.428
+leitos_ocupados_dia,6,202402,215.0,Média móvel 12m,232.662
+leitos_ocupados_dia,6,202403,203.39,Média móvel 12m,232.503
+leitos_ocupados_dia,6,202404,169.47,Média móvel 12m,229.442
+leitos_ocupados_dia,6,202405,210.26,Média móvel 12m,226.587
+leitos_ocupados_dia,6,202406,236.17,Média móvel 12m,224.554
+leitos_ocupados_dia,6,202407,301.68,Média móvel 12m,221.602
+leitos_ocupados_dia,6,202408,304.19,Média móvel 12m,214.915
+leitos_ocupados_dia,6,202409,256.67,Média móvel 12m,212.165
+leitos_ocupados_dia,6,202410,303.29,Média móvel 12m,208.527
+leitos_ocupados_dia,6,202411,234.07,Média móvel 12m,207.086
+leitos_ocupados_dia,6,202412,247.45,Média móvel 12m,206.022
+leitos_ocupados_dia,6,202501,249.81,Média móvel 12m,210.783
+leitos_ocupados_dia,6,202502,214.61,Média móvel 12m,221.057
+leitos_ocupados_dia,6,202503,203.71,Média móvel 12m,223.797
+leitos_ocupados_dia,6,202504,211.37,Média móvel 12m,232.598
+leitos_ocupados_dia,6,202505,228.1,Média móvel 12m,237.398
+leitos_ocupados_dia,6,202506,271.03,Média móvel 12m,240.739
+leitos_ocupados_dia,6,202507,270.58,Média móvel 12m,244.288
+leitos_ocupados_dia,6,202508,283.9,Média móvel 12m,244.255
+leitos_ocupados_dia,6,202509,212.57,Média móvel 12m,244.282
+leitos_ocupados_dia,6,202510,245.52,Média móvel 12m,247.773
+leitos_ocupados_dia,6,202511,222.8,Média móvel 12m,249.26
+leitos_ocupados_dia,6,202512,216.45,Média móvel 12m,252.165
+leitos_ocupados_dia,6,202401,207.23,Ridge (α=1) | F1 inércia + tendência,276.655
+leitos_ocupados_dia,6,202402,215.0,Ridge (α=1) | F1 inércia + tendência,275.181
+leitos_ocupados_dia,6,202403,203.39,Ridge (α=1) | F1 inércia + tendência,249.434
+leitos_ocupados_dia,6,202404,169.47,Ridge (α=1) | F1 inércia + tendência,243.238
+leitos_ocupados_dia,6,202405,210.26,Ridge (α=1) | F1 inércia + tendência,240.758
+leitos_ocupados_dia,6,202406,236.17,Ridge (α=1) | F1 inércia + tendência,231.621
+leitos_ocupados_dia,6,202407,301.68,Ridge (α=1) | F1 inércia + tendência,233.37
+leitos_ocupados_dia,6,202408,304.19,Ridge (α=1) | F1 inércia + tendência,241.004
+leitos_ocupados_dia,6,202409,256.67,Ridge (α=1) | F1 inércia + tendência,241.45
+leitos_ocupados_dia,6,202410,303.29,Ridge (α=1) | F1 inércia + tendência,239.367
+leitos_ocupados_dia,6,202411,234.07,Ridge (α=1) | F1 inércia + tendência,230.929
+leitos_ocupados_dia,6,202412,247.45,Ridge (α=1) | F1 inércia + tendência,231.719
+leitos_ocupados_dia,6,202501,249.81,Ridge (α=1) | F1 inércia + tendência,242.131
+leitos_ocupados_dia,6,202502,214.61,Ridge (α=1) | F1 inércia + tendência,250.935
+leitos_ocupados_dia,6,202503,203.71,Ridge (α=1) | F1 inércia + tendência,258.817
+leitos_ocupados_dia,6,202504,211.37,Ridge (α=1) | F1 inércia + tendência,252.439
+leitos_ocupados_dia,6,202505,228.1,Ridge (α=1) | F1 inércia + tendência,253.236
+leitos_ocupados_dia,6,202506,271.03,Ridge (α=1) | F1 inércia + tendência,250.914
+leitos_ocupados_dia,6,202507,270.58,Ridge (α=1) | F1 inércia + tendência,243.64
+leitos_ocupados_dia,6,202508,283.9,Ridge (α=1) | F1 inércia + tendência,249.468
+leitos_ocupados_dia,6,202509,212.57,Ridge (α=1) | F1 inércia + tendência,249.158
+leitos_ocupados_dia,6,202510,245.52,Ridge (α=1) | F1 inércia + tendência,241.917
+leitos_ocupados_dia,6,202511,222.8,Ridge (α=1) | F1 inércia + tendência,239.119
+leitos_ocupados_dia,6,202512,216.45,Ridge (α=1) | F1 inércia + tendência,233.787
+leitos_ocupados_dia,6,202401,207.23,Ridge (α=1) | F2 sazonal (mês binário),222.43
+leitos_ocupados_dia,6,202402,215.0,Ridge (α=1) | F2 sazonal (mês binário),233.073
+leitos_ocupados_dia,6,202403,203.39,Ridge (α=1) | F2 sazonal (mês binário),204.947
+leitos_ocupados_dia,6,202404,169.47,Ridge (α=1) | F2 sazonal (mês binário),204.889
+leitos_ocupados_dia,6,202405,210.26,Ridge (α=1) | F2 sazonal (mês binário),206.855
+leitos_ocupados_dia,6,202406,236.17,Ridge (α=1) | F2 sazonal (mês binário),223.547
+leitos_ocupados_dia,6,202407,301.68,Ridge (α=1) | F2 sazonal (mês binário),218.08
+leitos_ocupados_dia,6,202408,304.19,Ridge (α=1) | F2 sazonal (mês binário),214.402
+leitos_ocupados_dia,6,202409,256.67,Ridge (α=1) | F2 sazonal (mês binário),233.776
+leitos_ocupados_dia,6,202410,303.29,Ridge (α=1) | F2 sazonal (mês binário),220.204
+leitos_ocupados_dia,6,202411,234.07,Ridge (α=1) | F2 sazonal (mês binário),223.653
+leitos_ocupados_dia,6,202412,247.45,Ridge (α=1) | F2 sazonal (mês binário),203.346
+leitos_ocupados_dia,6,202501,249.81,Ridge (α=1) | F2 sazonal (mês binário),226.259
+leitos_ocupados_dia,6,202502,214.61,Ridge (α=1) | F2 sazonal (mês binário),253.521
+leitos_ocupados_dia,6,202503,203.71,Ridge (α=1) | F2 sazonal (mês binário),212.0
+leitos_ocupados_dia,6,202504,211.37,Ridge (α=1) | F2 sazonal (mês binário),217.664
+leitos_ocupados_dia,6,202505,228.1,Ridge (α=1) | F2 sazonal (mês binário),219.776
+leitos_ocupados_dia,6,202506,271.03,Ridge (α=1) | F2 sazonal (mês binário),234.429
+leitos_ocupados_dia,6,202507,270.58,Ridge (α=1) | F2 sazonal (mês binário),221.118
+leitos_ocupados_dia,6,202508,283.9,Ridge (α=1) | F2 sazonal (mês binário),205.313
+leitos_ocupados_dia,6,202509,212.57,Ridge (α=1) | F2 sazonal (mês binário),239.505
+leitos_ocupados_dia,6,202510,245.52,Ridge (α=1) | F2 sazonal (mês binário),219.818
+leitos_ocupados_dia,6,202511,222.8,Ridge (α=1) | F2 sazonal (mês binário),226.261
+leitos_ocupados_dia,6,202512,216.45,Ridge (α=1) | F2 sazonal (mês binário),213.145
+leitos_ocupados_dia,6,202401,207.23,Ridge (α=1) | F3 nível + sazonal,228.646
+leitos_ocupados_dia,6,202402,215.0,Ridge (α=1) | F3 nível + sazonal,237.848
+leitos_ocupados_dia,6,202403,203.39,Ridge (α=1) | F3 nível + sazonal,211.275
+leitos_ocupados_dia,6,202404,169.47,Ridge (α=1) | F3 nível + sazonal,212.475
+leitos_ocupados_dia,6,202405,210.26,Ridge (α=1) | F3 nível + sazonal,214.234
+leitos_ocupados_dia,6,202406,236.17,Ridge (α=1) | F3 nível + sazonal,229.701
+leitos_ocupados_dia,6,202407,301.68,Ridge (α=1) | F3 nível + sazonal,224.345
+leitos_ocupados_dia,6,202408,304.19,Ridge (α=1) | F3 nível + sazonal,223.66
+leitos_ocupados_dia,6,202409,256.67,Ridge (α=1) | F3 nível + sazonal,242.166
+leitos_ocupados_dia,6,202410,303.29,Ridge (α=1) | F3 nível + sazonal,229.306
+leitos_ocupados_dia,6,202411,234.07,Ridge (α=1) | F3 nível + sazonal,234.217
+leitos_ocupados_dia,6,202412,247.45,Ridge (α=1) | F3 nível + sazonal,211.618
+leitos_ocupados_dia,6,202501,249.81,Ridge (α=1) | F3 nível + sazonal,235.388
+leitos_ocupados_dia,6,202502,214.61,Ridge (α=1) | F3 nível + sazonal,262.88
+leitos_ocupados_dia,6,202503,203.71,Ridge (α=1) | F3 nível + sazonal,219.247
+leitos_ocupados_dia,6,202504,211.37,Ridge (α=1) | F3 nível + sazonal,226.373
+leitos_ocupados_dia,6,202505,228.1,Ridge (α=1) | F3 nível + sazonal,225.814
+leitos_ocupados_dia,6,202506,271.03,Ridge (α=1) | F3 nível + sazonal,239.567
+leitos_ocupados_dia,6,202507,270.58,Ridge (α=1) | F3 nível + sazonal,223.614
+leitos_ocupados_dia,6,202508,283.9,Ridge (α=1) | F3 nível + sazonal,207.342
+leitos_ocupados_dia,6,202509,212.57,Ridge (α=1) | F3 nível + sazonal,244.051
+leitos_ocupados_dia,6,202510,245.52,Ridge (α=1) | F3 nível + sazonal,222.505
+leitos_ocupados_dia,6,202511,222.8,Ridge (α=1) | F3 nível + sazonal,230.881
+leitos_ocupados_dia,6,202512,216.45,Ridge (α=1) | F3 nível + sazonal,216.76
+leitos_ocupados_dia,6,202401,207.23,Ridge (α=10) | F1 inércia + tendência,258.332
+leitos_ocupados_dia,6,202402,215.0,Ridge (α=10) | F1 inércia + tendência,253.544
+leitos_ocupados_dia,6,202403,203.39,Ridge (α=10) | F1 inércia + tendência,242.51
+leitos_ocupados_dia,6,202404,169.47,Ridge (α=10) | F1 inércia + tendência,239.4
+leitos_ocupados_dia,6,202405,210.26,Ridge (α=10) | F1 inércia + tendência,236.484
+leitos_ocupados_dia,6,202406,236.17,Ridge (α=10) | F1 inércia + tendência,230.52
+leitos_ocupados_dia,6,202407,301.68,Ridge (α=10) | F1 inércia + tendência,231.936
+leitos_ocupados_dia,6,202408,304.19,Ridge (α=10) | F1 inércia + tendência,238.533
+leitos_ocupados_dia,6,202409,256.67,Ridge (α=10) | F1 inércia + tendência,237.612
+leitos_ocupados_dia,6,202410,303.29,Ridge (α=10) | F1 inércia + tendência,234.98
+leitos_ocupados_dia,6,202411,234.07,Ridge (α=10) | F1 inércia + tendência,229.911
+leitos_ocupados_dia,6,202412,247.45,Ridge (α=10) | F1 inércia + tendência,230.018
+leitos_ocupados_dia,6,202501,249.81,Ridge (α=10) | F1 inércia + tendência,238.013
+leitos_ocupados_dia,6,202502,214.61,Ridge (α=10) | F1 inércia + tendência,244.157
+leitos_ocupados_dia,6,202503,203.71,Ridge (α=10) | F1 inércia + tendência,249.361
+leitos_ocupados_dia,6,202504,211.37,Ridge (α=10) | F1 inércia + tendência,247.602
+leitos_ocupados_dia,6,202505,228.1,Ridge (α=10) | F1 inércia + tendência,247.418
+leitos_ocupados_dia,6,202506,271.03,Ridge (α=10) | F1 inércia + tendência,246.37
+leitos_ocupados_dia,6,202507,270.58,Ridge (α=10) | F1 inércia + tendência,240.999
+leitos_ocupados_dia,6,202508,283.9,Ridge (α=10) | F1 inércia + tendência,245.391
+leitos_ocupados_dia,6,202509,212.57,Ridge (α=10) | F1 inércia + tendência,246.816
+leitos_ocupados_dia,6,202510,245.52,Ridge (α=10) | F1 inércia + tendência,240.91
+leitos_ocupados_dia,6,202511,222.8,Ridge (α=10) | F1 inércia + tendência,239.682
+leitos_ocupados_dia,6,202512,216.45,Ridge (α=10) | F1 inércia + tendência,234.971
+leitos_ocupados_dia,6,202401,207.23,Ridge (α=10) | F2 sazonal (mês binário),223.862
+leitos_ocupados_dia,6,202402,215.0,Ridge (α=10) | F2 sazonal (mês binário),234.523
+leitos_ocupados_dia,6,202403,203.39,Ridge (α=10) | F2 sazonal (mês binário),207.875
+leitos_ocupados_dia,6,202404,169.47,Ridge (α=10) | F2 sazonal (mês binário),206.33
+leitos_ocupados_dia,6,202405,210.26,Ridge (α=10) | F2 sazonal (mês binário),208.664
+leitos_ocupados_dia,6,202406,236.17,Ridge (α=10) | F2 sazonal (mês binário),224.44
+leitos_ocupados_dia,6,202407,301.68,Ridge (α=10) | F2 sazonal (mês binário),219.716
+leitos_ocupados_dia,6,202408,304.19,Ridge (α=10) | F2 sazonal (mês binário),214.04
+leitos_ocupados_dia,6,202409,256.67,Ridge (α=10) | F2 sazonal (mês binário),232.972
+leitos_ocupados_dia,6,202410,303.29,Ridge (α=10) | F2 sazonal (mês binário),219.888
+leitos_ocupados_dia,6,202411,234.07,Ridge (α=10) | F2 sazonal (mês binário),222.422
+leitos_ocupados_dia,6,202412,247.45,Ridge (α=10) | F2 sazonal (mês binário),206.621
+leitos_ocupados_dia,6,202501,249.81,Ridge (α=10) | F2 sazonal (mês binário),227.43
+leitos_ocupados_dia,6,202502,214.61,Ridge (α=10) | F2 sazonal (mês binário),251.601
+leitos_ocupados_dia,6,202503,203.71,Ridge (α=10) | F2 sazonal (mês binário),213.445
+leitos_ocupados_dia,6,202504,211.37,Ridge (α=10) | F2 sazonal (mês binário),217.007
+leitos_ocupados_dia,6,202505,228.1,Ridge (α=10) | F2 sazonal (mês binário),219.173
+leitos_ocupados_dia,6,202506,271.03,Ridge (α=10) | F2 sazonal (mês binário),233.053
+leitos_ocupados_dia,6,202507,270.58,Ridge (α=10) | F2 sazonal (mês binário),223.927
+leitos_ocupados_dia,6,202508,283.9,Ridge (α=10) | F2 sazonal (mês binário),209.344
+leitos_ocupados_dia,6,202509,212.57,Ridge (α=10) | F2 sazonal (mês binário),237.434
+leitos_ocupados_dia,6,202510,245.52,Ridge (α=10) | F2 sazonal (mês binário),222.269
+leitos_ocupados_dia,6,202511,222.8,Ridge (α=10) | F2 sazonal (mês binário),224.706
+leitos_ocupados_dia,6,202512,216.45,Ridge (α=10) | F2 sazonal (mês binário),214.356
+leitos_ocupados_dia,6,202401,207.23,Ridge (α=10) | F3 nível + sazonal,229.639
+leitos_ocupados_dia,6,202402,215.0,Ridge (α=10) | F3 nível + sazonal,239.141
+leitos_ocupados_dia,6,202403,203.39,Ridge (α=10) | F3 nível + sazonal,213.779
+leitos_ocupados_dia,6,202404,169.47,Ridge (α=10) | F3 nível + sazonal,213.246
+leitos_ocupados_dia,6,202405,210.26,Ridge (α=10) | F3 nível + sazonal,215.449
+leitos_ocupados_dia,6,202406,236.17,Ridge (α=10) | F3 nível + sazonal,230.166
+leitos_ocupados_dia,6,202407,301.68,Ridge (α=10) | F3 nível + sazonal,225.575
+leitos_ocupados_dia,6,202408,304.19,Ridge (α=10) | F3 nível + sazonal,222.352
+leitos_ocupados_dia,6,202409,256.67,Ridge (α=10) | F3 nível + sazonal,240.56
+leitos_ocupados_dia,6,202410,303.29,Ridge (α=10) | F3 nível + sazonal,228.134
+leitos_ocupados_dia,6,202411,234.07,Ridge (α=10) | F3 nível + sazonal,231.857
+leitos_ocupados_dia,6,202412,247.45,Ridge (α=10) | F3 nível + sazonal,214.258
+leitos_ocupados_dia,6,202501,249.81,Ridge (α=10) | F3 nível + sazonal,235.68
+leitos_ocupados_dia,6,202502,214.61,Ridge (α=10) | F3 nível + sazonal,259.836
+leitos_ocupados_dia,6,202503,203.71,Ridge (α=10) | F3 nível + sazonal,220.077
+leitos_ocupados_dia,6,202504,211.37,Ridge (α=10) | F3 nível + sazonal,224.77
+leitos_ocupados_dia,6,202505,228.1,Ridge (α=10) | F3 nível + sazonal,224.739
+leitos_ocupados_dia,6,202506,271.03,Ridge (α=10) | F3 nível + sazonal,237.77
+leitos_ocupados_dia,6,202507,270.58,Ridge (α=10) | F3 nível + sazonal,226.469
+leitos_ocupados_dia,6,202508,283.9,Ridge (α=10) | F3 nível + sazonal,211.529
+leitos_ocupados_dia,6,202509,212.57,Ridge (α=10) | F3 nível + sazonal,241.621
+leitos_ocupados_dia,6,202510,245.52,Ridge (α=10) | F3 nível + sazonal,224.968
+leitos_ocupados_dia,6,202511,222.8,Ridge (α=10) | F3 nível + sazonal,228.97
+leitos_ocupados_dia,6,202512,216.45,Ridge (α=10) | F3 nível + sazonal,217.791
+leitos_ocupados_dia,6,202401,207.23,Random Forest | F1 inércia + tendência,241.239
+leitos_ocupados_dia,6,202402,215.0,Random Forest | F1 inércia + tendência,245.845
+leitos_ocupados_dia,6,202403,203.39,Random Forest | F1 inércia + tendência,234.988
+leitos_ocupados_dia,6,202404,169.47,Random Forest | F1 inércia + tendência,238.204
+leitos_ocupados_dia,6,202405,210.26,Random Forest | F1 inércia + tendência,236.947
+leitos_ocupados_dia,6,202406,236.17,Random Forest | F1 inércia + tendência,234.973
+leitos_ocupados_dia,6,202407,301.68,Random Forest | F1 inércia + tendência,234.055
+leitos_ocupados_dia,6,202408,304.19,Random Forest | F1 inércia + tendência,231.312
+leitos_ocupados_dia,6,202409,256.67,Random Forest | F1 inércia + tendência,232.681
+leitos_ocupados_dia,6,202410,303.29,Random Forest | F1 inércia + tendência,210.167
+leitos_ocupados_dia,6,202411,234.07,Random Forest | F1 inércia + tendência,215.539
+leitos_ocupados_dia,6,202412,247.45,Random Forest | F1 inércia + tendência,205.837
+leitos_ocupados_dia,6,202501,249.81,Random Forest | F1 inércia + tendência,221.221
+leitos_ocupados_dia,6,202502,214.61,Random Forest | F1 inércia + tendência,240.992
+leitos_ocupados_dia,6,202503,203.71,Random Forest | F1 inércia + tendência,235.85
+leitos_ocupados_dia,6,202504,211.37,Random Forest | F1 inércia + tendência,263.428
+leitos_ocupados_dia,6,202505,228.1,Random Forest | F1 inércia + tendência,225.001
+leitos_ocupados_dia,6,202506,271.03,Random Forest | F1 inércia + tendência,227.499
+leitos_ocupados_dia,6,202507,270.58,Random Forest | F1 inércia + tendência,227.122
+leitos_ocupados_dia,6,202508,283.9,Random Forest | F1 inércia + tendência,225.682
+leitos_ocupados_dia,6,202509,212.57,Random Forest | F1 inércia + tendência,231.22
+leitos_ocupados_dia,6,202510,245.52,Random Forest | F1 inércia + tendência,228.39
+leitos_ocupados_dia,6,202511,222.8,Random Forest | F1 inércia + tendência,224.251
+leitos_ocupados_dia,6,202512,216.45,Random Forest | F1 inércia + tendência,230.339
+leitos_ocupados_dia,6,202401,207.23,Random Forest | F2 sazonal (mês binário),223.037
+leitos_ocupados_dia,6,202402,215.0,Random Forest | F2 sazonal (mês binário),251.169
+leitos_ocupados_dia,6,202403,203.39,Random Forest | F2 sazonal (mês binário),227.938
+leitos_ocupados_dia,6,202404,169.47,Random Forest | F2 sazonal (mês binário),212.964
+leitos_ocupados_dia,6,202405,210.26,Random Forest | F2 sazonal (mês binário),234.135
+leitos_ocupados_dia,6,202406,236.17,Random Forest | F2 sazonal (mês binário),239.044
+leitos_ocupados_dia,6,202407,301.68,Random Forest | F2 sazonal (mês binário),238.443
+leitos_ocupados_dia,6,202408,304.19,Random Forest | F2 sazonal (mês binário),221.925
+leitos_ocupados_dia,6,202409,256.67,Random Forest | F2 sazonal (mês binário),235.061
+leitos_ocupados_dia,6,202410,303.29,Random Forest | F2 sazonal (mês binário),213.281
+leitos_ocupados_dia,6,202411,234.07,Random Forest | F2 sazonal (mês binário),225.273
+leitos_ocupados_dia,6,202412,247.45,Random Forest | F2 sazonal (mês binário),210.421
+leitos_ocupados_dia,6,202501,249.81,Random Forest | F2 sazonal (mês binário),216.71
+leitos_ocupados_dia,6,202502,214.61,Random Forest | F2 sazonal (mês binário),239.304
+leitos_ocupados_dia,6,202503,203.71,Random Forest | F2 sazonal (mês binário),213.135
+leitos_ocupados_dia,6,202504,211.37,Random Forest | F2 sazonal (mês binário),250.065
+leitos_ocupados_dia,6,202505,228.1,Random Forest | F2 sazonal (mês binário),208.68
+leitos_ocupados_dia,6,202506,271.03,Random Forest | F2 sazonal (mês binário),213.654
+leitos_ocupados_dia,6,202507,270.58,Random Forest | F2 sazonal (mês binário),224.567
+leitos_ocupados_dia,6,202508,283.9,Random Forest | F2 sazonal (mês binário),223.943
+leitos_ocupados_dia,6,202509,212.57,Random Forest | F2 sazonal (mês binário),236.713
+leitos_ocupados_dia,6,202510,245.52,Random Forest | F2 sazonal (mês binário),230.76
+leitos_ocupados_dia,6,202511,222.8,Random Forest | F2 sazonal (mês binário),219.567
+leitos_ocupados_dia,6,202512,216.45,Random Forest | F2 sazonal (mês binário),224.648
+leitos_ocupados_dia,6,202401,207.23,Random Forest | F3 nível + sazonal,222.776
+leitos_ocupados_dia,6,202402,215.0,Random Forest | F3 nível + sazonal,256.87
+leitos_ocupados_dia,6,202403,203.39,Random Forest | F3 nível + sazonal,223.535
+leitos_ocupados_dia,6,202404,169.47,Random Forest | F3 nível + sazonal,212.963
+leitos_ocupados_dia,6,202405,210.26,Random Forest | F3 nível + sazonal,233.332
+leitos_ocupados_dia,6,202406,236.17,Random Forest | F3 nível + sazonal,237.993
+leitos_ocupados_dia,6,202407,301.68,Random Forest | F3 nível + sazonal,237.546
+leitos_ocupados_dia,6,202408,304.19,Random Forest | F3 nível + sazonal,241.087
+leitos_ocupados_dia,6,202409,256.67,Random Forest | F3 nível + sazonal,248.736
+leitos_ocupados_dia,6,202410,303.29,Random Forest | F3 nível + sazonal,234.992
+leitos_ocupados_dia,6,202411,234.07,Random Forest | F3 nível + sazonal,234.671
+leitos_ocupados_dia,6,202412,247.45,Random Forest | F3 nível + sazonal,216.186
+leitos_ocupados_dia,6,202501,249.81,Random Forest | F3 nível + sazonal,241.259
+leitos_ocupados_dia,6,202502,214.61,Random Forest | F3 nível + sazonal,254.414
+leitos_ocupados_dia,6,202503,203.71,Random Forest | F3 nível + sazonal,231.464
+leitos_ocupados_dia,6,202504,211.37,Random Forest | F3 nível + sazonal,266.958
+leitos_ocupados_dia,6,202505,228.1,Random Forest | F3 nível + sazonal,208.917
+leitos_ocupados_dia,6,202506,271.03,Random Forest | F3 nível + sazonal,214.959
+leitos_ocupados_dia,6,202507,270.58,Random Forest | F3 nível + sazonal,224.109
+leitos_ocupados_dia,6,202508,283.9,Random Forest | F3 nível + sazonal,223.54
+leitos_ocupados_dia,6,202509,212.57,Random Forest | F3 nível + sazonal,235.123
+leitos_ocupados_dia,6,202510,245.52,Random Forest | F3 nível + sazonal,231.185
+leitos_ocupados_dia,6,202511,222.8,Random Forest | F3 nível + sazonal,220.958
+leitos_ocupados_dia,6,202512,216.45,Random Forest | F3 nível + sazonal,225.63
+leitos_ocupados_dia,6,202401,207.23,XGBoost | F1 inércia + tendência,244.922
+leitos_ocupados_dia,6,202402,215.0,XGBoost | F1 inércia + tendência,254.758
+leitos_ocupados_dia,6,202403,203.39,XGBoost | F1 inércia + tendência,223.998
+leitos_ocupados_dia,6,202404,169.47,XGBoost | F1 inércia + tendência,209.525
+leitos_ocupados_dia,6,202405,210.26,XGBoost | F1 inércia + tendência,215.216
+leitos_ocupados_dia,6,202406,236.17,XGBoost | F1 inércia + tendência,220.586
+leitos_ocupados_dia,6,202407,301.68,XGBoost | F1 inércia + tendência,210.889
+leitos_ocupados_dia,6,202408,304.19,XGBoost | F1 inércia + tendência,215.715
+leitos_ocupados_dia,6,202409,256.67,XGBoost | F1 inércia + tendência,217.199
+leitos_ocupados_dia,6,202410,303.29,XGBoost | F1 inércia + tendência,208.752
+leitos_ocupados_dia,6,202411,234.07,XGBoost | F1 inércia + tendência,205.125
+leitos_ocupados_dia,6,202412,247.45,XGBoost | F1 inércia + tendência,186.315
+leitos_ocupados_dia,6,202501,249.81,XGBoost | F1 inércia + tendência,236.422
+leitos_ocupados_dia,6,202502,214.61,XGBoost | F1 inércia + tendência,265.053
+leitos_ocupados_dia,6,202503,203.71,XGBoost | F1 inércia + tendência,252.497
+leitos_ocupados_dia,6,202504,211.37,XGBoost | F1 inércia + tendência,277.097
+leitos_ocupados_dia,6,202505,228.1,XGBoost | F1 inércia + tendência,243.706
+leitos_ocupados_dia,6,202506,271.03,XGBoost | F1 inércia + tendência,241.572
+leitos_ocupados_dia,6,202507,270.58,XGBoost | F1 inércia + tendência,234.392
+leitos_ocupados_dia,6,202508,283.9,XGBoost | F1 inércia + tendência,219.812
+leitos_ocupados_dia,6,202509,212.57,XGBoost | F1 inércia + tendência,223.947
+leitos_ocupados_dia,6,202510,245.52,XGBoost | F1 inércia + tendência,221.145
+leitos_ocupados_dia,6,202511,222.8,XGBoost | F1 inércia + tendência,216.707
+leitos_ocupados_dia,6,202512,216.45,XGBoost | F1 inércia + tendência,238.598
+leitos_ocupados_dia,6,202401,207.23,XGBoost | F2 sazonal (mês binário),227.434
+leitos_ocupados_dia,6,202402,215.0,XGBoost | F2 sazonal (mês binário),292.503
+leitos_ocupados_dia,6,202403,203.39,XGBoost | F2 sazonal (mês binário),224.635
+leitos_ocupados_dia,6,202404,169.47,XGBoost | F2 sazonal (mês binário),206.965
+leitos_ocupados_dia,6,202405,210.26,XGBoost | F2 sazonal (mês binário),247.573
+leitos_ocupados_dia,6,202406,236.17,XGBoost | F2 sazonal (mês binário),235.981
+leitos_ocupados_dia,6,202407,301.68,XGBoost | F2 sazonal (mês binário),229.586
+leitos_ocupados_dia,6,202408,304.19,XGBoost | F2 sazonal (mês binário),219.587
+leitos_ocupados_dia,6,202409,256.67,XGBoost | F2 sazonal (mês binário),237.695
+leitos_ocupados_dia,6,202410,303.29,XGBoost | F2 sazonal (mês binário),217.152
+leitos_ocupados_dia,6,202411,234.07,XGBoost | F2 sazonal (mês binário),221.489
+leitos_ocupados_dia,6,202412,247.45,XGBoost | F2 sazonal (mês binário),195.862
+leitos_ocupados_dia,6,202501,249.81,XGBoost | F2 sazonal (mês binário),206.609
+leitos_ocupados_dia,6,202502,214.61,XGBoost | F2 sazonal (mês binário),246.413
+leitos_ocupados_dia,6,202503,203.71,XGBoost | F2 sazonal (mês binário),207.862
+leitos_ocupados_dia,6,202504,211.37,XGBoost | F2 sazonal (mês binário),267.447
+leitos_ocupados_dia,6,202505,228.1,XGBoost | F2 sazonal (mês binário),210.696
+leitos_ocupados_dia,6,202506,271.03,XGBoost | F2 sazonal (mês binário),223.086
+leitos_ocupados_dia,6,202507,270.58,XGBoost | F2 sazonal (mês binário),227.264
+leitos_ocupados_dia,6,202508,283.9,XGBoost | F2 sazonal (mês binário),216.625
+leitos_ocupados_dia,6,202509,212.57,XGBoost | F2 sazonal (mês binário),227.403
+leitos_ocupados_dia,6,202510,245.52,XGBoost | F2 sazonal (mês binário),227.524
+leitos_ocupados_dia,6,202511,222.8,XGBoost | F2 sazonal (mês binário),222.234
+leitos_ocupados_dia,6,202512,216.45,XGBoost | F2 sazonal (mês binário),238.455
+leitos_ocupados_dia,6,202401,207.23,XGBoost | F3 nível + sazonal,226.871
+leitos_ocupados_dia,6,202402,215.0,XGBoost | F3 nível + sazonal,285.693
+leitos_ocupados_dia,6,202403,203.39,XGBoost | F3 nível + sazonal,224.426
+leitos_ocupados_dia,6,202404,169.47,XGBoost | F3 nível + sazonal,216.915
+leitos_ocupados_dia,6,202405,210.26,XGBoost | F3 nível + sazonal,242.823
+leitos_ocupados_dia,6,202406,236.17,XGBoost | F3 nível + sazonal,230.809
+leitos_ocupados_dia,6,202407,301.68,XGBoost | F3 nível + sazonal,228.476
+leitos_ocupados_dia,6,202408,304.19,XGBoost | F3 nível + sazonal,236.992
+leitos_ocupados_dia,6,202409,256.67,XGBoost | F3 nível + sazonal,255.089
+leitos_ocupados_dia,6,202410,303.29,XGBoost | F3 nível + sazonal,244.148
+leitos_ocupados_dia,6,202411,234.07,XGBoost | F3 nível + sazonal,221.405
+leitos_ocupados_dia,6,202412,247.45,XGBoost | F3 nível + sazonal,202.651
+leitos_ocupados_dia,6,202501,249.81,XGBoost | F3 nível + sazonal,235.291
+leitos_ocupados_dia,6,202502,214.61,XGBoost | F3 nível + sazonal,260.897
+leitos_ocupados_dia,6,202503,203.71,XGBoost | F3 nível + sazonal,229.789
+leitos_ocupados_dia,6,202504,211.37,XGBoost | F3 nível + sazonal,300.674
+leitos_ocupados_dia,6,202505,228.1,XGBoost | F3 nível + sazonal,215.081
+leitos_ocupados_dia,6,202506,271.03,XGBoost | F3 nível + sazonal,222.195
+leitos_ocupados_dia,6,202507,270.58,XGBoost | F3 nível + sazonal,230.554
+leitos_ocupados_dia,6,202508,283.9,XGBoost | F3 nível + sazonal,213.565
+leitos_ocupados_dia,6,202509,212.57,XGBoost | F3 nível + sazonal,224.012
+leitos_ocupados_dia,6,202510,245.52,XGBoost | F3 nível + sazonal,226.39
+leitos_ocupados_dia,6,202511,222.8,XGBoost | F3 nível + sazonal,221.838
+leitos_ocupados_dia,6,202512,216.45,XGBoost | F3 nível + sazonal,235.538
+leitos_ocupados_dia,6,202401,207.23,SARIMAX,243.004
+leitos_ocupados_dia,6,202402,215.0,SARIMAX,230.145
+leitos_ocupados_dia,6,202403,203.39,SARIMAX,210.83
+leitos_ocupados_dia,6,202404,169.47,SARIMAX,199.212
+leitos_ocupados_dia,6,202405,210.26,SARIMAX,187.488
+leitos_ocupados_dia,6,202406,236.17,SARIMAX,210.186
+leitos_ocupados_dia,6,202407,301.68,SARIMAX,209.114
+leitos_ocupados_dia,6,202408,304.19,SARIMAX,197.442
+leitos_ocupados_dia,6,202409,256.67,SARIMAX,216.966
+leitos_ocupados_dia,6,202410,303.29,SARIMAX,195.184
+leitos_ocupados_dia,6,202411,234.07,SARIMAX,206.715
+leitos_ocupados_dia,6,202412,247.45,SARIMAX,211.339
+leitos_ocupados_dia,6,202501,249.81,SARIMAX,253.774
+leitos_ocupados_dia,6,202502,214.61,SARIMAX,290.095
+leitos_ocupados_dia,6,202503,203.71,SARIMAX,251.698
+leitos_ocupados_dia,6,202504,211.37,SARIMAX,269.896
+leitos_ocupados_dia,6,202505,228.1,SARIMAX,251.891
+leitos_ocupados_dia,6,202506,271.03,SARIMAX,264.354
+leitos_ocupados_dia,6,202507,270.58,SARIMAX,266.079
+leitos_ocupados_dia,6,202508,283.9,SARIMAX,233.209
+leitos_ocupados_dia,6,202509,212.57,SARIMAX,236.659
+leitos_ocupados_dia,6,202510,245.52,SARIMAX,235.11
+leitos_ocupados_dia,6,202511,222.8,SARIMAX,232.141
+leitos_ocupados_dia,6,202512,216.45,SARIMAX,244.067
+internacoes,1,202401,1781.0,Persistência,1700.0
+internacoes,1,202402,1776.0,Persistência,1781.0
+internacoes,1,202403,1819.0,Persistência,1776.0
+internacoes,1,202404,1627.0,Persistência,1819.0
+internacoes,1,202405,1826.0,Persistência,1627.0
+internacoes,1,202406,2093.0,Persistência,1826.0
+internacoes,1,202407,2448.0,Persistência,2093.0
+internacoes,1,202408,2519.0,Persistência,2448.0
+internacoes,1,202409,2225.0,Persistência,2519.0
+internacoes,1,202410,2401.0,Persistência,2225.0
+internacoes,1,202411,2092.0,Persistência,2401.0
+internacoes,1,202412,2053.0,Persistência,2092.0
+internacoes,1,202501,2120.0,Persistência,2053.0
+internacoes,1,202502,1893.0,Persistência,2120.0
+internacoes,1,202503,1976.0,Persistência,1893.0
+internacoes,1,202504,1953.0,Persistência,1976.0
+internacoes,1,202505,2089.0,Persistência,1953.0
+internacoes,1,202506,2019.0,Persistência,2089.0
+internacoes,1,202507,2170.0,Persistência,2019.0
+internacoes,1,202508,2131.0,Persistência,2170.0
+internacoes,1,202509,1960.0,Persistência,2131.0
+internacoes,1,202510,2110.0,Persistência,1960.0
+internacoes,1,202511,1889.0,Persistência,2110.0
+internacoes,1,202512,1648.0,Persistência,1889.0
+internacoes,1,202401,1781.0,Sazonal ingênuo,2062.0
+internacoes,1,202402,1776.0,Sazonal ingênuo,2236.0
+internacoes,1,202403,1819.0,Sazonal ingênuo,1905.0
+internacoes,1,202404,1627.0,Sazonal ingênuo,1796.0
+internacoes,1,202405,1826.0,Sazonal ingênuo,1985.0
+internacoes,1,202406,2093.0,Sazonal ingênuo,2101.0
+internacoes,1,202407,2448.0,Sazonal ingênuo,2048.0
+internacoes,1,202408,2519.0,Sazonal ingênuo,1554.0
+internacoes,1,202409,2225.0,Sazonal ingênuo,1830.0
+internacoes,1,202410,2401.0,Sazonal ingênuo,1779.0
+internacoes,1,202411,2092.0,Sazonal ingênuo,1590.0
+internacoes,1,202412,2053.0,Sazonal ingênuo,1700.0
+internacoes,1,202501,2120.0,Sazonal ingênuo,1781.0
+internacoes,1,202502,1893.0,Sazonal ingênuo,1776.0
+internacoes,1,202503,1976.0,Sazonal ingênuo,1819.0
+internacoes,1,202504,1953.0,Sazonal ingênuo,1627.0
+internacoes,1,202505,2089.0,Sazonal ingênuo,1826.0
+internacoes,1,202506,2019.0,Sazonal ingênuo,2093.0
+internacoes,1,202507,2170.0,Sazonal ingênuo,2448.0
+internacoes,1,202508,2131.0,Sazonal ingênuo,2519.0
+internacoes,1,202509,1960.0,Sazonal ingênuo,2225.0
+internacoes,1,202510,2110.0,Sazonal ingênuo,2401.0
+internacoes,1,202511,1889.0,Sazonal ingênuo,2092.0
+internacoes,1,202512,1648.0,Sazonal ingênuo,2053.0
+internacoes,1,202401,1781.0,Média móvel 12m,1882.167
+internacoes,1,202402,1776.0,Média móvel 12m,1858.75
+internacoes,1,202403,1819.0,Média móvel 12m,1820.417
+internacoes,1,202404,1627.0,Média móvel 12m,1813.25
+internacoes,1,202405,1826.0,Média móvel 12m,1799.167
+internacoes,1,202406,2093.0,Média móvel 12m,1785.917
+internacoes,1,202407,2448.0,Média móvel 12m,1785.25
+internacoes,1,202408,2519.0,Média móvel 12m,1818.583
+internacoes,1,202409,2225.0,Média móvel 12m,1899.0
+internacoes,1,202410,2401.0,Média móvel 12m,1931.917
+internacoes,1,202411,2092.0,Média móvel 12m,1983.75
+internacoes,1,202412,2053.0,Média móvel 12m,2025.583
+internacoes,1,202501,2120.0,Média móvel 12m,2055.0
+internacoes,1,202502,1893.0,Média móvel 12m,2083.25
+internacoes,1,202503,1976.0,Média móvel 12m,2093.0
+internacoes,1,202504,1953.0,Média móvel 12m,2106.083
+internacoes,1,202505,2089.0,Média móvel 12m,2133.25
+internacoes,1,202506,2019.0,Média móvel 12m,2155.167
+internacoes,1,202507,2170.0,Média móvel 12m,2149.0
+internacoes,1,202508,2131.0,Média móvel 12m,2125.833
+internacoes,1,202509,1960.0,Média móvel 12m,2093.5
+internacoes,1,202510,2110.0,Média móvel 12m,2071.417
+internacoes,1,202511,1889.0,Média móvel 12m,2047.167
+internacoes,1,202512,1648.0,Média móvel 12m,2030.25
+internacoes,1,202401,1781.0,Ridge (α=1) | F1 inércia + tendência,1778.916
+internacoes,1,202402,1776.0,Ridge (α=1) | F1 inércia + tendência,1806.421
+internacoes,1,202403,1819.0,Ridge (α=1) | F1 inércia + tendência,1806.384
+internacoes,1,202404,1627.0,Ridge (α=1) | F1 inércia + tendência,1830.845
+internacoes,1,202405,1826.0,Ridge (α=1) | F1 inércia + tendência,1726.818
+internacoes,1,202406,2093.0,Ridge (α=1) | F1 inércia + tendência,1838.306
+internacoes,1,202407,2448.0,Ridge (α=1) | F1 inércia + tendência,2002.263
+internacoes,1,202408,2519.0,Ridge (α=1) | F1 inércia + tendência,2206.354
+internacoes,1,202409,2225.0,Ridge (α=1) | F1 inércia + tendência,2259.822
+internacoes,1,202410,2401.0,Ridge (α=1) | F1 inércia + tendência,2060.452
+internacoes,1,202411,2092.0,Ridge (α=1) | F1 inércia + tendência,2185.097
+internacoes,1,202412,2053.0,Ridge (α=1) | F1 inércia + tendência,1973.148
+internacoes,1,202501,2120.0,Ridge (α=1) | F1 inércia + tendência,1939.168
+internacoes,1,202502,1893.0,Ridge (α=1) | F1 inércia + tendência,1978.481
+internacoes,1,202503,1976.0,Ridge (α=1) | F1 inércia + tendência,1844.832
+internacoes,1,202504,1953.0,Ridge (α=1) | F1 inércia + tendência,1909.173
+internacoes,1,202505,2089.0,Ridge (α=1) | F1 inércia + tendência,1911.003
+internacoes,1,202506,2019.0,Ridge (α=1) | F1 inércia + tendência,2020.244
+internacoes,1,202507,2170.0,Ridge (α=1) | F1 inércia + tendência,1997.189
+internacoes,1,202508,2131.0,Ridge (α=1) | F1 inércia + tendência,2117.568
+internacoes,1,202509,1960.0,Ridge (α=1) | F1 inércia + tendência,2097.52
+internacoes,1,202510,2110.0,Ridge (α=1) | F1 inércia + tendência,1992.581
+internacoes,1,202511,1889.0,Ridge (α=1) | F1 inércia + tendência,2064.719
+internacoes,1,202512,1648.0,Ridge (α=1) | F1 inércia + tendência,1925.818
+internacoes,1,202401,1781.0,Ridge (α=1) | F2 sazonal (mês binário),1772.676
+internacoes,1,202402,1776.0,Ridge (α=1) | F2 sazonal (mês binário),1748.011
+internacoes,1,202403,1819.0,Ridge (α=1) | F2 sazonal (mês binário),1630.094
+internacoes,1,202404,1627.0,Ridge (α=1) | F2 sazonal (mês binário),1693.925
+internacoes,1,202405,1826.0,Ridge (α=1) | F2 sazonal (mês binário),1750.411
+internacoes,1,202406,2093.0,Ridge (α=1) | F2 sazonal (mês binário),1756.246
+internacoes,1,202407,2448.0,Ridge (α=1) | F2 sazonal (mês binário),1959.823
+internacoes,1,202408,2519.0,Ridge (α=1) | F2 sazonal (mês binário),2085.575
+internacoes,1,202409,2225.0,Ridge (α=1) | F2 sazonal (mês binário),2347.67
+internacoes,1,202410,2401.0,Ridge (α=1) | F2 sazonal (mês binário),2101.592
+internacoes,1,202411,2092.0,Ridge (α=1) | F2 sazonal (mês binário),2157.234
+internacoes,1,202412,2053.0,Ridge (α=1) | F2 sazonal (mês binário),1956.064
+internacoes,1,202501,2120.0,Ridge (α=1) | F2 sazonal (mês binário),2038.126
+internacoes,1,202502,1893.0,Ridge (α=1) | F2 sazonal (mês binário),2044.496
+internacoes,1,202503,1976.0,Ridge (α=1) | F2 sazonal (mês binário),1743.252
+internacoes,1,202504,1953.0,Ridge (α=1) | F2 sazonal (mês binário),1846.627
+internacoes,1,202505,2089.0,Ridge (α=1) | F2 sazonal (mês binário),2028.033
+internacoes,1,202506,2019.0,Ridge (α=1) | F2 sazonal (mês binário),2031.393
+internacoes,1,202507,2170.0,Ridge (α=1) | F2 sazonal (mês binário),2013.208
+internacoes,1,202508,2131.0,Ridge (α=1) | F2 sazonal (mês binário),1978.835
+internacoes,1,202509,1960.0,Ridge (α=1) | F2 sazonal (mês binário),2110.401
+internacoes,1,202510,2110.0,Ridge (α=1) | F2 sazonal (mês binário),1981.292
+internacoes,1,202511,1889.0,Ridge (α=1) | F2 sazonal (mês binário),1965.467
+internacoes,1,202512,1648.0,Ridge (α=1) | F2 sazonal (mês binário),1854.239
+internacoes,1,202401,1781.0,Ridge (α=1) | F3 nível + sazonal,1775.502
+internacoes,1,202402,1776.0,Ridge (α=1) | F3 nível + sazonal,1747.709
+internacoes,1,202403,1819.0,Ridge (α=1) | F3 nível + sazonal,1626.653
+internacoes,1,202404,1627.0,Ridge (α=1) | F3 nível + sazonal,1690.847
+internacoes,1,202405,1826.0,Ridge (α=1) | F3 nível + sazonal,1745.041
+internacoes,1,202406,2093.0,Ridge (α=1) | F3 nível + sazonal,1749.664
+internacoes,1,202407,2448.0,Ridge (α=1) | F3 nível + sazonal,1954.672
+internacoes,1,202408,2519.0,Ridge (α=1) | F3 nível + sazonal,2087.546
+internacoes,1,202409,2225.0,Ridge (α=1) | F3 nível + sazonal,2359.893
+internacoes,1,202410,2401.0,Ridge (α=1) | F3 nível + sazonal,2113.811
+internacoes,1,202411,2092.0,Ridge (α=1) | F3 nível + sazonal,2173.486
+internacoes,1,202412,2053.0,Ridge (α=1) | F3 nível + sazonal,1975.021
+internacoes,1,202501,2120.0,Ridge (α=1) | F3 nível + sazonal,2057.885
+internacoes,1,202502,1893.0,Ridge (α=1) | F3 nível + sazonal,2063.001
+internacoes,1,202503,1976.0,Ridge (α=1) | F3 nível + sazonal,1763.18
+internacoes,1,202504,1953.0,Ridge (α=1) | F3 nível + sazonal,1862.086
+internacoes,1,202505,2089.0,Ridge (α=1) | F3 nível + sazonal,2042.437
+internacoes,1,202506,2019.0,Ridge (α=1) | F3 nível + sazonal,2045.873
+internacoes,1,202507,2170.0,Ridge (α=1) | F3 nível + sazonal,2027.225
+internacoes,1,202508,2131.0,Ridge (α=1) | F3 nível + sazonal,1988.57
+internacoes,1,202509,1960.0,Ridge (α=1) | F3 nível + sazonal,2116.181
+internacoes,1,202510,2110.0,Ridge (α=1) | F3 nível + sazonal,1986.046
+internacoes,1,202511,1889.0,Ridge (α=1) | F3 nível + sazonal,1969.145
+internacoes,1,202512,1648.0,Ridge (α=1) | F3 nível + sazonal,1856.98
+internacoes,1,202401,1781.0,Ridge (α=10) | F1 inércia + tendência,1767.841
+internacoes,1,202402,1776.0,Ridge (α=10) | F1 inércia + tendência,1788.878
+internacoes,1,202403,1819.0,Ridge (α=10) | F1 inércia + tendência,1794.475
+internacoes,1,202404,1627.0,Ridge (α=10) | F1 inércia + tendência,1818.688
+internacoes,1,202405,1826.0,Ridge (α=10) | F1 inércia + tendência,1728.387
+internacoes,1,202406,2093.0,Ridge (α=10) | F1 inércia + tendência,1823.742
+internacoes,1,202407,2448.0,Ridge (α=10) | F1 inércia + tendência,1971.054
+internacoes,1,202408,2519.0,Ridge (α=10) | F1 inércia + tendência,2167.743
+internacoes,1,202409,2225.0,Ridge (α=10) | F1 inércia + tendência,2245.804
+internacoes,1,202410,2401.0,Ridge (α=10) | F1 inércia + tendência,2085.329
+internacoes,1,202411,2092.0,Ridge (α=10) | F1 inércia + tendência,2186.636
+internacoes,1,202412,2053.0,Ridge (α=10) | F1 inércia + tendência,1994.972
+internacoes,1,202501,2120.0,Ridge (α=10) | F1 inércia + tendência,1959.5
+internacoes,1,202502,1893.0,Ridge (α=10) | F1 inércia + tendência,1984.785
+internacoes,1,202503,1976.0,Ridge (α=10) | F1 inércia + tendência,1867.166
+internacoes,1,202504,1953.0,Ridge (α=10) | F1 inércia + tendência,1920.006
+internacoes,1,202505,2089.0,Ridge (α=10) | F1 inércia + tendência,1920.261
+internacoes,1,202506,2019.0,Ridge (α=10) | F1 inércia + tendência,2021.395
+internacoes,1,202507,2170.0,Ridge (α=10) | F1 inércia + tendência,2006.26
+internacoes,1,202508,2131.0,Ridge (α=10) | F1 inércia + tendência,2115.003
+internacoes,1,202509,1960.0,Ridge (α=10) | F1 inércia + tendência,2097.222
+internacoes,1,202510,2110.0,Ridge (α=10) | F1 inércia + tendência,2004.475
+internacoes,1,202511,1889.0,Ridge (α=10) | F1 inércia + tendência,2058.929
+internacoes,1,202512,1648.0,Ridge (α=10) | F1 inércia + tendência,1931.407
+internacoes,1,202401,1781.0,Ridge (α=10) | F2 sazonal (mês binário),1779.785
+internacoes,1,202402,1776.0,Ridge (α=10) | F2 sazonal (mês binário),1761.881
+internacoes,1,202403,1819.0,Ridge (α=10) | F2 sazonal (mês binário),1650.421
+internacoes,1,202404,1627.0,Ridge (α=10) | F2 sazonal (mês binário),1699.21
+internacoes,1,202405,1826.0,Ridge (α=10) | F2 sazonal (mês binário),1750.532
+internacoes,1,202406,2093.0,Ridge (α=10) | F2 sazonal (mês binário),1761.51
+internacoes,1,202407,2448.0,Ridge (α=10) | F2 sazonal (mês binário),1943.292
+internacoes,1,202408,2519.0,Ridge (α=10) | F2 sazonal (mês binário),2052.213
+internacoes,1,202409,2225.0,Ridge (α=10) | F2 sazonal (mês binário),2290.304
+internacoes,1,202410,2401.0,Ridge (α=10) | F2 sazonal (mês binário),2080.257
+internacoes,1,202411,2092.0,Ridge (α=10) | F2 sazonal (mês binário),2132.733
+internacoes,1,202412,2053.0,Ridge (α=10) | F2 sazonal (mês binário),1953.414
+internacoes,1,202501,2120.0,Ridge (α=10) | F2 sazonal (mês binário),2030.134
+internacoes,1,202502,1893.0,Ridge (α=10) | F2 sazonal (mês binário),2041.376
+internacoes,1,202503,1976.0,Ridge (α=10) | F2 sazonal (mês binário),1769.913
+internacoes,1,202504,1953.0,Ridge (α=10) | F2 sazonal (mês binário),1852.407
+internacoes,1,202505,2089.0,Ridge (α=10) | F2 sazonal (mês binário),2017.002
+internacoes,1,202506,2019.0,Ridge (α=10) | F2 sazonal (mês binário),2028.251
+internacoes,1,202507,2170.0,Ridge (α=10) | F2 sazonal (mês binário),2014.948
+internacoes,1,202508,2131.0,Ridge (α=10) | F2 sazonal (mês binário),1983.86
+internacoes,1,202509,1960.0,Ridge (α=10) | F2 sazonal (mês binário),2097.858
+internacoes,1,202510,2110.0,Ridge (α=10) | F2 sazonal (mês binário),1985.101
+internacoes,1,202511,1889.0,Ridge (α=10) | F2 sazonal (mês binário),1967.044
+internacoes,1,202512,1648.0,Ridge (α=10) | F2 sazonal (mês binário),1861.336
+internacoes,1,202401,1781.0,Ridge (α=10) | F3 nível + sazonal,1781.877
+internacoes,1,202402,1776.0,Ridge (α=10) | F3 nível + sazonal,1761.521
+internacoes,1,202403,1819.0,Ridge (α=10) | F3 nível + sazonal,1646.817
+internacoes,1,202404,1627.0,Ridge (α=10) | F3 nível + sazonal,1696.072
+internacoes,1,202405,1826.0,Ridge (α=10) | F3 nível + sazonal,1745.051
+internacoes,1,202406,2093.0,Ridge (α=10) | F3 nível + sazonal,1755.428
+internacoes,1,202407,2448.0,Ridge (α=10) | F3 nível + sazonal,1939.075
+internacoes,1,202408,2519.0,Ridge (α=10) | F3 nível + sazonal,2053.993
+internacoes,1,202409,2225.0,Ridge (α=10) | F3 nível + sazonal,2301.637
+internacoes,1,202410,2401.0,Ridge (α=10) | F3 nível + sazonal,2090.422
+internacoes,1,202411,2092.0,Ridge (α=10) | F3 nível + sazonal,2146.805
+internacoes,1,202412,2053.0,Ridge (α=10) | F3 nível + sazonal,1969.385
+internacoes,1,202501,2120.0,Ridge (α=10) | F3 nível + sazonal,2047.254
+internacoes,1,202502,1893.0,Ridge (α=10) | F3 nível + sazonal,2057.715
+internacoes,1,202503,1976.0,Ridge (α=10) | F3 nível + sazonal,1786.765
+internacoes,1,202504,1953.0,Ridge (α=10) | F3 nível + sazonal,1866.602
+internacoes,1,202505,2089.0,Ridge (α=10) | F3 nível + sazonal,2030.939
+internacoes,1,202506,2019.0,Ridge (α=10) | F3 nível + sazonal,2042.825
+internacoes,1,202507,2170.0,Ridge (α=10) | F3 nível + sazonal,2029.238
+internacoes,1,202508,2131.0,Ridge (α=10) | F3 nível + sazonal,1994.712
+internacoes,1,202509,1960.0,Ridge (α=10) | F3 nível + sazonal,2104.618
+internacoes,1,202510,2110.0,Ridge (α=10) | F3 nível + sazonal,1990.313
+internacoes,1,202511,1889.0,Ridge (α=10) | F3 nível + sazonal,1971.134
+internacoes,1,202512,1648.0,Ridge (α=10) | F3 nível + sazonal,1864.177
+internacoes,1,202401,1781.0,Random Forest | F1 inércia + tendência,1741.021
+internacoes,1,202402,1776.0,Random Forest | F1 inércia + tendência,1743.938
+internacoes,1,202403,1819.0,Random Forest | F1 inércia + tendência,1727.045
+internacoes,1,202404,1627.0,Random Forest | F1 inércia + tendência,1771.481
+internacoes,1,202405,1826.0,Random Forest | F1 inércia + tendência,1807.294
+internacoes,1,202406,2093.0,Random Forest | F1 inércia + tendência,1826.779
+internacoes,1,202407,2448.0,Random Forest | F1 inércia + tendência,2013.789
+internacoes,1,202408,2519.0,Random Forest | F1 inércia + tendência,2038.546
+internacoes,1,202409,2225.0,Random Forest | F1 inércia + tendência,2131.077
+internacoes,1,202410,2401.0,Random Forest | F1 inércia + tendência,2182.931
+internacoes,1,202411,2092.0,Random Forest | F1 inércia + tendência,2281.082
+internacoes,1,202412,2053.0,Random Forest | F1 inércia + tendência,2223.747
+internacoes,1,202501,2120.0,Random Forest | F1 inércia + tendência,1964.868
+internacoes,1,202502,1893.0,Random Forest | F1 inércia + tendência,2132.986
+internacoes,1,202503,1976.0,Random Forest | F1 inércia + tendência,1838.305
+internacoes,1,202504,1953.0,Random Forest | F1 inércia + tendência,1885.489
+internacoes,1,202505,2089.0,Random Forest | F1 inércia + tendência,1952.419
+internacoes,1,202506,2019.0,Random Forest | F1 inércia + tendência,2096.554
+internacoes,1,202507,2170.0,Random Forest | F1 inércia + tendência,2031.586
+internacoes,1,202508,2131.0,Random Forest | F1 inércia + tendência,2142.778
+internacoes,1,202509,1960.0,Random Forest | F1 inércia + tendência,2140.999
+internacoes,1,202510,2110.0,Random Forest | F1 inércia + tendência,1992.274
+internacoes,1,202511,1889.0,Random Forest | F1 inércia + tendência,2069.191
+internacoes,1,202512,1648.0,Random Forest | F1 inércia + tendência,1967.041
+internacoes,1,202401,1781.0,Random Forest | F2 sazonal (mês binário),1800.649
+internacoes,1,202402,1776.0,Random Forest | F2 sazonal (mês binário),1806.29
+internacoes,1,202403,1819.0,Random Forest | F2 sazonal (mês binário),1747.868
+internacoes,1,202404,1627.0,Random Forest | F2 sazonal (mês binário),1785.747
+internacoes,1,202405,1826.0,Random Forest | F2 sazonal (mês binário),1787.791
+internacoes,1,202406,2093.0,Random Forest | F2 sazonal (mês binário),1818.94
+internacoes,1,202407,2448.0,Random Forest | F2 sazonal (mês binário),1992.542
+internacoes,1,202408,2519.0,Random Forest | F2 sazonal (mês binário),2062.246
+internacoes,1,202409,2225.0,Random Forest | F2 sazonal (mês binário),2070.457
+internacoes,1,202410,2401.0,Random Forest | F2 sazonal (mês binário),2103.852
+internacoes,1,202411,2092.0,Random Forest | F2 sazonal (mês binário),2180.499
+internacoes,1,202412,2053.0,Random Forest | F2 sazonal (mês binário),2177.478
+internacoes,1,202501,2120.0,Random Forest | F2 sazonal (mês binário),1877.046
+internacoes,1,202502,1893.0,Random Forest | F2 sazonal (mês binário),2152.043
+internacoes,1,202503,1976.0,Random Forest | F2 sazonal (mês binário),1737.445
+internacoes,1,202504,1953.0,Random Forest | F2 sazonal (mês binário),1836.618
+internacoes,1,202505,2089.0,Random Forest | F2 sazonal (mês binário),1812.829
+internacoes,1,202506,2019.0,Random Forest | F2 sazonal (mês binário),2093.676
+internacoes,1,202507,2170.0,Random Forest | F2 sazonal (mês binário),1934.077
+internacoes,1,202508,2131.0,Random Forest | F2 sazonal (mês binário),2063.885
+internacoes,1,202509,1960.0,Random Forest | F2 sazonal (mês binário),2066.121
+internacoes,1,202510,2110.0,Random Forest | F2 sazonal (mês binário),1967.077
+internacoes,1,202511,1889.0,Random Forest | F2 sazonal (mês binário),2056.193
+internacoes,1,202512,1648.0,Random Forest | F2 sazonal (mês binário),1918.867
+internacoes,1,202401,1781.0,Random Forest | F3 nível + sazonal,1789.745
+internacoes,1,202402,1776.0,Random Forest | F3 nível + sazonal,1792.28
+internacoes,1,202403,1819.0,Random Forest | F3 nível + sazonal,1729.883
+internacoes,1,202404,1627.0,Random Forest | F3 nível + sazonal,1766.492
+internacoes,1,202405,1826.0,Random Forest | F3 nível + sazonal,1776.428
+internacoes,1,202406,2093.0,Random Forest | F3 nível + sazonal,1819.68
+internacoes,1,202407,2448.0,Random Forest | F3 nível + sazonal,1995.542
+internacoes,1,202408,2519.0,Random Forest | F3 nível + sazonal,2064.808
+internacoes,1,202409,2225.0,Random Forest | F3 nível + sazonal,2072.934
+internacoes,1,202410,2401.0,Random Forest | F3 nível + sazonal,2106.925
+internacoes,1,202411,2092.0,Random Forest | F3 nível + sazonal,2182.113
+internacoes,1,202412,2053.0,Random Forest | F3 nível + sazonal,2178.722
+internacoes,1,202501,2120.0,Random Forest | F3 nível + sazonal,1870.751
+internacoes,1,202502,1893.0,Random Forest | F3 nível + sazonal,2151.203
+internacoes,1,202503,1976.0,Random Forest | F3 nível + sazonal,1736.314
+internacoes,1,202504,1953.0,Random Forest | F3 nível + sazonal,1829.007
+internacoes,1,202505,2089.0,Random Forest | F3 nível + sazonal,1813.991
+internacoes,1,202506,2019.0,Random Forest | F3 nível + sazonal,2093.465
+internacoes,1,202507,2170.0,Random Forest | F3 nível + sazonal,1939.144
+internacoes,1,202508,2131.0,Random Forest | F3 nível + sazonal,2064.313
+internacoes,1,202509,1960.0,Random Forest | F3 nível + sazonal,2065.223
+internacoes,1,202510,2110.0,Random Forest | F3 nível + sazonal,1966.172
+internacoes,1,202511,1889.0,Random Forest | F3 nível + sazonal,2053.935
+internacoes,1,202512,1648.0,Random Forest | F3 nível + sazonal,1916.924
+internacoes,1,202401,1781.0,XGBoost | F1 inércia + tendência,1780.758
+internacoes,1,202402,1776.0,XGBoost | F1 inércia + tendência,1774.698
+internacoes,1,202403,1819.0,XGBoost | F1 inércia + tendência,1700.774
+internacoes,1,202404,1627.0,XGBoost | F1 inércia + tendência,1759.78
+internacoes,1,202405,1826.0,XGBoost | F1 inércia + tendência,1819.329
+internacoes,1,202406,2093.0,XGBoost | F1 inércia + tendência,1830.549
+internacoes,1,202407,2448.0,XGBoost | F1 inércia + tendência,2143.534
+internacoes,1,202408,2519.0,XGBoost | F1 inércia + tendência,1920.492
+internacoes,1,202409,2225.0,XGBoost | F1 inércia + tendência,1932.028
+internacoes,1,202410,2401.0,XGBoost | F1 inércia + tendência,2101.254
+internacoes,1,202411,2092.0,XGBoost | F1 inércia + tendência,2073.271
+internacoes,1,202412,2053.0,XGBoost | F1 inércia + tendência,2096.311
+internacoes,1,202501,2120.0,XGBoost | F1 inércia + tendência,1768.578
+internacoes,1,202502,1893.0,XGBoost | F1 inércia + tendência,2031.025
+internacoes,1,202503,1976.0,XGBoost | F1 inércia + tendência,1767.585
+internacoes,1,202504,1953.0,XGBoost | F1 inércia + tendência,1872.694
+internacoes,1,202505,2089.0,XGBoost | F1 inércia + tendência,1955.484
+internacoes,1,202506,2019.0,XGBoost | F1 inércia + tendência,2155.959
+internacoes,1,202507,2170.0,XGBoost | F1 inércia + tendência,2054.07
+internacoes,1,202508,2131.0,XGBoost | F1 inércia + tendência,2105.183
+internacoes,1,202509,1960.0,XGBoost | F1 inércia + tendência,2165.304
+internacoes,1,202510,2110.0,XGBoost | F1 inércia + tendência,1983.166
+internacoes,1,202511,1889.0,XGBoost | F1 inércia + tendência,2091.875
+internacoes,1,202512,1648.0,XGBoost | F1 inércia + tendência,1885.124
+internacoes,1,202401,1781.0,XGBoost | F2 sazonal (mês binário),1860.608
+internacoes,1,202402,1776.0,XGBoost | F2 sazonal (mês binário),1816.064
+internacoes,1,202403,1819.0,XGBoost | F2 sazonal (mês binário),1683.865
+internacoes,1,202404,1627.0,XGBoost | F2 sazonal (mês binário),1710.122
+internacoes,1,202405,1826.0,XGBoost | F2 sazonal (mês binário),1755.101
+internacoes,1,202406,2093.0,XGBoost | F2 sazonal (mês binário),1784.397
+internacoes,1,202407,2448.0,XGBoost | F2 sazonal (mês binário),2108.615
+internacoes,1,202408,2519.0,XGBoost | F2 sazonal (mês binário),1774.018
+internacoes,1,202409,2225.0,XGBoost | F2 sazonal (mês binário),2179.466
+internacoes,1,202410,2401.0,XGBoost | F2 sazonal (mês binário),2080.762
+internacoes,1,202411,2092.0,XGBoost | F2 sazonal (mês binário),2046.703
+internacoes,1,202412,2053.0,XGBoost | F2 sazonal (mês binário),2067.328
+internacoes,1,202501,2120.0,XGBoost | F2 sazonal (mês binário),1678.042
+internacoes,1,202502,1893.0,XGBoost | F2 sazonal (mês binário),2142.713
+internacoes,1,202503,1976.0,XGBoost | F2 sazonal (mês binário),1684.753
+internacoes,1,202504,1953.0,XGBoost | F2 sazonal (mês binário),1811.158
+internacoes,1,202505,2089.0,XGBoost | F2 sazonal (mês binário),1909.984
+internacoes,1,202506,2019.0,XGBoost | F2 sazonal (mês binário),2210.113
+internacoes,1,202507,2170.0,XGBoost | F2 sazonal (mês binário),2017.466
+internacoes,1,202508,2131.0,XGBoost | F2 sazonal (mês binário),2066.378
+internacoes,1,202509,1960.0,XGBoost | F2 sazonal (mês binário),2172.082
+internacoes,1,202510,2110.0,XGBoost | F2 sazonal (mês binário),1976.168
+internacoes,1,202511,1889.0,XGBoost | F2 sazonal (mês binário),2051.315
+internacoes,1,202512,1648.0,XGBoost | F2 sazonal (mês binário),1872.973
+internacoes,1,202401,1781.0,XGBoost | F3 nível + sazonal,1849.343
+internacoes,1,202402,1776.0,XGBoost | F3 nível + sazonal,1805.164
+internacoes,1,202403,1819.0,XGBoost | F3 nível + sazonal,1672.318
+internacoes,1,202404,1627.0,XGBoost | F3 nível + sazonal,1683.952
+internacoes,1,202405,1826.0,XGBoost | F3 nível + sazonal,1764.172
+internacoes,1,202406,2093.0,XGBoost | F3 nível + sazonal,1783.599
+internacoes,1,202407,2448.0,XGBoost | F3 nível + sazonal,2111.206
+internacoes,1,202408,2519.0,XGBoost | F3 nível + sazonal,1772.335
+internacoes,1,202409,2225.0,XGBoost | F3 nível + sazonal,2202.645
+internacoes,1,202410,2401.0,XGBoost | F3 nível + sazonal,2090.328
+internacoes,1,202411,2092.0,XGBoost | F3 nível + sazonal,2024.921
+internacoes,1,202412,2053.0,XGBoost | F3 nível + sazonal,2077.676
+internacoes,1,202501,2120.0,XGBoost | F3 nível + sazonal,1699.892
+internacoes,1,202502,1893.0,XGBoost | F3 nível + sazonal,2157.224
+internacoes,1,202503,1976.0,XGBoost | F3 nível + sazonal,1631.636
+internacoes,1,202504,1953.0,XGBoost | F3 nível + sazonal,1867.807
+internacoes,1,202505,2089.0,XGBoost | F3 nível + sazonal,1896.899
+internacoes,1,202506,2019.0,XGBoost | F3 nível + sazonal,2197.521
+internacoes,1,202507,2170.0,XGBoost | F3 nível + sazonal,2018.023
+internacoes,1,202508,2131.0,XGBoost | F3 nível + sazonal,2066.221
+internacoes,1,202509,1960.0,XGBoost | F3 nível + sazonal,2174.677
+internacoes,1,202510,2110.0,XGBoost | F3 nível + sazonal,1981.549
+internacoes,1,202511,1889.0,XGBoost | F3 nível + sazonal,2047.837
+internacoes,1,202512,1648.0,XGBoost | F3 nível + sazonal,1873.922
+internacoes,1,202401,1781.0,SARIMAX,1784.804
+internacoes,1,202402,1776.0,SARIMAX,1814.98
+internacoes,1,202403,1819.0,SARIMAX,1714.904
+internacoes,1,202404,1627.0,SARIMAX,1782.461
+internacoes,1,202405,1826.0,SARIMAX,1773.523
+internacoes,1,202406,2093.0,SARIMAX,1822.584
+internacoes,1,202407,2448.0,SARIMAX,1990.497
+internacoes,1,202408,2519.0,SARIMAX,2134.807
+internacoes,1,202409,2225.0,SARIMAX,2289.228
+internacoes,1,202410,2401.0,SARIMAX,2100.2
+internacoes,1,202411,2092.0,SARIMAX,2169.321
+internacoes,1,202412,2053.0,SARIMAX,1986.339
+internacoes,1,202501,2120.0,SARIMAX,2032.5
+internacoes,1,202502,1893.0,SARIMAX,2056.869
+internacoes,1,202503,1976.0,SARIMAX,1841.993
+internacoes,1,202504,1953.0,SARIMAX,1916.226
+internacoes,1,202505,2089.0,SARIMAX,2018.168
+internacoes,1,202506,2019.0,SARIMAX,2048.233
+internacoes,1,202507,2170.0,SARIMAX,2036.161
+internacoes,1,202508,2131.0,SARIMAX,2054.521
+internacoes,1,202509,1960.0,SARIMAX,2110.128
+internacoes,1,202510,2110.0,SARIMAX,2005.471
+internacoes,1,202511,1889.0,SARIMAX,2029.489
+internacoes,1,202512,1648.0,SARIMAX,1899.401
+internacoes,3,202401,1781.0,Persistência,1779.0
+internacoes,3,202402,1776.0,Persistência,1590.0
+internacoes,3,202403,1819.0,Persistência,1700.0
+internacoes,3,202404,1627.0,Persistência,1781.0
+internacoes,3,202405,1826.0,Persistência,1776.0
+internacoes,3,202406,2093.0,Persistência,1819.0
+internacoes,3,202407,2448.0,Persistência,1627.0
+internacoes,3,202408,2519.0,Persistência,1826.0
+internacoes,3,202409,2225.0,Persistência,2093.0
+internacoes,3,202410,2401.0,Persistência,2448.0
+internacoes,3,202411,2092.0,Persistência,2519.0
+internacoes,3,202412,2053.0,Persistência,2225.0
+internacoes,3,202501,2120.0,Persistência,2401.0
+internacoes,3,202502,1893.0,Persistência,2092.0
+internacoes,3,202503,1976.0,Persistência,2053.0
+internacoes,3,202504,1953.0,Persistência,2120.0
+internacoes,3,202505,2089.0,Persistência,1893.0
+internacoes,3,202506,2019.0,Persistência,1976.0
+internacoes,3,202507,2170.0,Persistência,1953.0
+internacoes,3,202508,2131.0,Persistência,2089.0
+internacoes,3,202509,1960.0,Persistência,2019.0
+internacoes,3,202510,2110.0,Persistência,2170.0
+internacoes,3,202511,1889.0,Persistência,2131.0
+internacoes,3,202512,1648.0,Persistência,1960.0
+internacoes,3,202401,1781.0,Sazonal ingênuo,2062.0
+internacoes,3,202402,1776.0,Sazonal ingênuo,2236.0
+internacoes,3,202403,1819.0,Sazonal ingênuo,1905.0
+internacoes,3,202404,1627.0,Sazonal ingênuo,1796.0
+internacoes,3,202405,1826.0,Sazonal ingênuo,1985.0
+internacoes,3,202406,2093.0,Sazonal ingênuo,2101.0
+internacoes,3,202407,2448.0,Sazonal ingênuo,2048.0
+internacoes,3,202408,2519.0,Sazonal ingênuo,1554.0
+internacoes,3,202409,2225.0,Sazonal ingênuo,1830.0
+internacoes,3,202410,2401.0,Sazonal ingênuo,1779.0
+internacoes,3,202411,2092.0,Sazonal ingênuo,1590.0
+internacoes,3,202412,2053.0,Sazonal ingênuo,1700.0
+internacoes,3,202501,2120.0,Sazonal ingênuo,1781.0
+internacoes,3,202502,1893.0,Sazonal ingênuo,1776.0
+internacoes,3,202503,1976.0,Sazonal ingênuo,1819.0
+internacoes,3,202504,1953.0,Sazonal ingênuo,1627.0
+internacoes,3,202505,2089.0,Sazonal ingênuo,1826.0
+internacoes,3,202506,2019.0,Sazonal ingênuo,2093.0
+internacoes,3,202507,2170.0,Sazonal ingênuo,2448.0
+internacoes,3,202508,2131.0,Sazonal ingênuo,2519.0
+internacoes,3,202509,1960.0,Sazonal ingênuo,2225.0
+internacoes,3,202510,2110.0,Sazonal ingênuo,2401.0
+internacoes,3,202511,1889.0,Sazonal ingênuo,2092.0
+internacoes,3,202512,1648.0,Sazonal ingênuo,2053.0
+internacoes,3,202401,1781.0,Média móvel 12m,1914.917
+internacoes,3,202402,1776.0,Média móvel 12m,1897.5
+internacoes,3,202403,1819.0,Média móvel 12m,1882.167
+internacoes,3,202404,1627.0,Média móvel 12m,1858.75
+internacoes,3,202405,1826.0,Média móvel 12m,1820.417
+internacoes,3,202406,2093.0,Média móvel 12m,1813.25
+internacoes,3,202407,2448.0,Média móvel 12m,1799.167
+internacoes,3,202408,2519.0,Média móvel 12m,1785.917
+internacoes,3,202409,2225.0,Média móvel 12m,1785.25
+internacoes,3,202410,2401.0,Média móvel 12m,1818.583
+internacoes,3,202411,2092.0,Média móvel 12m,1899.0
+internacoes,3,202412,2053.0,Média móvel 12m,1931.917
+internacoes,3,202501,2120.0,Média móvel 12m,1983.75
+internacoes,3,202502,1893.0,Média móvel 12m,2025.583
+internacoes,3,202503,1976.0,Média móvel 12m,2055.0
+internacoes,3,202504,1953.0,Média móvel 12m,2083.25
+internacoes,3,202505,2089.0,Média móvel 12m,2093.0
+internacoes,3,202506,2019.0,Média móvel 12m,2106.083
+internacoes,3,202507,2170.0,Média móvel 12m,2133.25
+internacoes,3,202508,2131.0,Média móvel 12m,2155.167
+internacoes,3,202509,1960.0,Média móvel 12m,2149.0
+internacoes,3,202510,2110.0,Média móvel 12m,2125.833
+internacoes,3,202511,1889.0,Média móvel 12m,2093.5
+internacoes,3,202512,1648.0,Média móvel 12m,2071.417
+internacoes,3,202401,1781.0,Ridge (α=1) | F1 inércia + tendência,1943.287
+internacoes,3,202402,1776.0,Ridge (α=1) | F1 inércia + tendência,1895.364
+internacoes,3,202403,1819.0,Ridge (α=1) | F1 inércia + tendência,1872.814
+internacoes,3,202404,1627.0,Ridge (α=1) | F1 inércia + tendência,1862.709
+internacoes,3,202405,1826.0,Ridge (α=1) | F1 inércia + tendência,1862.388
+internacoes,3,202406,2093.0,Ridge (α=1) | F1 inércia + tendência,1870.034
+internacoes,3,202407,2448.0,Ridge (α=1) | F1 inércia + tendência,1879.339
+internacoes,3,202408,2519.0,Ridge (α=1) | F1 inércia + tendência,1907.949
+internacoes,3,202409,2225.0,Ridge (α=1) | F1 inércia + tendência,1936.599
+internacoes,3,202410,2401.0,Ridge (α=1) | F1 inércia + tendência,1925.86
+internacoes,3,202411,2092.0,Ridge (α=1) | F1 inércia + tendência,1886.595
+internacoes,3,202412,2053.0,Ridge (α=1) | F1 inércia + tendência,1861.783
+internacoes,3,202501,2120.0,Ridge (α=1) | F1 inércia + tendência,1867.674
+internacoes,3,202502,1893.0,Ridge (α=1) | F1 inércia + tendência,1822.705
+internacoes,3,202503,1976.0,Ridge (α=1) | F1 inércia + tendência,1811.492
+internacoes,3,202504,1953.0,Ridge (α=1) | F1 inércia + tendência,1826.301
+internacoes,3,202505,2089.0,Ridge (α=1) | F1 inércia + tendência,1826.638
+internacoes,3,202506,2019.0,Ridge (α=1) | F1 inércia + tendência,1870.64
+internacoes,3,202507,2170.0,Ridge (α=1) | F1 inércia + tendência,1892.363
+internacoes,3,202508,2131.0,Ridge (α=1) | F1 inércia + tendência,1940.965
+internacoes,3,202509,1960.0,Ridge (α=1) | F1 inércia + tendência,1972.112
+internacoes,3,202510,2110.0,Ridge (α=1) | F1 inércia + tendência,2017.091
+internacoes,3,202511,1889.0,Ridge (α=1) | F1 inércia + tendência,2018.752
+internacoes,3,202512,1648.0,Ridge (α=1) | F1 inércia + tendência,1979.932
+internacoes,3,202401,1781.0,Ridge (α=1) | F2 sazonal (mês binário),1844.452
+internacoes,3,202402,1776.0,Ridge (α=1) | F2 sazonal (mês binário),1783.652
+internacoes,3,202403,1819.0,Ridge (α=1) | F2 sazonal (mês binário),1666.825
+internacoes,3,202404,1627.0,Ridge (α=1) | F2 sazonal (mês binário),1632.207
+internacoes,3,202405,1826.0,Ridge (α=1) | F2 sazonal (mês binário),1761.661
+internacoes,3,202406,2093.0,Ridge (α=1) | F2 sazonal (mês binário),1745.721
+internacoes,3,202407,2448.0,Ridge (α=1) | F2 sazonal (mês binário),1787.136
+internacoes,3,202408,2519.0,Ridge (α=1) | F2 sazonal (mês binário),1751.997
+internacoes,3,202409,2225.0,Ridge (α=1) | F2 sazonal (mês binário),1854.03
+internacoes,3,202410,2401.0,Ridge (α=1) | F2 sazonal (mês binário),1901.424
+internacoes,3,202411,2092.0,Ridge (α=1) | F2 sazonal (mês binário),1862.19
+internacoes,3,202412,2053.0,Ridge (α=1) | F2 sazonal (mês binário),1802.539
+internacoes,3,202501,2120.0,Ridge (α=1) | F2 sazonal (mês binário),1965.714
+internacoes,3,202502,1893.0,Ridge (α=1) | F2 sazonal (mês binário),1925.392
+internacoes,3,202503,1976.0,Ridge (α=1) | F2 sazonal (mês binário),1779.641
+internacoes,3,202504,1953.0,Ridge (α=1) | F2 sazonal (mês binário),1746.618
+internacoes,3,202505,2089.0,Ridge (α=1) | F2 sazonal (mês binário),1823.123
+internacoes,3,202506,2019.0,Ridge (α=1) | F2 sazonal (mês binário),1877.935
+internacoes,3,202507,2170.0,Ridge (α=1) | F2 sazonal (mês binário),1931.839
+internacoes,3,202508,2131.0,Ridge (α=1) | F2 sazonal (mês binário),1832.701
+internacoes,3,202509,1960.0,Ridge (α=1) | F2 sazonal (mês binário),1955.809
+internacoes,3,202510,2110.0,Ridge (α=1) | F2 sazonal (mês binário),2004.924
+internacoes,3,202511,1889.0,Ridge (α=1) | F2 sazonal (mês binário),1962.52
+internacoes,3,202512,1648.0,Ridge (α=1) | F2 sazonal (mês binário),1865.406
+internacoes,3,202401,1781.0,Ridge (α=1) | F3 nível + sazonal,1847.558
+internacoes,3,202402,1776.0,Ridge (α=1) | F3 nível + sazonal,1770.935
+internacoes,3,202403,1819.0,Ridge (α=1) | F3 nível + sazonal,1666.126
+internacoes,3,202404,1627.0,Ridge (α=1) | F3 nível + sazonal,1626.05
+internacoes,3,202405,1826.0,Ridge (α=1) | F3 nível + sazonal,1744.174
+internacoes,3,202406,2093.0,Ridge (α=1) | F3 nível + sazonal,1735.639
+internacoes,3,202407,2448.0,Ridge (α=1) | F3 nível + sazonal,1764.881
+internacoes,3,202408,2519.0,Ridge (α=1) | F3 nível + sazonal,1736.55
+internacoes,3,202409,2225.0,Ridge (α=1) | F3 nível + sazonal,1854.313
+internacoes,3,202410,2401.0,Ridge (α=1) | F3 nível + sazonal,1934.529
+internacoes,3,202411,2092.0,Ridge (α=1) | F3 nível + sazonal,1938.122
+internacoes,3,202412,2053.0,Ridge (α=1) | F3 nível + sazonal,1853.126
+internacoes,3,202501,2120.0,Ridge (α=1) | F3 nível + sazonal,2035.499
+internacoes,3,202502,1893.0,Ridge (α=1) | F3 nível + sazonal,1983.958
+internacoes,3,202503,1976.0,Ridge (α=1) | F3 nível + sazonal,1842.208
+internacoes,3,202504,1953.0,Ridge (α=1) | F3 nível + sazonal,1808.309
+internacoes,3,202505,2089.0,Ridge (α=1) | F3 nível + sazonal,1871.827
+internacoes,3,202506,2019.0,Ridge (α=1) | F3 nível + sazonal,1931.769
+internacoes,3,202507,2170.0,Ridge (α=1) | F3 nível + sazonal,1988.403
+internacoes,3,202508,2131.0,Ridge (α=1) | F3 nível + sazonal,1889.713
+internacoes,3,202509,1960.0,Ridge (α=1) | F3 nível + sazonal,1997.334
+internacoes,3,202510,2110.0,Ridge (α=1) | F3 nível + sazonal,2040.02
+internacoes,3,202511,1889.0,Ridge (α=1) | F3 nível + sazonal,1988.372
+internacoes,3,202512,1648.0,Ridge (α=1) | F3 nível + sazonal,1879.006
+internacoes,3,202401,1781.0,Ridge (α=10) | F1 inércia + tendência,1908.272
+internacoes,3,202402,1776.0,Ridge (α=10) | F1 inércia + tendência,1862.087
+internacoes,3,202403,1819.0,Ridge (α=10) | F1 inércia + tendência,1844.472
+internacoes,3,202404,1627.0,Ridge (α=10) | F1 inércia + tendência,1838.66
+internacoes,3,202405,1826.0,Ridge (α=10) | F1 inércia + tendência,1837.438
+internacoes,3,202406,2093.0,Ridge (α=10) | F1 inércia + tendência,1845.583
+internacoes,3,202407,2448.0,Ridge (α=10) | F1 inércia + tendência,1851.256
+internacoes,3,202408,2519.0,Ridge (α=10) | F1 inércia + tendência,1884.354
+internacoes,3,202409,2225.0,Ridge (α=10) | F1 inércia + tendência,1912.255
+internacoes,3,202410,2401.0,Ridge (α=10) | F1 inércia + tendência,1913.142
+internacoes,3,202411,2092.0,Ridge (α=10) | F1 inércia + tendência,1893.654
+internacoes,3,202412,2053.0,Ridge (α=10) | F1 inércia + tendência,1872.437
+internacoes,3,202501,2120.0,Ridge (α=10) | F1 inércia + tendência,1890.614
+internacoes,3,202502,1893.0,Ridge (α=10) | F1 inércia + tendência,1848.228
+internacoes,3,202503,1976.0,Ridge (α=10) | F1 inércia + tendência,1839.507
+internacoes,3,202504,1953.0,Ridge (α=10) | F1 inércia + tendência,1860.318
+internacoes,3,202505,2089.0,Ridge (α=10) | F1 inércia + tendência,1854.065
+internacoes,3,202506,2019.0,Ridge (α=10) | F1 inércia + tendência,1893.162
+internacoes,3,202507,2170.0,Ridge (α=10) | F1 inércia + tendência,1910.633
+internacoes,3,202508,2131.0,Ridge (α=10) | F1 inércia + tendência,1958.833
+internacoes,3,202509,1960.0,Ridge (α=10) | F1 inércia + tendência,1985.508
+internacoes,3,202510,2110.0,Ridge (α=10) | F1 inércia + tendência,2025.425
+internacoes,3,202511,1889.0,Ridge (α=10) | F1 inércia + tendência,2023.076
+internacoes,3,202512,1648.0,Ridge (α=10) | F1 inércia + tendência,1981.565
+internacoes,3,202401,1781.0,Ridge (α=10) | F2 sazonal (mês binário),1840.241
+internacoes,3,202402,1776.0,Ridge (α=10) | F2 sazonal (mês binário),1789.212
+internacoes,3,202403,1819.0,Ridge (α=10) | F2 sazonal (mês binário),1680.36
+internacoes,3,202404,1627.0,Ridge (α=10) | F2 sazonal (mês binário),1646.714
+internacoes,3,202405,1826.0,Ridge (α=10) | F2 sazonal (mês binário),1764.993
+internacoes,3,202406,2093.0,Ridge (α=10) | F2 sazonal (mês binário),1754.177
+internacoes,3,202407,2448.0,Ridge (α=10) | F2 sazonal (mês binário),1789.029
+internacoes,3,202408,2519.0,Ridge (α=10) | F2 sazonal (mês binário),1748.947
+internacoes,3,202409,2225.0,Ridge (α=10) | F2 sazonal (mês binário),1848.022
+internacoes,3,202410,2401.0,Ridge (α=10) | F2 sazonal (mês binário),1892.378
+internacoes,3,202411,2092.0,Ridge (α=10) | F2 sazonal (mês binário),1856.833
+internacoes,3,202412,2053.0,Ridge (α=10) | F2 sazonal (mês binário),1804.146
+internacoes,3,202501,2120.0,Ridge (α=10) | F2 sazonal (mês binário),1956.439
+internacoes,3,202502,1893.0,Ridge (α=10) | F2 sazonal (mês binário),1919.503
+internacoes,3,202503,1976.0,Ridge (α=10) | F2 sazonal (mês binário),1787.937
+internacoes,3,202504,1953.0,Ridge (α=10) | F2 sazonal (mês binário),1757.189
+internacoes,3,202505,2089.0,Ridge (α=10) | F2 sazonal (mês binário),1829.722
+internacoes,3,202506,2019.0,Ridge (α=10) | F2 sazonal (mês binário),1880.008
+internacoes,3,202507,2170.0,Ridge (α=10) | F2 sazonal (mês binário),1932.772
+internacoes,3,202508,2131.0,Ridge (α=10) | F2 sazonal (mês binário),1846.922
+internacoes,3,202509,1960.0,Ridge (α=10) | F2 sazonal (mês binário),1951.851
+internacoes,3,202510,2110.0,Ridge (α=10) | F2 sazonal (mês binário),2003.268
+internacoes,3,202511,1889.0,Ridge (α=10) | F2 sazonal (mês binário),1956.41
+internacoes,3,202512,1648.0,Ridge (α=10) | F2 sazonal (mês binário),1867.203
+internacoes,3,202401,1781.0,Ridge (α=10) | F3 nível + sazonal,1841.406
+internacoes,3,202402,1776.0,Ridge (α=10) | F3 nível + sazonal,1778.187
+internacoes,3,202403,1819.0,Ridge (α=10) | F3 nível + sazonal,1678.497
+internacoes,3,202404,1627.0,Ridge (α=10) | F3 nível + sazonal,1640.343
+internacoes,3,202405,1826.0,Ridge (α=10) | F3 nível + sazonal,1749.818
+internacoes,3,202406,2093.0,Ridge (α=10) | F3 nível + sazonal,1746.06
+internacoes,3,202407,2448.0,Ridge (α=10) | F3 nível + sazonal,1769.916
+internacoes,3,202408,2519.0,Ridge (α=10) | F3 nível + sazonal,1733.392
+internacoes,3,202409,2225.0,Ridge (α=10) | F3 nível + sazonal,1847.329
+internacoes,3,202410,2401.0,Ridge (α=10) | F3 nível + sazonal,1918.855
+internacoes,3,202411,2092.0,Ridge (α=10) | F3 nível + sazonal,1916.979
+internacoes,3,202412,2053.0,Ridge (α=10) | F3 nível + sazonal,1843.935
+internacoes,3,202501,2120.0,Ridge (α=10) | F3 nível + sazonal,2012.871
+internacoes,3,202502,1893.0,Ridge (α=10) | F3 nível + sazonal,1965.871
+internacoes,3,202503,1976.0,Ridge (α=10) | F3 nível + sazonal,1839.191
+internacoes,3,202504,1953.0,Ridge (α=10) | F3 nível + sazonal,1807.365
+internacoes,3,202505,2089.0,Ridge (α=10) | F3 nível + sazonal,1868.681
+internacoes,3,202506,2019.0,Ridge (α=10) | F3 nível + sazonal,1925.377
+internacoes,3,202507,2170.0,Ridge (α=10) | F3 nível + sazonal,1982.262
+internacoes,3,202508,2131.0,Ridge (α=10) | F3 nível + sazonal,1897.938
+internacoes,3,202509,1960.0,Ridge (α=10) | F3 nível + sazonal,1988.609
+internacoes,3,202510,2110.0,Ridge (α=10) | F3 nível + sazonal,2035.458
+internacoes,3,202511,1889.0,Ridge (α=10) | F3 nível + sazonal,1979.887
+internacoes,3,202512,1648.0,Ridge (α=10) | F3 nível + sazonal,1879.239
+internacoes,3,202401,1781.0,Random Forest | F1 inércia + tendência,2018.585
+internacoes,3,202402,1776.0,Random Forest | F1 inércia + tendência,1954.535
+internacoes,3,202403,1819.0,Random Forest | F1 inércia + tendência,1960.426
+internacoes,3,202404,1627.0,Random Forest | F1 inércia + tendência,1950.953
+internacoes,3,202405,1826.0,Random Forest | F1 inércia + tendência,1855.25
+internacoes,3,202406,2093.0,Random Forest | F1 inércia + tendência,1838.463
+internacoes,3,202407,2448.0,Random Forest | F1 inércia + tendência,1810.074
+internacoes,3,202408,2519.0,Random Forest | F1 inércia + tendência,1757.671
+internacoes,3,202409,2225.0,Random Forest | F1 inércia + tendência,1805.627
+internacoes,3,202410,2401.0,Random Forest | F1 inércia + tendência,1859.898
+internacoes,3,202411,2092.0,Random Forest | F1 inércia + tendência,2033.013
+internacoes,3,202412,2053.0,Random Forest | F1 inércia + tendência,2094.556
+internacoes,3,202501,2120.0,Random Forest | F1 inércia + tendência,2208.374
+internacoes,3,202502,1893.0,Random Forest | F1 inércia + tendência,2209.907
+internacoes,3,202503,1976.0,Random Forest | F1 inércia + tendência,2180.947
+internacoes,3,202504,1953.0,Random Forest | F1 inércia + tendência,2175.748
+internacoes,3,202505,2089.0,Random Forest | F1 inércia + tendência,2109.054
+internacoes,3,202506,2019.0,Random Forest | F1 inércia + tendência,2065.905
+internacoes,3,202507,2170.0,Random Forest | F1 inércia + tendência,2078.468
+internacoes,3,202508,2131.0,Random Forest | F1 inércia + tendência,2111.346
+internacoes,3,202509,1960.0,Random Forest | F1 inércia + tendência,2096.963
+internacoes,3,202510,2110.0,Random Forest | F1 inércia + tendência,2129.153
+internacoes,3,202511,1889.0,Random Forest | F1 inércia + tendência,2108.786
+internacoes,3,202512,1648.0,Random Forest | F1 inércia + tendência,2030.753
+internacoes,3,202401,1781.0,Random Forest | F2 sazonal (mês binário),1894.893
+internacoes,3,202402,1776.0,Random Forest | F2 sazonal (mês binário),1837.43
+internacoes,3,202403,1819.0,Random Forest | F2 sazonal (mês binário),1952.987
+internacoes,3,202404,1627.0,Random Forest | F2 sazonal (mês binário),1882.066
+internacoes,3,202405,1826.0,Random Forest | F2 sazonal (mês binário),1780.028
+internacoes,3,202406,2093.0,Random Forest | F2 sazonal (mês binário),1778.582
+internacoes,3,202407,2448.0,Random Forest | F2 sazonal (mês binário),1821.968
+internacoes,3,202408,2519.0,Random Forest | F2 sazonal (mês binário),1800.784
+internacoes,3,202409,2225.0,Random Forest | F2 sazonal (mês binário),1752.607
+internacoes,3,202410,2401.0,Random Forest | F2 sazonal (mês binário),1808.058
+internacoes,3,202411,2092.0,Random Forest | F2 sazonal (mês binário),1911.006
+internacoes,3,202412,2053.0,Random Forest | F2 sazonal (mês binário),1794.209
+internacoes,3,202501,2120.0,Random Forest | F2 sazonal (mês binário),1885.28
+internacoes,3,202502,1893.0,Random Forest | F2 sazonal (mês binário),1884.378
+internacoes,3,202503,1976.0,Random Forest | F2 sazonal (mês binário),1795.066
+internacoes,3,202504,1953.0,Random Forest | F2 sazonal (mês binário),1862.864
+internacoes,3,202505,2089.0,Random Forest | F2 sazonal (mês binário),1795.816
+internacoes,3,202506,2019.0,Random Forest | F2 sazonal (mês binário),1868.84
+internacoes,3,202507,2170.0,Random Forest | F2 sazonal (mês binário),1917.585
+internacoes,3,202508,2131.0,Random Forest | F2 sazonal (mês binário),1917.777
+internacoes,3,202509,1960.0,Random Forest | F2 sazonal (mês binário),1920.15
+internacoes,3,202510,2110.0,Random Forest | F2 sazonal (mês binário),1981.217
+internacoes,3,202511,1889.0,Random Forest | F2 sazonal (mês binário),2021.952
+internacoes,3,202512,1648.0,Random Forest | F2 sazonal (mês binário),1976.284
+internacoes,3,202401,1781.0,Random Forest | F3 nível + sazonal,1876.137
+internacoes,3,202402,1776.0,Random Forest | F3 nível + sazonal,1812.308
+internacoes,3,202403,1819.0,Random Forest | F3 nível + sazonal,1937.612
+internacoes,3,202404,1627.0,Random Forest | F3 nível + sazonal,1835.747
+internacoes,3,202405,1826.0,Random Forest | F3 nível + sazonal,1694.336
+internacoes,3,202406,2093.0,Random Forest | F3 nível + sazonal,1712.278
+internacoes,3,202407,2448.0,Random Forest | F3 nível + sazonal,1800.703
+internacoes,3,202408,2519.0,Random Forest | F3 nível + sazonal,1794.969
+internacoes,3,202409,2225.0,Random Forest | F3 nível + sazonal,1756.554
+internacoes,3,202410,2401.0,Random Forest | F3 nível + sazonal,1771.903
+internacoes,3,202411,2092.0,Random Forest | F3 nível + sazonal,1931.457
+internacoes,3,202412,2053.0,Random Forest | F3 nível + sazonal,1797.874
+internacoes,3,202501,2120.0,Random Forest | F3 nível + sazonal,1904.946
+internacoes,3,202502,1893.0,Random Forest | F3 nível + sazonal,1902.385
+internacoes,3,202503,1976.0,Random Forest | F3 nível + sazonal,1795.723
+internacoes,3,202504,1953.0,Random Forest | F3 nível + sazonal,1853.039
+internacoes,3,202505,2089.0,Random Forest | F3 nível + sazonal,1795.909
+internacoes,3,202506,2019.0,Random Forest | F3 nível + sazonal,1870.046
+internacoes,3,202507,2170.0,Random Forest | F3 nível + sazonal,1908.379
+internacoes,3,202508,2131.0,Random Forest | F3 nível + sazonal,1922.356
+internacoes,3,202509,1960.0,Random Forest | F3 nível + sazonal,1910.144
+internacoes,3,202510,2110.0,Random Forest | F3 nível + sazonal,1983.758
+internacoes,3,202511,1889.0,Random Forest | F3 nível + sazonal,2029.321
+internacoes,3,202512,1648.0,Random Forest | F3 nível + sazonal,1986.312
+internacoes,3,202401,1781.0,XGBoost | F1 inércia + tendência,2056.318
+internacoes,3,202402,1776.0,XGBoost | F1 inércia + tendência,1942.628
+internacoes,3,202403,1819.0,XGBoost | F1 inércia + tendência,1994.165
+internacoes,3,202404,1627.0,XGBoost | F1 inércia + tendência,1981.698
+internacoes,3,202405,1826.0,XGBoost | F1 inércia + tendência,1815.421
+internacoes,3,202406,2093.0,XGBoost | F1 inércia + tendência,1813.157
+internacoes,3,202407,2448.0,XGBoost | F1 inércia + tendência,1780.063
+internacoes,3,202408,2519.0,XGBoost | F1 inércia + tendência,1740.362
+internacoes,3,202409,2225.0,XGBoost | F1 inércia + tendência,1813.614
+internacoes,3,202410,2401.0,XGBoost | F1 inércia + tendência,2100.901
+internacoes,3,202411,2092.0,XGBoost | F1 inércia + tendência,2131.738
+internacoes,3,202412,2053.0,XGBoost | F1 inércia + tendência,2068.469
+internacoes,3,202501,2120.0,XGBoost | F1 inércia + tendência,2278.684
+internacoes,3,202502,1893.0,XGBoost | F1 inércia + tendência,2232.368
+internacoes,3,202503,1976.0,XGBoost | F1 inércia + tendência,2158.251
+internacoes,3,202504,1953.0,XGBoost | F1 inércia + tendência,2145.48
+internacoes,3,202505,2089.0,XGBoost | F1 inércia + tendência,2160.405
+internacoes,3,202506,2019.0,XGBoost | F1 inércia + tendência,2126.208
+internacoes,3,202507,2170.0,XGBoost | F1 inércia + tendência,2102.498
+internacoes,3,202508,2131.0,XGBoost | F1 inércia + tendência,2140.203
+internacoes,3,202509,1960.0,XGBoost | F1 inércia + tendência,2108.842
+internacoes,3,202510,2110.0,XGBoost | F1 inércia + tendência,2143.215
+internacoes,3,202511,1889.0,XGBoost | F1 inércia + tendência,2115.847
+internacoes,3,202512,1648.0,XGBoost | F1 inércia + tendência,2034.748
+internacoes,3,202401,1781.0,XGBoost | F2 sazonal (mês binário),1949.076
+internacoes,3,202402,1776.0,XGBoost | F2 sazonal (mês binário),1841.209
+internacoes,3,202403,1819.0,XGBoost | F2 sazonal (mês binário),1964.216
+internacoes,3,202404,1627.0,XGBoost | F2 sazonal (mês binário),1850.477
+internacoes,3,202405,1826.0,XGBoost | F2 sazonal (mês binário),1773.309
+internacoes,3,202406,2093.0,XGBoost | F2 sazonal (mês binário),1744.181
+internacoes,3,202407,2448.0,XGBoost | F2 sazonal (mês binário),1852.447
+internacoes,3,202408,2519.0,XGBoost | F2 sazonal (mês binário),1777.423
+internacoes,3,202409,2225.0,XGBoost | F2 sazonal (mês binário),1729.939
+internacoes,3,202410,2401.0,XGBoost | F2 sazonal (mês binário),1778.05
+internacoes,3,202411,2092.0,XGBoost | F2 sazonal (mês binário),2012.023
+internacoes,3,202412,2053.0,XGBoost | F2 sazonal (mês binário),1722.097
+internacoes,3,202501,2120.0,XGBoost | F2 sazonal (mês binário),1813.991
+internacoes,3,202502,1893.0,XGBoost | F2 sazonal (mês binário),1796.17
+internacoes,3,202503,1976.0,XGBoost | F2 sazonal (mês binário),1774.937
+internacoes,3,202504,1953.0,XGBoost | F2 sazonal (mês binário),1851.741
+internacoes,3,202505,2089.0,XGBoost | F2 sazonal (mês binário),1822.327
+internacoes,3,202506,2019.0,XGBoost | F2 sazonal (mês binário),1875.166
+internacoes,3,202507,2170.0,XGBoost | F2 sazonal (mês binário),2003.495
+internacoes,3,202508,2131.0,XGBoost | F2 sazonal (mês binário),1938.039
+internacoes,3,202509,1960.0,XGBoost | F2 sazonal (mês binário),1984.121
+internacoes,3,202510,2110.0,XGBoost | F2 sazonal (mês binário),1986.995
+internacoes,3,202511,1889.0,XGBoost | F2 sazonal (mês binário),2047.812
+internacoes,3,202512,1648.0,XGBoost | F2 sazonal (mês binário),1985.834
+internacoes,3,202401,1781.0,XGBoost | F3 nível + sazonal,1923.699
+internacoes,3,202402,1776.0,XGBoost | F3 nível + sazonal,1805.352
+internacoes,3,202403,1819.0,XGBoost | F3 nível + sazonal,1932.215
+internacoes,3,202404,1627.0,XGBoost | F3 nível + sazonal,1832.92
+internacoes,3,202405,1826.0,XGBoost | F3 nível + sazonal,1695.376
+internacoes,3,202406,2093.0,XGBoost | F3 nível + sazonal,1679.458
+internacoes,3,202407,2448.0,XGBoost | F3 nível + sazonal,1812.761
+internacoes,3,202408,2519.0,XGBoost | F3 nível + sazonal,1789.52
+internacoes,3,202409,2225.0,XGBoost | F3 nível + sazonal,1720.641
+internacoes,3,202410,2401.0,XGBoost | F3 nível + sazonal,1752.706
+internacoes,3,202411,2092.0,XGBoost | F3 nível + sazonal,2064.401
+internacoes,3,202412,2053.0,XGBoost | F3 nível + sazonal,1710.466
+internacoes,3,202501,2120.0,XGBoost | F3 nível + sazonal,1834.276
+internacoes,3,202502,1893.0,XGBoost | F3 nível + sazonal,1835.82
+internacoes,3,202503,1976.0,XGBoost | F3 nível + sazonal,1785.027
+internacoes,3,202504,1953.0,XGBoost | F3 nível + sazonal,1834.823
+internacoes,3,202505,2089.0,XGBoost | F3 nível + sazonal,1833.417
+internacoes,3,202506,2019.0,XGBoost | F3 nível + sazonal,1892.47
+internacoes,3,202507,2170.0,XGBoost | F3 nível + sazonal,2016.151
+internacoes,3,202508,2131.0,XGBoost | F3 nível + sazonal,1921.038
+internacoes,3,202509,1960.0,XGBoost | F3 nível + sazonal,1971.303
+internacoes,3,202510,2110.0,XGBoost | F3 nível + sazonal,2013.477
+internacoes,3,202511,1889.0,XGBoost | F3 nível + sazonal,2041.647
+internacoes,3,202512,1648.0,XGBoost | F3 nível + sazonal,1985.379
+internacoes,3,202401,1781.0,SARIMAX,1833.746
+internacoes,3,202402,1776.0,SARIMAX,1802.432
+internacoes,3,202403,1819.0,SARIMAX,1738.702
+internacoes,3,202404,1627.0,SARIMAX,1736.162
+internacoes,3,202405,1826.0,SARIMAX,1826.581
+internacoes,3,202406,2093.0,SARIMAX,1846.814
+internacoes,3,202407,2448.0,SARIMAX,1816.44
+internacoes,3,202408,2519.0,SARIMAX,1776.822
+internacoes,3,202409,2225.0,SARIMAX,1908.047
+internacoes,3,202410,2401.0,SARIMAX,2002.794
+internacoes,3,202411,2092.0,SARIMAX,2018.65
+internacoes,3,202412,2053.0,SARIMAX,1925.62
+internacoes,3,202501,2120.0,SARIMAX,2021.197
+internacoes,3,202502,1893.0,SARIMAX,1983.077
+internacoes,3,202503,1976.0,SARIMAX,1905.658
+internacoes,3,202504,1953.0,SARIMAX,1896.47
+internacoes,3,202505,2089.0,SARIMAX,1950.062
+internacoes,3,202506,2019.0,SARIMAX,1994.582
+internacoes,3,202507,2170.0,SARIMAX,2028.206
+internacoes,3,202508,2131.0,SARIMAX,1987.715
+internacoes,3,202509,1960.0,SARIMAX,2019.317
+internacoes,3,202510,2110.0,SARIMAX,2065.13
+internacoes,3,202511,1889.0,SARIMAX,2021.819
+internacoes,3,202512,1648.0,SARIMAX,1943.699
+internacoes,6,202401,1781.0,Persistência,2048.0
+internacoes,6,202402,1776.0,Persistência,1554.0
+internacoes,6,202403,1819.0,Persistência,1830.0
+internacoes,6,202404,1627.0,Persistência,1779.0
+internacoes,6,202405,1826.0,Persistência,1590.0
+internacoes,6,202406,2093.0,Persistência,1700.0
+internacoes,6,202407,2448.0,Persistência,1781.0
+internacoes,6,202408,2519.0,Persistência,1776.0
+internacoes,6,202409,2225.0,Persistência,1819.0
+internacoes,6,202410,2401.0,Persistência,1627.0
+internacoes,6,202411,2092.0,Persistência,1826.0
+internacoes,6,202412,2053.0,Persistência,2093.0
+internacoes,6,202501,2120.0,Persistência,2448.0
+internacoes,6,202502,1893.0,Persistência,2519.0
+internacoes,6,202503,1976.0,Persistência,2225.0
+internacoes,6,202504,1953.0,Persistência,2401.0
+internacoes,6,202505,2089.0,Persistência,2092.0
+internacoes,6,202506,2019.0,Persistência,2053.0
+internacoes,6,202507,2170.0,Persistência,2120.0
+internacoes,6,202508,2131.0,Persistência,1893.0
+internacoes,6,202509,1960.0,Persistência,1976.0
+internacoes,6,202510,2110.0,Persistência,1953.0
+internacoes,6,202511,1889.0,Persistência,2089.0
+internacoes,6,202512,1648.0,Persistência,2019.0
+internacoes,6,202401,1781.0,Sazonal ingênuo,2062.0
+internacoes,6,202402,1776.0,Sazonal ingênuo,2236.0
+internacoes,6,202403,1819.0,Sazonal ingênuo,1905.0
+internacoes,6,202404,1627.0,Sazonal ingênuo,1796.0
+internacoes,6,202405,1826.0,Sazonal ingênuo,1985.0
+internacoes,6,202406,2093.0,Sazonal ingênuo,2101.0
+internacoes,6,202407,2448.0,Sazonal ingênuo,2048.0
+internacoes,6,202408,2519.0,Sazonal ingênuo,1554.0
+internacoes,6,202409,2225.0,Sazonal ingênuo,1830.0
+internacoes,6,202410,2401.0,Sazonal ingênuo,1779.0
+internacoes,6,202411,2092.0,Sazonal ingênuo,1590.0
+internacoes,6,202412,2053.0,Sazonal ingênuo,1700.0
+internacoes,6,202501,2120.0,Sazonal ingênuo,1781.0
+internacoes,6,202502,1893.0,Sazonal ingênuo,1776.0
+internacoes,6,202503,1976.0,Sazonal ingênuo,1819.0
+internacoes,6,202504,1953.0,Sazonal ingênuo,1627.0
+internacoes,6,202505,2089.0,Sazonal ingênuo,1826.0
+internacoes,6,202506,2019.0,Sazonal ingênuo,2093.0
+internacoes,6,202507,2170.0,Sazonal ingênuo,2448.0
+internacoes,6,202508,2131.0,Sazonal ingênuo,2519.0
+internacoes,6,202509,1960.0,Sazonal ingênuo,2225.0
+internacoes,6,202510,2110.0,Sazonal ingênuo,2401.0
+internacoes,6,202511,1889.0,Sazonal ingênuo,2092.0
+internacoes,6,202512,1648.0,Sazonal ingênuo,2053.0
+internacoes,6,202401,1781.0,Média móvel 12m,1950.083
+internacoes,6,202402,1776.0,Média móvel 12m,1927.583
+internacoes,6,202403,1819.0,Média móvel 12m,1926.583
+internacoes,6,202404,1627.0,Média móvel 12m,1914.917
+internacoes,6,202405,1826.0,Média móvel 12m,1897.5
+internacoes,6,202406,2093.0,Média móvel 12m,1882.167
+internacoes,6,202407,2448.0,Média móvel 12m,1858.75
+internacoes,6,202408,2519.0,Média móvel 12m,1820.417
+internacoes,6,202409,2225.0,Média móvel 12m,1813.25
+internacoes,6,202410,2401.0,Média móvel 12m,1799.167
+internacoes,6,202411,2092.0,Média móvel 12m,1785.917
+internacoes,6,202412,2053.0,Média móvel 12m,1785.25
+internacoes,6,202501,2120.0,Média móvel 12m,1818.583
+internacoes,6,202502,1893.0,Média móvel 12m,1899.0
+internacoes,6,202503,1976.0,Média móvel 12m,1931.917
+internacoes,6,202504,1953.0,Média móvel 12m,1983.75
+internacoes,6,202505,2089.0,Média móvel 12m,2025.583
+internacoes,6,202506,2019.0,Média móvel 12m,2055.0
+internacoes,6,202507,2170.0,Média móvel 12m,2083.25
+internacoes,6,202508,2131.0,Média móvel 12m,2093.0
+internacoes,6,202509,1960.0,Média móvel 12m,2106.083
+internacoes,6,202510,2110.0,Média móvel 12m,2133.25
+internacoes,6,202511,1889.0,Média móvel 12m,2155.167
+internacoes,6,202512,1648.0,Média móvel 12m,2149.0
+internacoes,6,202401,1781.0,Ridge (α=1) | F1 inércia + tendência,1928.372
+internacoes,6,202402,1776.0,Ridge (α=1) | F1 inércia + tendência,2024.429
+internacoes,6,202403,1819.0,Ridge (α=1) | F1 inércia + tendência,1871.927
+internacoes,6,202404,1627.0,Ridge (α=1) | F1 inércia + tendência,1849.08
+internacoes,6,202405,1826.0,Ridge (α=1) | F1 inércia + tendência,1892.557
+internacoes,6,202406,2093.0,Ridge (α=1) | F1 inércia + tendência,1835.773
+internacoes,6,202407,2448.0,Ridge (α=1) | F1 inércia + tendência,1826.621
+internacoes,6,202408,2519.0,Ridge (α=1) | F1 inércia + tendência,1904.684
+internacoes,6,202409,2225.0,Ridge (α=1) | F1 inércia + tendência,1902.807
+internacoes,6,202410,2401.0,Ridge (α=1) | F1 inércia + tendência,1967.009
+internacoes,6,202411,2092.0,Ridge (α=1) | F1 inércia + tendência,1918.75
+internacoes,6,202412,2053.0,Ridge (α=1) | F1 inércia + tendência,1845.894
+internacoes,6,202501,2120.0,Ridge (α=1) | F1 inércia + tendência,1774.368
+internacoes,6,202502,1893.0,Ridge (α=1) | F1 inércia + tendência,1736.82
+internacoes,6,202503,1976.0,Ridge (α=1) | F1 inércia + tendência,1821.101
+internacoes,6,202504,1953.0,Ridge (α=1) | F1 inércia + tendência,1791.252
+internacoes,6,202505,2089.0,Ridge (α=1) | F1 inércia + tendência,1877.639
+internacoes,6,202506,2019.0,Ridge (α=1) | F1 inércia + tendência,1877.443
+internacoes,6,202507,2170.0,Ridge (α=1) | F1 inércia + tendência,1851.585
+internacoes,6,202508,2131.0,Ridge (α=1) | F1 inércia + tendência,1929.99
+internacoes,6,202509,1960.0,Ridge (α=1) | F1 inércia + tendência,1957.812
+internacoes,6,202510,2110.0,Ridge (α=1) | F1 inércia + tendência,1940.589
+internacoes,6,202511,1889.0,Ridge (α=1) | F1 inércia + tendência,1947.431
+internacoes,6,202512,1648.0,Ridge (α=1) | F1 inércia + tendência,1962.822
+internacoes,6,202401,1781.0,Ridge (α=1) | F2 sazonal (mês binário),1822.492
+internacoes,6,202402,1776.0,Ridge (α=1) | F2 sazonal (mês binário),1826.671
+internacoes,6,202403,1819.0,Ridge (α=1) | F2 sazonal (mês binário),1699.831
+internacoes,6,202404,1627.0,Ridge (α=1) | F2 sazonal (mês binário),1644.703
+internacoes,6,202405,1826.0,Ridge (α=1) | F2 sazonal (mês binário),1806.275
+internacoes,6,202406,2093.0,Ridge (α=1) | F2 sazonal (mês binário),1746.981
+internacoes,6,202407,2448.0,Ridge (α=1) | F2 sazonal (mês binário),1797.785
+internacoes,6,202408,2519.0,Ridge (α=1) | F2 sazonal (mês binário),1772.129
+internacoes,6,202409,2225.0,Ridge (α=1) | F2 sazonal (mês binário),1821.376
+internacoes,6,202410,2401.0,Ridge (α=1) | F2 sazonal (mês binário),1878.955
+internacoes,6,202411,2092.0,Ridge (α=1) | F2 sazonal (mês binário),1825.035
+internacoes,6,202412,2053.0,Ridge (α=1) | F2 sazonal (mês binário),1719.976
+internacoes,6,202501,2120.0,Ridge (α=1) | F2 sazonal (mês binário),1768.355
+internacoes,6,202502,1893.0,Ridge (α=1) | F2 sazonal (mês binário),1726.216
+internacoes,6,202503,1976.0,Ridge (α=1) | F2 sazonal (mês binário),1676.772
+internacoes,6,202504,1953.0,Ridge (α=1) | F2 sazonal (mês binário),1604.43
+internacoes,6,202505,2089.0,Ridge (α=1) | F2 sazonal (mês binário),1836.709
+internacoes,6,202506,2019.0,Ridge (α=1) | F2 sazonal (mês binário),1802.212
+internacoes,6,202507,2170.0,Ridge (α=1) | F2 sazonal (mês binário),1811.256
+internacoes,6,202508,2131.0,Ridge (α=1) | F2 sazonal (mês binário),1715.784
+internacoes,6,202509,1960.0,Ridge (α=1) | F2 sazonal (mês binário),1878.306
+internacoes,6,202510,2110.0,Ridge (α=1) | F2 sazonal (mês binário),1902.598
+internacoes,6,202511,1889.0,Ridge (α=1) | F2 sazonal (mês binário),1901.741
+internacoes,6,202512,1648.0,Ridge (α=1) | F2 sazonal (mês binário),1889.277
+internacoes,6,202401,1781.0,Ridge (α=1) | F3 nível + sazonal,1857.601
+internacoes,6,202402,1776.0,Ridge (α=1) | F3 nível + sazonal,1824.05
+internacoes,6,202403,1819.0,Ridge (α=1) | F3 nível + sazonal,1704.727
+internacoes,6,202404,1627.0,Ridge (α=1) | F3 nível + sazonal,1636.047
+internacoes,6,202405,1826.0,Ridge (α=1) | F3 nível + sazonal,1785.011
+internacoes,6,202406,2093.0,Ridge (α=1) | F3 nível + sazonal,1746.388
+internacoes,6,202407,2448.0,Ridge (α=1) | F3 nível + sazonal,1787.896
+internacoes,6,202408,2519.0,Ridge (α=1) | F3 nível + sazonal,1734.569
+internacoes,6,202409,2225.0,Ridge (α=1) | F3 nível + sazonal,1806.404
+internacoes,6,202410,2401.0,Ridge (α=1) | F3 nível + sazonal,1845.827
+internacoes,6,202411,2092.0,Ridge (α=1) | F3 nível + sazonal,1788.397
+internacoes,6,202412,2053.0,Ridge (α=1) | F3 nível + sazonal,1714.379
+internacoes,6,202501,2120.0,Ridge (α=1) | F3 nível + sazonal,1795.015
+internacoes,6,202502,1893.0,Ridge (α=1) | F3 nível + sazonal,1785.054
+internacoes,6,202503,1976.0,Ridge (α=1) | F3 nível + sazonal,1714.413
+internacoes,6,202504,1953.0,Ridge (α=1) | F3 nível + sazonal,1662.444
+internacoes,6,202505,2089.0,Ridge (α=1) | F3 nível + sazonal,1886.362
+internacoes,6,202506,2019.0,Ridge (α=1) | F3 nível + sazonal,1872.927
+internacoes,6,202507,2170.0,Ridge (α=1) | F3 nível + sazonal,1897.551
+internacoes,6,202508,2131.0,Ridge (α=1) | F3 nível + sazonal,1788.835
+internacoes,6,202509,1960.0,Ridge (α=1) | F3 nível + sazonal,1949.855
+internacoes,6,202510,2110.0,Ridge (α=1) | F3 nível + sazonal,1984.232
+internacoes,6,202511,1889.0,Ridge (α=1) | F3 nível + sazonal,1972.292
+internacoes,6,202512,1648.0,Ridge (α=1) | F3 nível + sazonal,1946.363
+internacoes,6,202401,1781.0,Ridge (α=10) | F1 inércia + tendência,1909.155
+internacoes,6,202402,1776.0,Ridge (α=10) | F1 inércia + tendência,1965.44
+internacoes,6,202403,1819.0,Ridge (α=10) | F1 inércia + tendência,1861.781
+internacoes,6,202404,1627.0,Ridge (α=10) | F1 inércia + tendência,1846.177
+internacoes,6,202405,1826.0,Ridge (α=10) | F1 inércia + tendência,1873.835
+internacoes,6,202406,2093.0,Ridge (α=10) | F1 inércia + tendência,1835.19
+internacoes,6,202407,2448.0,Ridge (α=10) | F1 inércia + tendência,1832.039
+internacoes,6,202408,2519.0,Ridge (α=10) | F1 inércia + tendência,1890.767
+internacoes,6,202409,2225.0,Ridge (α=10) | F1 inércia + tendência,1887.681
+internacoes,6,202410,2401.0,Ridge (α=10) | F1 inércia + tendência,1935.362
+internacoes,6,202411,2092.0,Ridge (α=10) | F1 inércia + tendência,1900.988
+internacoes,6,202412,2053.0,Ridge (α=10) | F1 inércia + tendência,1841.836
+internacoes,6,202501,2120.0,Ridge (α=10) | F1 inércia + tendência,1778.155
+internacoes,6,202502,1893.0,Ridge (α=10) | F1 inércia + tendência,1745.91
+internacoes,6,202503,1976.0,Ridge (α=10) | F1 inércia + tendência,1811.589
+internacoes,6,202504,1953.0,Ridge (α=10) | F1 inércia + tendência,1792.172
+internacoes,6,202505,2089.0,Ridge (α=10) | F1 inércia + tendência,1869.543
+internacoes,6,202506,2019.0,Ridge (α=10) | F1 inércia + tendência,1877.112
+internacoes,6,202507,2170.0,Ridge (α=10) | F1 inércia + tendência,1868.214
+internacoes,6,202508,2131.0,Ridge (α=10) | F1 inércia + tendência,1933.447
+internacoes,6,202509,1960.0,Ridge (α=10) | F1 inércia + tendência,1963.494
+internacoes,6,202510,2110.0,Ridge (α=10) | F1 inércia + tendência,1952.976
+internacoes,6,202511,1889.0,Ridge (α=10) | F1 inércia + tendência,1962.418
+internacoes,6,202512,1648.0,Ridge (α=10) | F1 inércia + tendência,1969.916
+internacoes,6,202401,1781.0,Ridge (α=10) | F2 sazonal (mês binário),1822.918
+internacoes,6,202402,1776.0,Ridge (α=10) | F2 sazonal (mês binário),1824.918
+internacoes,6,202403,1819.0,Ridge (α=10) | F2 sazonal (mês binário),1706.008
+internacoes,6,202404,1627.0,Ridge (α=10) | F2 sazonal (mês binário),1652.296
+internacoes,6,202405,1826.0,Ridge (α=10) | F2 sazonal (mês binário),1799.437
+internacoes,6,202406,2093.0,Ridge (α=10) | F2 sazonal (mês binário),1752.897
+internacoes,6,202407,2448.0,Ridge (α=10) | F2 sazonal (mês binário),1797.067
+internacoes,6,202408,2519.0,Ridge (α=10) | F2 sazonal (mês binário),1760.874
+internacoes,6,202409,2225.0,Ridge (α=10) | F2 sazonal (mês binário),1816.508
+internacoes,6,202410,2401.0,Ridge (α=10) | F2 sazonal (mês binário),1864.717
+internacoes,6,202411,2092.0,Ridge (α=10) | F2 sazonal (mês binário),1810.81
+internacoes,6,202412,2053.0,Ridge (α=10) | F2 sazonal (mês binário),1727.161
+internacoes,6,202501,2120.0,Ridge (α=10) | F2 sazonal (mês binário),1778.029
+internacoes,6,202502,1893.0,Ridge (α=10) | F2 sazonal (mês binário),1745.808
+internacoes,6,202503,1976.0,Ridge (α=10) | F2 sazonal (mês binário),1692.768
+internacoes,6,202504,1953.0,Ridge (α=10) | F2 sazonal (mês binário),1620.337
+internacoes,6,202505,2089.0,Ridge (α=10) | F2 sazonal (mês binário),1825.338
+internacoes,6,202506,2019.0,Ridge (α=10) | F2 sazonal (mês binário),1805.363
+internacoes,6,202507,2170.0,Ridge (α=10) | F2 sazonal (mês binário),1827.418
+internacoes,6,202508,2131.0,Ridge (α=10) | F2 sazonal (mês binário),1740.811
+internacoes,6,202509,1960.0,Ridge (α=10) | F2 sazonal (mês binário),1876.15
+internacoes,6,202510,2110.0,Ridge (α=10) | F2 sazonal (mês binário),1904.644
+internacoes,6,202511,1889.0,Ridge (α=10) | F2 sazonal (mês binário),1889.586
+internacoes,6,202512,1648.0,Ridge (α=10) | F2 sazonal (mês binário),1876.096
+internacoes,6,202401,1781.0,Ridge (α=10) | F3 nível + sazonal,1849.781
+internacoes,6,202402,1776.0,Ridge (α=10) | F3 nível + sazonal,1821.653
+internacoes,6,202403,1819.0,Ridge (α=10) | F3 nível + sazonal,1708.661
+internacoes,6,202404,1627.0,Ridge (α=10) | F3 nível + sazonal,1644.169
+internacoes,6,202405,1826.0,Ridge (α=10) | F3 nível + sazonal,1781.238
+internacoes,6,202406,2093.0,Ridge (α=10) | F3 nível + sazonal,1750.75
+internacoes,6,202407,2448.0,Ridge (α=10) | F3 nível + sazonal,1787.79
+internacoes,6,202408,2519.0,Ridge (α=10) | F3 nível + sazonal,1728.785
+internacoes,6,202409,2225.0,Ridge (α=10) | F3 nível + sazonal,1801.895
+internacoes,6,202410,2401.0,Ridge (α=10) | F3 nível + sazonal,1835.17
+internacoes,6,202411,2092.0,Ridge (α=10) | F3 nível + sazonal,1778.766
+internacoes,6,202412,2053.0,Ridge (α=10) | F3 nível + sazonal,1720.103
+internacoes,6,202501,2120.0,Ridge (α=10) | F3 nível + sazonal,1797.827
+internacoes,6,202502,1893.0,Ridge (α=10) | F3 nível + sazonal,1791.923
+internacoes,6,202503,1976.0,Ridge (α=10) | F3 nível + sazonal,1722.242
+internacoes,6,202504,1953.0,Ridge (α=10) | F3 nível + sazonal,1666.661
+internacoes,6,202505,2089.0,Ridge (α=10) | F3 nível + sazonal,1864.966
+internacoes,6,202506,2019.0,Ridge (α=10) | F3 nível + sazonal,1863.171
+internacoes,6,202507,2170.0,Ridge (α=10) | F3 nível + sazonal,1899.767
+internacoes,6,202508,2131.0,Ridge (α=10) | F3 nível + sazonal,1802.274
+internacoes,6,202509,1960.0,Ridge (α=10) | F3 nível + sazonal,1935.577
+internacoes,6,202510,2110.0,Ridge (α=10) | F3 nível + sazonal,1973.212
+internacoes,6,202511,1889.0,Ridge (α=10) | F3 nível + sazonal,1949.008
+internacoes,6,202512,1648.0,Ridge (α=10) | F3 nível + sazonal,1924.247
+internacoes,6,202401,1781.0,Random Forest | F1 inércia + tendência,1971.719
+internacoes,6,202402,1776.0,Random Forest | F1 inércia + tendência,1972.942
+internacoes,6,202403,1819.0,Random Forest | F1 inércia + tendência,1930.299
+internacoes,6,202404,1627.0,Random Forest | F1 inércia + tendência,1911.595
+internacoes,6,202405,1826.0,Random Forest | F1 inércia + tendência,1907.118
+internacoes,6,202406,2093.0,Random Forest | F1 inércia + tendência,1880.073
+internacoes,6,202407,2448.0,Random Forest | F1 inércia + tendência,1864.508
+internacoes,6,202408,2519.0,Random Forest | F1 inércia + tendência,1840.147
+internacoes,6,202409,2225.0,Random Forest | F1 inércia + tendência,1836.86
+internacoes,6,202410,2401.0,Random Forest | F1 inércia + tendência,1805.138
+internacoes,6,202411,2092.0,Random Forest | F1 inércia + tendência,1820.952
+internacoes,6,202412,2053.0,Random Forest | F1 inércia + tendência,1764.25
+internacoes,6,202501,2120.0,Random Forest | F1 inércia + tendência,1759.052
+internacoes,6,202502,1893.0,Random Forest | F1 inércia + tendência,1967.771
+internacoes,6,202503,1976.0,Random Forest | F1 inércia + tendência,2052.956
+internacoes,6,202504,1953.0,Random Forest | F1 inércia + tendência,2180.563
+internacoes,6,202505,2089.0,Random Forest | F1 inércia + tendência,2168.591
+internacoes,6,202506,2019.0,Random Forest | F1 inércia + tendência,2154.174
+internacoes,6,202507,2170.0,Random Forest | F1 inércia + tendência,2151.931
+internacoes,6,202508,2131.0,Random Forest | F1 inércia + tendência,2117.022
+internacoes,6,202509,1960.0,Random Forest | F1 inércia + tendência,2074.054
+internacoes,6,202510,2110.0,Random Forest | F1 inércia + tendência,2059.539
+internacoes,6,202511,1889.0,Random Forest | F1 inércia + tendência,2080.563
+internacoes,6,202512,1648.0,Random Forest | F1 inércia + tendência,2026.275
+internacoes,6,202401,1781.0,Random Forest | F2 sazonal (mês binário),1987.687
+internacoes,6,202402,1776.0,Random Forest | F2 sazonal (mês binário),1956.732
+internacoes,6,202403,1819.0,Random Forest | F2 sazonal (mês binário),1950.647
+internacoes,6,202404,1627.0,Random Forest | F2 sazonal (mês binário),1837.388
+internacoes,6,202405,1826.0,Random Forest | F2 sazonal (mês binário),1909.269
+internacoes,6,202406,2093.0,Random Forest | F2 sazonal (mês binário),1900.791
+internacoes,6,202407,2448.0,Random Forest | F2 sazonal (mês binário),1874.108
+internacoes,6,202408,2519.0,Random Forest | F2 sazonal (mês binário),1868.784
+internacoes,6,202409,2225.0,Random Forest | F2 sazonal (mês binário),1833.594
+internacoes,6,202410,2401.0,Random Forest | F2 sazonal (mês binário),1850.185
+internacoes,6,202411,2092.0,Random Forest | F2 sazonal (mês binário),1809.191
+internacoes,6,202412,2053.0,Random Forest | F2 sazonal (mês binário),1702.582
+internacoes,6,202501,2120.0,Random Forest | F2 sazonal (mês binário),1782.93
+internacoes,6,202502,1893.0,Random Forest | F2 sazonal (mês binário),1785.777
+internacoes,6,202503,1976.0,Random Forest | F2 sazonal (mês binário),1712.765
+internacoes,6,202504,1953.0,Random Forest | F2 sazonal (mês binário),1797.515
+internacoes,6,202505,2089.0,Random Forest | F2 sazonal (mês binário),1724.824
+internacoes,6,202506,2019.0,Random Forest | F2 sazonal (mês binário),1827.155
+internacoes,6,202507,2170.0,Random Forest | F2 sazonal (mês binário),1809.45
+internacoes,6,202508,2131.0,Random Forest | F2 sazonal (mês binário),1804.826
+internacoes,6,202509,1960.0,Random Forest | F2 sazonal (mês binário),1813.94
+internacoes,6,202510,2110.0,Random Forest | F2 sazonal (mês binário),1824.695
+internacoes,6,202511,1889.0,Random Forest | F2 sazonal (mês binário),1878.598
+internacoes,6,202512,1648.0,Random Forest | F2 sazonal (mês binário),1912.115
+internacoes,6,202401,1781.0,Random Forest | F3 nível + sazonal,1981.017
+internacoes,6,202402,1776.0,Random Forest | F3 nível + sazonal,1942.348
+internacoes,6,202403,1819.0,Random Forest | F3 nível + sazonal,1904.072
+internacoes,6,202404,1627.0,Random Forest | F3 nível + sazonal,1816.407
+internacoes,6,202405,1826.0,Random Forest | F3 nível + sazonal,1896.803
+internacoes,6,202406,2093.0,Random Forest | F3 nível + sazonal,1896.477
+internacoes,6,202407,2448.0,Random Forest | F3 nível + sazonal,1842.716
+internacoes,6,202408,2519.0,Random Forest | F3 nível + sazonal,1706.327
+internacoes,6,202409,2225.0,Random Forest | F3 nível + sazonal,1708.837
+internacoes,6,202410,2401.0,Random Forest | F3 nível + sazonal,1783.975
+internacoes,6,202411,2092.0,Random Forest | F3 nível + sazonal,1801.521
+internacoes,6,202412,2053.0,Random Forest | F3 nível + sazonal,1679.322
+internacoes,6,202501,2120.0,Random Forest | F3 nível + sazonal,1725.148
+internacoes,6,202502,1893.0,Random Forest | F3 nível + sazonal,1822.068
+internacoes,6,202503,1976.0,Random Forest | F3 nível + sazonal,1731.301
+internacoes,6,202504,1953.0,Random Forest | F3 nível + sazonal,1819.756
+internacoes,6,202505,2089.0,Random Forest | F3 nível + sazonal,1745.641
+internacoes,6,202506,2019.0,Random Forest | F3 nível + sazonal,1871.929
+internacoes,6,202507,2170.0,Random Forest | F3 nível + sazonal,1860.402
+internacoes,6,202508,2131.0,Random Forest | F3 nível + sazonal,1834.29
+internacoes,6,202509,1960.0,Random Forest | F3 nível + sazonal,1857.21
+internacoes,6,202510,2110.0,Random Forest | F3 nível + sazonal,1853.616
+internacoes,6,202511,1889.0,Random Forest | F3 nível + sazonal,1901.477
+internacoes,6,202512,1648.0,Random Forest | F3 nível + sazonal,1925.592
+internacoes,6,202401,1781.0,XGBoost | F1 inércia + tendência,2050.757
+internacoes,6,202402,1776.0,XGBoost | F1 inércia + tendência,2104.305
+internacoes,6,202403,1819.0,XGBoost | F1 inércia + tendência,1981.807
+internacoes,6,202404,1627.0,XGBoost | F1 inércia + tendência,1886.017
+internacoes,6,202405,1826.0,XGBoost | F1 inércia + tendência,1894.495
+internacoes,6,202406,2093.0,XGBoost | F1 inércia + tendência,1872.032
+internacoes,6,202407,2448.0,XGBoost | F1 inércia + tendência,1813.008
+internacoes,6,202408,2519.0,XGBoost | F1 inércia + tendência,1731.349
+internacoes,6,202409,2225.0,XGBoost | F1 inércia + tendência,1747.029
+internacoes,6,202410,2401.0,XGBoost | F1 inércia + tendência,1788.036
+internacoes,6,202411,2092.0,XGBoost | F1 inércia + tendência,1744.925
+internacoes,6,202412,2053.0,XGBoost | F1 inércia + tendência,1784.05
+internacoes,6,202501,2120.0,XGBoost | F1 inércia + tendência,2102.282
+internacoes,6,202502,1893.0,XGBoost | F1 inércia + tendência,2214.863
+internacoes,6,202503,1976.0,XGBoost | F1 inércia + tendência,2116.535
+internacoes,6,202504,1953.0,XGBoost | F1 inércia + tendência,2003.877
+internacoes,6,202505,2089.0,XGBoost | F1 inércia + tendência,2022.544
+internacoes,6,202506,2019.0,XGBoost | F1 inércia + tendência,1988.982
+internacoes,6,202507,2170.0,XGBoost | F1 inércia + tendência,2044.965
+internacoes,6,202508,2131.0,XGBoost | F1 inércia + tendência,2055.568
+internacoes,6,202509,1960.0,XGBoost | F1 inércia + tendência,2011.211
+internacoes,6,202510,2110.0,XGBoost | F1 inércia + tendência,2031.569
+internacoes,6,202511,1889.0,XGBoost | F1 inércia + tendência,2062.512
+internacoes,6,202512,1648.0,XGBoost | F1 inércia + tendência,1982.001
+internacoes,6,202401,1781.0,XGBoost | F2 sazonal (mês binário),2054.39
+internacoes,6,202402,1776.0,XGBoost | F2 sazonal (mês binário),2053.812
+internacoes,6,202403,1819.0,XGBoost | F2 sazonal (mês binário),1917.388
+internacoes,6,202404,1627.0,XGBoost | F2 sazonal (mês binário),1847.072
+internacoes,6,202405,1826.0,XGBoost | F2 sazonal (mês binário),1913.05
+internacoes,6,202406,2093.0,XGBoost | F2 sazonal (mês binário),1913.293
+internacoes,6,202407,2448.0,XGBoost | F2 sazonal (mês binário),1883.26
+internacoes,6,202408,2519.0,XGBoost | F2 sazonal (mês binário),1769.13
+internacoes,6,202409,2225.0,XGBoost | F2 sazonal (mês binário),1770.571
+internacoes,6,202410,2401.0,XGBoost | F2 sazonal (mês binário),1831.212
+internacoes,6,202411,2092.0,XGBoost | F2 sazonal (mês binário),1834.173
+internacoes,6,202412,2053.0,XGBoost | F2 sazonal (mês binário),1714.661
+internacoes,6,202501,2120.0,XGBoost | F2 sazonal (mês binário),1755.604
+internacoes,6,202502,1893.0,XGBoost | F2 sazonal (mês binário),1789.968
+internacoes,6,202503,1976.0,XGBoost | F2 sazonal (mês binário),1756.162
+internacoes,6,202504,1953.0,XGBoost | F2 sazonal (mês binário),1768.268
+internacoes,6,202505,2089.0,XGBoost | F2 sazonal (mês binário),1776.545
+internacoes,6,202506,2019.0,XGBoost | F2 sazonal (mês binário),1802.797
+internacoes,6,202507,2170.0,XGBoost | F2 sazonal (mês binário),1829.407
+internacoes,6,202508,2131.0,XGBoost | F2 sazonal (mês binário),1747.147
+internacoes,6,202509,1960.0,XGBoost | F2 sazonal (mês binário),1788.336
+internacoes,6,202510,2110.0,XGBoost | F2 sazonal (mês binário),1774.25
+internacoes,6,202511,1889.0,XGBoost | F2 sazonal (mês binário),1819.977
+internacoes,6,202512,1648.0,XGBoost | F2 sazonal (mês binário),1908.079
+internacoes,6,202401,1781.0,XGBoost | F3 nível + sazonal,2049.583
+internacoes,6,202402,1776.0,XGBoost | F3 nível + sazonal,2070.403
+internacoes,6,202403,1819.0,XGBoost | F3 nível + sazonal,1836.776
+internacoes,6,202404,1627.0,XGBoost | F3 nível + sazonal,1907.133
+internacoes,6,202405,1826.0,XGBoost | F3 nível + sazonal,1934.787
+internacoes,6,202406,2093.0,XGBoost | F3 nível + sazonal,1975.478
+internacoes,6,202407,2448.0,XGBoost | F3 nível + sazonal,1896.027
+internacoes,6,202408,2519.0,XGBoost | F3 nível + sazonal,1677.997
+internacoes,6,202409,2225.0,XGBoost | F3 nível + sazonal,1691.843
+internacoes,6,202410,2401.0,XGBoost | F3 nível + sazonal,1815.048
+internacoes,6,202411,2092.0,XGBoost | F3 nível + sazonal,1804.99
+internacoes,6,202412,2053.0,XGBoost | F3 nível + sazonal,1687.904
+internacoes,6,202501,2120.0,XGBoost | F3 nível + sazonal,1628.487
+internacoes,6,202502,1893.0,XGBoost | F3 nível + sazonal,1756.711
+internacoes,6,202503,1976.0,XGBoost | F3 nível + sazonal,1752.74
+internacoes,6,202504,1953.0,XGBoost | F3 nível + sazonal,1834.134
+internacoes,6,202505,2089.0,XGBoost | F3 nível + sazonal,1788.107
+internacoes,6,202506,2019.0,XGBoost | F3 nível + sazonal,1842.364
+internacoes,6,202507,2170.0,XGBoost | F3 nível + sazonal,1870.756
+internacoes,6,202508,2131.0,XGBoost | F3 nível + sazonal,1689.24
+internacoes,6,202509,1960.0,XGBoost | F3 nível + sazonal,1797.577
+internacoes,6,202510,2110.0,XGBoost | F3 nível + sazonal,1771.919
+internacoes,6,202511,1889.0,XGBoost | F3 nível + sazonal,1896.716
+internacoes,6,202512,1648.0,XGBoost | F3 nível + sazonal,1931.568
+internacoes,6,202401,1781.0,SARIMAX,1885.205
+internacoes,6,202402,1776.0,SARIMAX,1849.864
+internacoes,6,202403,1819.0,SARIMAX,1774.327
+internacoes,6,202404,1627.0,SARIMAX,1757.726
+internacoes,6,202405,1826.0,SARIMAX,1830.616
+internacoes,6,202406,2093.0,SARIMAX,1829.844
+internacoes,6,202407,2448.0,SARIMAX,1840.062
+internacoes,6,202408,2519.0,SARIMAX,1776.807
+internacoes,6,202409,2225.0,SARIMAX,1857.756
+internacoes,6,202410,2401.0,SARIMAX,1845.933
+internacoes,6,202411,2092.0,SARIMAX,1818.848
+internacoes,6,202412,2053.0,SARIMAX,1816.189
+internacoes,6,202501,2120.0,SARIMAX,1911.864
+internacoes,6,202502,1893.0,SARIMAX,1959.387
+internacoes,6,202503,1976.0,SARIMAX,1863.404
+internacoes,6,202504,1953.0,SARIMAX,1875.355
+internacoes,6,202505,2089.0,SARIMAX,1964.316
+internacoes,6,202506,2019.0,SARIMAX,1979.34
+internacoes,6,202507,2170.0,SARIMAX,2019.181
+internacoes,6,202508,2131.0,SARIMAX,1947.637
+internacoes,6,202509,1960.0,SARIMAX,2009.435
+internacoes,6,202510,2110.0,SARIMAX,2029.924
+internacoes,6,202511,1889.0,SARIMAX,1985.957
+internacoes,6,202512,1648.0,SARIMAX,1947.842

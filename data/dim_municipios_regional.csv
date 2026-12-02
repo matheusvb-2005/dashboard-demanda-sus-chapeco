@@ -1,0 +1,15 @@
+ano,cod_municipio,municipio,regiao,internacoes,dias_permanencia,permanencia_media_dias,populacao_ibge_2022,internacoes_por_1000_hab,flag_atipico_internacoes,flag_atipico_taxa_pop
+2024,420420,Chapecó,Oeste,24660,88228,3.58,254785,96.79,True,False
+2025,420420,Chapecó,Oeste,23958,86182,3.6,254785,94.03,True,False
+2024,420430,Concórdia,Meio-Oeste,6594,26007,3.94,81646,80.76,False,False
+2025,420430,Concórdia,Meio-Oeste,7133,26531,3.72,81646,87.36,False,False
+2024,420900,Joaçaba,Meio-Oeste,11793,34658,2.94,30146,391.2,False,True
+2025,420900,Joaçaba,Meio-Oeste,16732,54259,3.24,30146,555.03,False,True
+2024,421290,Pinhalzinho,Oeste,1767,2893,1.64,21972,80.42,False,False
+2025,421290,Pinhalzinho,Oeste,1759,3439,1.96,21972,80.06,False,False
+2024,421720,São Miguel do Oeste,Extremo-Oeste,8127,28685,3.53,44330,183.33,False,False
+2025,421720,São Miguel do Oeste,Extremo-Oeste,8395,30192,3.6,44330,189.38,False,False
+2024,421950,Xanxerê,Oeste,8757,43306,4.95,51607,169.69,False,False
+2025,421950,Xanxerê,Oeste,8660,42442,4.9,51607,167.81,False,False
+2024,421970,Xaxim,Oeste,1480,4485,3.03,31918,46.37,False,False
+2025,421970,Xaxim,Oeste,1529,4302,2.81,31918,47.9,False,False

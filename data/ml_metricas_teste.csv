@@ -1,0 +1,97 @@
+alvo,h,modelo,tipo,escolhido_cv,MAE,RMSE,MAPE
+leitos_ocupados_dia,1,Persistência,Baseline,False,26.158,34.055,11.068
+leitos_ocupados_dia,1,Sazonal ingênuo,Baseline,False,40.517,49.844,16.589
+leitos_ocupados_dia,1,Média móvel 12m,Baseline,False,29.428,39.153,11.911
+leitos_ocupados_dia,1,Ridge (α=1) | F1 inércia + tendência,ML,False,24.254,30.491,10.047
+leitos_ocupados_dia,1,Ridge (α=1) | F2 sazonal (mês binário),ML,False,28.15,35.16,11.411
+leitos_ocupados_dia,1,Ridge (α=1) | F3 nível + sazonal,ML,False,27.371,34.599,11.219
+leitos_ocupados_dia,1,Ridge (α=10) | F1 inércia + tendência,ML,False,24.326,30.533,10.061
+leitos_ocupados_dia,1,Ridge (α=10) | F2 sazonal (mês binário),ML,False,27.188,34.524,10.957
+leitos_ocupados_dia,1,Ridge (α=10) | F3 nível + sazonal,ML,True,26.438,33.801,10.768
+leitos_ocupados_dia,1,Random Forest | F1 inércia + tendência,ML,False,24.784,32.666,10.214
+leitos_ocupados_dia,1,Random Forest | F2 sazonal (mês binário),ML,False,24.052,31.133,9.847
+leitos_ocupados_dia,1,Random Forest | F3 nível + sazonal,ML,False,24.318,31.932,10.036
+leitos_ocupados_dia,1,XGBoost | F1 inércia + tendência,ML,False,25.572,36.501,10.634
+leitos_ocupados_dia,1,XGBoost | F2 sazonal (mês binário),ML,False,26.837,34.513,10.965
+leitos_ocupados_dia,1,XGBoost | F3 nível + sazonal,ML,False,26.323,34.545,10.857
+leitos_ocupados_dia,1,SARIMAX,Estatístico,False,25.498,33.352,10.499
+leitos_ocupados_dia,3,Persistência,Baseline,False,39.765,50.662,16.214
+leitos_ocupados_dia,3,Sazonal ingênuo,Baseline,False,40.517,49.844,16.589
+leitos_ocupados_dia,3,Média móvel 12m,Baseline,False,33.859,42.476,13.792
+leitos_ocupados_dia,3,Ridge (α=1) | F1 inércia + tendência,ML,False,31.649,38.562,12.795
+leitos_ocupados_dia,3,Ridge (α=1) | F2 sazonal (mês binário),ML,False,31.06,40.594,12.26
+leitos_ocupados_dia,3,Ridge (α=1) | F3 nível + sazonal,ML,False,30.593,38.986,12.281
+leitos_ocupados_dia,3,Ridge (α=10) | F1 inércia + tendência,ML,False,30.986,38.278,12.53
+leitos_ocupados_dia,3,Ridge (α=10) | F2 sazonal (mês binário),ML,True,29.986,39.782,11.809
+leitos_ocupados_dia,3,Ridge (α=10) | F3 nível + sazonal,ML,False,29.784,38.204,11.943
+leitos_ocupados_dia,3,Random Forest | F1 inércia + tendência,ML,False,36.148,43.393,14.841
+leitos_ocupados_dia,3,Random Forest | F2 sazonal (mês binário),ML,False,32.703,38.869,13.284
+leitos_ocupados_dia,3,Random Forest | F3 nível + sazonal,ML,False,35.995,41.841,14.893
+leitos_ocupados_dia,3,XGBoost | F1 inércia + tendência,ML,False,38.058,45.968,15.585
+leitos_ocupados_dia,3,XGBoost | F2 sazonal (mês binário),ML,False,35.629,42.456,14.459
+leitos_ocupados_dia,3,XGBoost | F3 nível + sazonal,ML,False,38.561,45.754,16.025
+leitos_ocupados_dia,3,SARIMAX,Estatístico,False,34.396,43.575,13.868
+leitos_ocupados_dia,6,Persistência,Baseline,False,45.721,56.311,18.755
+leitos_ocupados_dia,6,Sazonal ingênuo,Baseline,False,40.517,49.844,16.589
+leitos_ocupados_dia,6,Média móvel 12m,Baseline,False,34.474,42.01,14.089
+leitos_ocupados_dia,6,Ridge (α=1) | F1 inércia + tendência,ML,False,34.776,41.411,15.135
+leitos_ocupados_dia,6,Ridge (α=1) | F2 sazonal (mês binário),ML,False,30.4,40.894,11.839
+leitos_ocupados_dia,6,Ridge (α=1) | F3 nível + sazonal,ML,False,29.222,38.749,11.642
+leitos_ocupados_dia,6,Ridge (α=10) | F1 inércia + tendência,ML,False,32.687,38.37,13.985
+leitos_ocupados_dia,6,Ridge (α=10) | F2 sazonal (mês binário),ML,False,29.895,40.188,11.661
+leitos_ocupados_dia,6,Ridge (α=10) | F3 nível + sazonal,ML,True,28.994,38.175,11.567
+leitos_ocupados_dia,6,Random Forest | F1 inércia + tendência,ML,False,35.393,42.341,14.673
+leitos_ocupados_dia,6,Random Forest | F2 sazonal (mês binário),ML,False,32.864,40.293,13.237
+leitos_ocupados_dia,6,Random Forest | F3 nível + sazonal,ML,False,30.957,37.784,12.739
+leitos_ocupados_dia,6,XGBoost | F1 inércia + tendência,ML,False,39.57,47.277,16.167
+leitos_ocupados_dia,6,XGBoost | F2 sazonal (mês binário),ML,False,36.938,45.042,15.015
+leitos_ocupados_dia,6,XGBoost | F3 nível + sazonal,ML,False,35.598,43.628,14.858
+leitos_ocupados_dia,6,SARIMAX,Estatístico,False,37.105,47.916,15.144
+internacoes,1,Persistência,Baseline,False,150.417,179.291,7.443
+internacoes,1,Sazonal ingênuo,Baseline,False,312.75,369.953,15.087
+internacoes,1,Média móvel 12m,Baseline,False,185.16,266.486,8.781
+internacoes,1,Ridge (α=1) | F1 inércia + tendência,ML,False,142.701,183.442,6.884
+internacoes,1,Ridge (α=1) | F2 sazonal (mês binário),ML,False,155.29,197.797,7.378
+internacoes,1,Ridge (α=1) | F3 nível + sazonal,ML,False,153.515,196.743,7.298
+internacoes,1,Ridge (α=10) | F1 inércia + tendência,ML,False,140.314,185.382,6.749
+internacoes,1,Ridge (α=10) | F2 sazonal (mês binário),ML,False,151.81,200.063,7.184
+internacoes,1,Ridge (α=10) | F3 nível + sazonal,ML,True,150.389,198.897,7.123
+internacoes,1,Random Forest | F1 inércia + tendência,ML,False,164.271,201.438,7.943
+internacoes,1,Random Forest | F2 sazonal (mês binário),ML,False,181.954,217.113,8.734
+internacoes,1,Random Forest | F3 nível + sazonal,ML,False,181.092,216.146,8.684
+internacoes,1,XGBoost | F1 inércia + tendência,ML,False,168.414,216.805,8.016
+internacoes,1,XGBoost | F2 sazonal (mês binário),ML,False,194.685,250.743,9.297
+internacoes,1,XGBoost | F3 nível + sazonal,ML,False,192.074,250.829,9.157
+internacoes,1,SARIMAX,Estatístico,False,139.792,179.608,6.714
+internacoes,3,Persistência,Baseline,False,207.167,284.34,9.894
+internacoes,3,Sazonal ingênuo,Baseline,False,312.75,369.953,15.087
+internacoes,3,Média móvel 12m,Baseline,False,209.028,291.372,9.952
+internacoes,3,Ridge (α=1) | F1 inércia + tendência,ML,False,217.889,265.054,10.391
+internacoes,3,Ridge (α=1) | F2 sazonal (mês binário),ML,False,222.992,294.803,10.307
+internacoes,3,Ridge (α=1) | F3 nível + sazonal,ML,False,205.835,283.541,9.503
+internacoes,3,Ridge (α=10) | F1 inércia + tendência,ML,False,208.067,264.88,9.836
+internacoes,3,Ridge (α=10) | F2 sazonal (mês binário),ML,True,221.845,294.096,10.249
+internacoes,3,Ridge (α=10) | F3 nível + sazonal,ML,False,207.067,284.887,9.55
+internacoes,3,Random Forest | F1 inércia + tendência,ML,False,224.806,300.313,10.884
+internacoes,3,Random Forest | F2 sazonal (mês binário),ML,False,242.808,305.524,11.467
+internacoes,3,Random Forest | F3 nível + sazonal,ML,False,246.977,312.319,11.637
+internacoes,3,XGBoost | F1 inércia + tendência,ML,False,224.969,296.378,10.978
+internacoes,3,XGBoost | F2 sazonal (mês binário),ML,False,249.517,312.728,11.824
+internacoes,3,XGBoost | F3 nível + sazonal,ML,False,246.612,317.802,11.642
+internacoes,3,SARIMAX,Estatístico,False,170.914,250.828,7.929
+internacoes,6,Persistência,Baseline,False,287.375,365.842,13.824
+internacoes,6,Sazonal ingênuo,Baseline,False,312.75,369.953,15.087
+internacoes,6,Média móvel 12m,Baseline,False,225.694,301.368,10.861
+internacoes,6,Ridge (α=1) | F1 inércia + tendência,ML,False,233.437,278.871,11.154
+internacoes,6,Ridge (α=1) | F2 sazonal (mês binário),ML,False,269.579,330.37,12.585
+internacoes,6,Ridge (α=1) | F3 nível + sazonal,ML,False,256.753,324.049,11.974
+internacoes,6,Ridge (α=10) | F1 inércia + tendência,ML,False,231.885,279.894,11.037
+internacoes,6,Ridge (α=10) | F2 sazonal (mês binário),ML,True,266.236,328.354,12.405
+internacoes,6,Ridge (α=10) | F3 nível + sazonal,ML,False,256.42,324.168,11.937
+internacoes,6,Random Forest | F1 inércia + tendência,ML,False,233.548,295.689,11.246
+internacoes,6,Random Forest | F2 sazonal (mês binário),ML,False,275.672,315.525,13.138
+internacoes,6,Random Forest | F3 nível + sazonal,ML,False,279.716,339.6,13.189
+internacoes,6,XGBoost | F1 inércia + tendência,ML,False,246.002,319.608,11.835
+internacoes,6,XGBoost | F2 sazonal (mês binário),ML,False,293.043,334.877,13.991
+internacoes,6,XGBoost | F3 nível + sazonal,ML,False,301.319,357.666,14.358
+internacoes,6,SARIMAX,Estatístico,False,203.885,277.403,9.499

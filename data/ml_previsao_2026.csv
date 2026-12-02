@@ -1,0 +1,13 @@
+alvo,competencia,h,modelo,previsto,lim_inf_80,lim_sup_80,leitos_sus_ref,ocupacao_projetada_pct,ocupacao_sup_80_pct,leitos_para_85pct
+leitos_ocupados_dia,202601,1,Ridge (α=10) | F3 nível + sazonal,225.4,200.21,274.74,338.0,66.69,81.28,324.0
+leitos_ocupados_dia,202602,2,Ridge (α=10) | F3 nível + sazonal,245.71,220.51,295.04,338.0,72.69,87.29,348.0
+leitos_ocupados_dia,202603,3,Ridge (α=10) | F2 sazonal (mês binário),211.04,184.78,269.99,338.0,62.44,79.88,318.0
+leitos_ocupados_dia,202604,4,Ridge (α=10) | F2 sazonal (mês binário),206.67,180.41,265.62,338.0,61.15,78.59,313.0
+leitos_ocupados_dia,202605,5,Ridge (α=10) | F3 nível + sazonal,217.84,191.89,282.07,338.0,64.45,83.45,332.0
+leitos_ocupados_dia,202606,6,Ridge (α=10) | F3 nível + sazonal,234.16,208.22,298.39,338.0,69.28,88.28,352.0
+internacoes,202601,1,Ridge (α=10) | F3 nível + sazonal,1802.56,1609.74,2006.57,,,,
+internacoes,202602,2,Ridge (α=10) | F3 nível + sazonal,1816.22,1623.4,2020.23,,,,
+internacoes,202603,3,Ridge (α=10) | F2 sazonal (mês binário),1749.89,1509.95,2029.19,,,,
+internacoes,202604,4,Ridge (α=10) | F2 sazonal (mês binário),1709.68,1469.73,1988.98,,,,
+internacoes,202605,5,Ridge (α=10) | F2 sazonal (mês binário),1861.06,1578.53,2170.91,,,,
+internacoes,202606,6,Ridge (α=10) | F2 sazonal (mês binário),1905.34,1622.82,2215.19,,,,
